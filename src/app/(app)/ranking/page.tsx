@@ -35,7 +35,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ p
               {linhas.filter((l) => l.posicao).length === 0 && <tr><td colSpan={6} className="muted">Ninguém atingiu o mínimo de {min} questões neste período ainda.</td></tr>}
               {linhas.filter((l) => l.posicao).slice(0, 100).map((l) => (
                 <tr key={l.userId} style={l.userId === u.id ? { background: "var(--accent-soft)" } : undefined}>
-                  <td className="tabular-nums">{l.posicao! <= 3 ? ["🥇", "🥈", "🥉"][l.posicao! - 1] : l.posicao}</td>
+                  <td className="tabular-nums"><Posicao n={l.posicao!} /></td>
                   <td>{l.nome}{l.userId === u.id && " (você)"}</td>
                   <td className="text-right tabular-nums font-semibold">{l.pontos}</td>
                   <td className="text-right tabular-nums">{l.questoes}</td>
@@ -55,12 +55,18 @@ function Podio({ titulo, linhas }: { titulo: string; linhas: Awaited<ReturnType<
   const top = linhas.filter((l) => l.posicao).slice(0, 3);
   return (
     <div className="card">
-      <div className="mb-3 text-sm font-semibold capitalize">{titulo}</div>
+      <div className="mb-3 text-sm font-semibold first-letter:uppercase">{titulo}</div>
       {top.length === 0 ? <p className="text-sm muted">Sem participantes com o mínimo de {PERIODOS_RANKING.MENSAL.minimo} questões.</p> : (
         <ol className="space-y-2">{top.map((l) => (
-          <li key={l.userId} className="flex items-center justify-between text-sm"><span>{["🥇", "🥈", "🥉"][l.posicao! - 1]} {l.nome}</span><span className="tabular-nums muted">{l.pontos} pts · {pct(l.acc)}</span></li>
+          <li key={l.userId} className="flex items-center justify-between text-sm"><span className="inline-flex items-center gap-2"><Posicao n={l.posicao!} />{l.nome}</span><span className="tabular-nums muted">{l.pontos} pts · {pct(l.acc)}</span></li>
         ))}</ol>
       )}
     </div>
   );
+}
+
+function Posicao({ n }: { n: number }) {
+  const cores = ["#d4a017", "#9aa3b2", "#b9733f"];
+  if (n > 3) return <span className="inline-block w-6 text-center tabular-nums muted">{n}</span>;
+  return <span className="grid h-6 w-6 place-items-center rounded-full text-[11px] font-bold text-white" style={{ background: cores[n - 1] }} aria-label={`${n}º lugar`}>{n}</span>;
 }

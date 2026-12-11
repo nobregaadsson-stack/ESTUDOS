@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { NotebookPen } from "lucide-react";
 import { revalidatePath } from "next/cache";
 import { requireUser } from "@/lib/auth";
 import { prisma } from "@/lib/db";
@@ -35,7 +36,7 @@ export default async function Page() {
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {cads.map((c) => (
             <div key={c.id} className="card space-y-2">
-              <Link href={`/cadernos/${c.id}`} className="font-medium hover:underline">📒 {c.nome}</Link>
+              <Link href={`/cadernos/${c.id}`} className="inline-flex items-center gap-1.5 font-medium hover:underline"><NotebookPen size={15} className="muted" />{c.nome}</Link>
               {c.descricao && <p className="text-sm muted">{c.descricao}</p>}
               <div className="flex items-center gap-2"><span className="badge">{c._count.questoes} questão(ões)</span>
                 <Link href={`/questoes?caderno=${c.id}`} className="btn btn-sm ml-auto">Resolver</Link>

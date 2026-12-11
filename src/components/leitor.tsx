@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState, useTransition } from "react";
+import { Check, Eraser, Highlighter, Star, StickyNote } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { marcarLido, salvarAnotacao, excluirAnotacao, salvarDestaque, limparDestaques } from "@/app/actions/legislacao";
 import { toggleFavorito } from "@/app/actions/questoes";
@@ -53,7 +54,7 @@ export function MarcaTexto({ slug }: { slug: string }) {
     <button className="btn btn-primary btn-sm no-print absolute z-40 shadow-lg" style={{ left: pos.x - 50, top: pos.y }} disabled={pending}
       onMouseDown={(e) => e.preventDefault()}
       onClick={() => start(async () => { await salvarDestaque(pos.disp, pos.texto, slug); setPos(null); window.getSelection()?.removeAllRanges(); router.refresh(); })}>
-      🖍 Destacar
+      <Highlighter size={15} />Destacar
     </button>
   );
 }
@@ -73,11 +74,11 @@ export function AcoesArtigo({ artigoId, slug, favorito, lido, notas, dispositivo
   return (
     <div className="no-print font-sans">
       <div className="flex flex-wrap items-center gap-1 text-xs">
-        <button className="btn btn-sm btn-ghost" onClick={async () => setFav(await toggleFavorito("DISPOSITIVO", artigoId))} title="Favoritar artigo">{fav ? "★" : "☆"}</button>
-        <button className="btn btn-sm btn-ghost" onClick={async () => { await marcarLido(artigoId); setLido(true); }} title="Registrar leitura">{isLido ? "✔ Lido" : "Marcar como lido"}</button>
-        <span data-lido-badge={artigoId} className={`badge badge-green ${isLido ? "hidden" : "hidden"}`}>lido ✔</span>
-        <button className="btn btn-sm btn-ghost" onClick={() => setAberto(!aberto)}>📝 Anotações{lista.length ? ` (${lista.length})` : ""}</button>
-        {temDestaque && <button className="btn btn-sm btn-ghost" title="Remover meus destaques deste artigo" onClick={async () => { for (const d of dispositivos) await limparDestaques(d.id, slug); router.refresh(); }}>🧽 Limpar marca-texto</button>}
+        <button className="btn btn-sm btn-ghost" onClick={async () => setFav(await toggleFavorito("DISPOSITIVO", artigoId))} title="Favoritar artigo"><Star size={15} fill={fav ? "currentColor" : "none"} style={{ color: fav ? "var(--warn)" : undefined }} /></button>
+        <button className="btn btn-sm btn-ghost" onClick={async () => { await marcarLido(artigoId); setLido(true); }} title="Registrar leitura">{isLido ? <><Check size={14} />Lido</> : "Marcar como lido"}</button>
+        <span data-lido-badge={artigoId} className={`badge badge-green ${isLido ? "hidden" : "hidden"}`}>lido</span>
+        <button className="btn btn-sm btn-ghost" onClick={() => setAberto(!aberto)}><StickyNote size={15} />Anotações{lista.length ? ` (${lista.length})` : ""}</button>
+        {temDestaque && <button className="btn btn-sm btn-ghost" title="Remover meus destaques deste artigo" onClick={async () => { for (const d of dispositivos) await limparDestaques(d.id, slug); router.refresh(); }}><Eraser size={15} />Limpar marca-texto</button>}
       </div>
       {aberto && (
         <div className="mt-2 space-y-2 rounded-lg p-3" style={{ background: "var(--surface-2)" }}>
@@ -101,6 +102,6 @@ export function AcoesArtigo({ artigoId, slug, favorito, lido, notas, dispositivo
   );
 }
 
-export function BotaoImprimir({ label = "🖨 Imprimir / salvar PDF" }: { label?: string }) {
+export function BotaoImprimir({ label = "Imprimir / salvar PDF" }: { label?: string }) {
   return <button className="btn no-print" onClick={() => window.print()}>{label}</button>;
 }

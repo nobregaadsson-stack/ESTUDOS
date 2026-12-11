@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { Layers, Printer, Star, Timer } from "lucide-react";
 import { useMemo, useState } from "react";
 import { cartaoDaTabela } from "@/app/actions/flashcards";
 import { toggleFavorito } from "@/app/actions/questoes";
@@ -63,14 +64,14 @@ export function TabelasClient({ itens }: { itens: ItemTabela[] }) {
         <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={ocultar} onChange={(e) => { setOcultar(e.target.checked); setRevelados(new Set()); }} /> Ocultar respostas</label>
         <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={soFav} onChange={(e) => setSoFav(e.target.checked)} /> Só favoritos</label>
         <div className="col-span-2 flex flex-wrap gap-2 md:col-span-6">
-          <button className="btn" onClick={iniciarQuiz} disabled={filtrados.length < 2}>⏱ Simulado de números e prazos</button>
-          <button className="btn" onClick={() => window.print()}>🖨 Exportar PDF</button>
+          <button className="btn" onClick={iniciarQuiz} disabled={filtrados.length < 2}><Timer size={15} />Simulado de números e prazos</button>
+          <button className="btn" onClick={() => window.print()}><Printer size={15} />Exportar PDF</button>
           {msg && <span className="self-center text-sm" style={{ color: "var(--good)" }}>{msg}</span>}
         </div>
       </div>
       {[...porDisc].map(([disc, rows]) => (
         <section key={disc} className="space-y-2">
-          <h2 className="text-sm font-semibold uppercase tracking-wide muted">{disc}</h2>
+          <h2 className="text-[15px] font-bold tracking-tight">{disc}</h2>
           <div className="card-flat overflow-x-auto">
             <table className="table">
               <thead><tr><th>Assunto</th><th>Prazo ou quantidade</th><th>Dispositivo</th><th className="no-print"></th></tr></thead>
@@ -80,8 +81,8 @@ export function TabelasClient({ itens }: { itens: ItemTabela[] }) {
                   <td className="font-semibold">{ocultar && !revelados.has(i.id) ? <button className="btn btn-sm no-print" onClick={() => setRevelados(new Set([...revelados, i.id]))}>mostrar</button> : i.valor}</td>
                   <td className="text-xs">{i.href ? <Link className="link" href={i.href}>{i.referencia}</Link> : i.referencia}</td>
                   <td className="no-print whitespace-nowrap text-right">
-                    <button className="btn btn-sm btn-ghost" title="Favoritar" onClick={async () => { const on = await toggleFavorito("TABELA", i.id); const s = new Set(favs); if (on) s.add(i.id); else s.delete(i.id); setFavs(s); }}>{favs.has(i.id) ? "★" : "☆"}</button>
-                    <button className="btn btn-sm btn-ghost" title="Transformar em flashcard" onClick={async () => { const r = await cartaoDaTabela(i.id); setMsg(r.existente ? "Este item já está nos seus flashcards." : "Flashcard criado no baralho “Minhas tabelas”."); }}>🗂️</button>
+                    <button className="btn btn-sm btn-ghost" title="Favoritar" onClick={async () => { const on = await toggleFavorito("TABELA", i.id); const s = new Set(favs); if (on) s.add(i.id); else s.delete(i.id); setFavs(s); }}><Star size={15} fill={favs.has(i.id) ? "currentColor" : "none"} style={{ color: favs.has(i.id) ? "var(--warn)" : undefined }} /></button>
+                    <button className="btn btn-sm btn-ghost" title="Transformar em flashcard" onClick={async () => { const r = await cartaoDaTabela(i.id); setMsg(r.existente ? "Este item já está nos seus flashcards." : "Flashcard criado no baralho “Minhas tabelas”."); }}><Layers size={15} /></button>
                   </td>
                 </tr>
               ))}</tbody>

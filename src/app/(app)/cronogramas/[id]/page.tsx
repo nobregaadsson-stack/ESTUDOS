@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Pencil } from "lucide-react";
 import { notFound } from "next/navigation";
 import { requireUser } from "@/lib/auth";
 import { prisma } from "@/lib/db";
@@ -6,6 +7,7 @@ import { addDias, diaKey, fmtData, fmtDiaSemana, fmtMin, inicioDoDia, inicioSema
 import { ABREV_SEMANA, COR_TIPO, dataDeKey, gradeDoMes, somaMeses } from "@/lib/cronograma-ui";
 import { PageHeader, Progress, Section, Stat, Tabs, pct } from "@/components/ui";
 import { TIPOS_ATIVIDADE } from "@/lib/constants";
+import { AtividadeIcon } from "@/components/icons";
 import { AtividadeLinha } from "@/components/cronograma-atividade";
 import { adicionarAtividade, editarCronograma, excluirCronograma, reprogramar } from "@/app/actions/cronogramas";
 
@@ -92,7 +94,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
           <div className="card space-y-3">
             {tipos.map((t) => (
               <div key={t.tipo} className="space-y-1">
-                <div className="flex justify-between text-sm"><span>{TIPOS_ATIVIDADE[t.tipo]?.icon} {TIPOS_ATIVIDADE[t.tipo]?.label ?? t.tipo}</span><span className="tabular-nums muted">{fmtMin(t.feito)} / {fmtMin(t.min)} · {Math.round((t.min / minTipoTotal) * 100)}%</span></div>
+                <div className="flex justify-between text-sm"><span className="inline-flex items-center gap-1.5"><AtividadeIcon tipo={t.tipo} size={14} className="muted" />{TIPOS_ATIVIDADE[t.tipo]?.label ?? t.tipo}</span><span className="tabular-nums muted">{fmtMin(t.feito)} / {fmtMin(t.min)} · {Math.round((t.min / minTipoTotal) * 100)}%</span></div>
                 <div className="h-2 w-full overflow-hidden rounded-full" style={{ background: "var(--surface-2)" }}>
                   <div className="h-full" style={{ width: `${(t.min / minTipoTotal) * 100}%`, background: `color-mix(in srgb, ${COR_TIPO[t.tipo] ?? "var(--accent)"} 35%, transparent)` }}>
                     <div className="h-full" style={{ width: `${t.min ? (t.feito / t.min) * 100 : 0}%`, background: COR_TIPO[t.tipo] ?? "var(--accent)" }} />
@@ -110,7 +112,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
           <form action={adicionarAtividade} className="mt-3 grid grid-cols-2 gap-3 text-sm">
             <input type="hidden" name="cronogramaId" value={c.id} />
             <label className="col-span-2"><span className="label">Título</span><input name="titulo" className="input" required maxLength={160} placeholder="Ex.: Revisar prisões cautelares" /></label>
-            <label><span className="label">Tipo</span><select name="tipo" className="select">{Object.entries(TIPOS_ATIVIDADE).map(([k, v]) => <option key={k} value={k}>{v.icon} {v.label}</option>)}</select></label>
+            <label><span className="label">Tipo</span><select name="tipo" className="select">{Object.entries(TIPOS_ATIVIDADE).map(([k, v]) => <option key={k} value={k}>{v.label}</option>)}</select></label>
             <label><span className="label">Disciplina</span><select name="disciplinaId" className="select"><option value="">—</option>{todasDisc.map((d) => <option key={d.id} value={d.id}>{d.nome}</option>)}</select></label>
             <label><span className="label">Dia</span><input type="date" name="data" className="input" defaultValue={diaKey()} required /></label>
             <label><span className="label">Duração (min)</span><input type="number" name="minutos" min={5} max={480} defaultValue={30} className="input" /></label>
@@ -119,7 +121,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
           </form>
         </details>
         <details className="card">
-          <summary className="cursor-pointer text-sm font-semibold">✎ Editar projeto</summary>
+          <summary className="cursor-pointer text-sm font-semibold"><Pencil size={14} className="mr-1.5 inline" />Editar projeto</summary>
           <form action={editarCronograma} className="mt-3 grid grid-cols-2 gap-3 text-sm">
             <input type="hidden" name="id" value={c.id} />
             <label className="col-span-2"><span className="label">Nome</span><input name="nome" className="input" defaultValue={c.nome} required maxLength={120} /></label>
@@ -153,7 +155,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
                 return (
                   <div key={diaKey(d)} className="card-flat overflow-visible" style={ehHoje ? { borderColor: "var(--accent)" } : undefined}>
                     <div className="flex items-center justify-between gap-3 border-b px-4 py-2 text-sm" style={{ borderColor: "var(--border)" }}>
-                      <span className="font-semibold capitalize">{fmtDiaSemana(d)} {ehHoje && <span className="badge badge-blue">Hoje</span>}</span>
+                      <span className="inline-block font-semibold first-letter:uppercase">{fmtDiaSemana(d)} {ehHoje && <span className="badge badge-blue">Hoje</span>}</span>
                       <span className="flex items-center gap-3 muted">{vivas.length ? <><span>{fmtMin(feitoDia)} / {fmtMin(minDia)}</span><span className="w-24"><Progress value={feitoDia} max={minDia || 1} /></span></> : "Sem estudo previsto"}</span>
                     </div>
                     {ats.length > 0 && <ul className="divide-y" style={{ borderColor: "var(--border)" }}>{ats.map((a) => <AtividadeLinha key={a.id} a={a} hoje={hoje} movidaPara={reprogramadasPara.get(a.id)} mostrarDisciplina />)}</ul>}
@@ -167,7 +169,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
         {visao === "mes" && (
           <>
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="text-sm font-semibold capitalize">{new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", month: "long", year: "numeric" }).format(grade.primeiro)}</div>
+              <div className="text-sm font-semibold first-letter:uppercase">{new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", month: "long", year: "numeric" }).format(grade.primeiro)}</div>
               <div className="flex gap-1"><Link className="btn btn-sm" href={base({ mes: String(mesOff - 1) })}>← Anterior</Link><Link className="btn btn-sm" href={base({ mes: "0" })}>Este mês</Link><Link className="btn btn-sm" href={base({ mes: String(mesOff + 1) })}>Próximo →</Link></div>
             </div>
             <div className="card-flat p-2">
@@ -190,7 +192,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
               </div>
             </div>
             <div className="card-flat overflow-visible">
-              <div className="border-b px-4 py-2 text-sm font-semibold capitalize" style={{ borderColor: "var(--border)" }}>{fmtDiaSemana(diaSel)}</div>
+              <div className="border-b px-4 py-2 text-sm font-semibold first-letter:uppercase" style={{ borderColor: "var(--border)" }}>{fmtDiaSemana(diaSel)}</div>
               {(() => {
                 const ats = mesAts.filter((a) => diaKey(a.data) === diaKey(diaSel));
                 return ats.length ? <ul className="divide-y" style={{ borderColor: "var(--border)" }}>{ats.map((a) => <AtividadeLinha key={a.id} a={a} hoje={hoje} mostrarDisciplina />)}</ul> : <div className="px-4 py-3 text-sm muted">Sem atividades neste dia.</div>;

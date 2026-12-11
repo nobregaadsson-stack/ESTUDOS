@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useRef, useState, useTransition } from "react";
+import { Star } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { salvarSimulado, finalizarSimulado } from "@/app/actions/simulados";
 
@@ -76,14 +77,14 @@ export function SimuladoRunner({ id, titulo, questoes, respostasIni, marcadasIni
           <div className="flex flex-wrap gap-2">
             <button className="btn btn-sm" onClick={() => setI(Math.max(0, i - 1))} disabled={i === 0}>← Anterior</button>
             <button className="btn btn-sm" onClick={() => setI(Math.min(questoes.length - 1, i + 1))} disabled={i === questoes.length - 1}>Próxima →</button>
-            <button className="btn btn-sm" onClick={toggleMarca}>{marc.includes(q.id) ? "★ Desmarcar revisão" : "☆ Marcar para revisar"}</button>
+            <button className="btn btn-sm" onClick={toggleMarca}><Star size={14} fill={marc.includes(q.id) ? "currentColor" : "none"} style={{ color: marc.includes(q.id) ? "var(--warn)" : undefined }} />{marc.includes(q.id) ? "Desmarcar revisão" : "Marcar para revisar"}</button>
             {resp[q.id] && <button className="btn btn-sm btn-ghost" onClick={limpar}>Limpar resposta</button>}
           </div>
         </div>
       </div>
       <aside className="space-y-4 lg:sticky lg:top-20 lg:self-start">
         <div className="card space-y-2 text-center">
-          <div className="text-xs font-semibold uppercase tracking-wide muted">{restante !== null ? "Tempo restante" : "Tempo decorrido"}</div>
+          <div className="text-xs font-semibold muted">{restante !== null ? "Tempo restante" : "Tempo decorrido"}</div>
           <div className="text-3xl font-semibold tabular-nums" style={{ color: restante !== null && restante < 300 ? "var(--bad)" : undefined }}>{fmt(restante ?? tempo)}</div>
           <div className="text-xs faint">{salvo === "salvando" ? "Salvando…" : salvo === "erro" ? "Falha ao salvar — tentaremos de novo" : "Progresso salvo automaticamente"}</div>
         </div>
@@ -94,7 +95,7 @@ export function SimuladoRunner({ id, titulo, questoes, respostasIni, marcadasIni
               <button key={x.id} onClick={() => setI(k)} aria-label={`Questão ${k + 1}`}
                 className="relative rounded-md border py-1 text-xs tabular-nums"
                 style={{ borderColor: k === i ? "var(--accent)" : "var(--border)", background: resp[x.id] ? "var(--accent-soft)" : "var(--surface)", fontWeight: k === i ? 700 : 400 }}>
-                {k + 1}{marc.includes(x.id) && <span className="absolute -right-1 -top-1 text-[10px]">★</span>}
+                {k + 1}{marc.includes(x.id) && <Star size={11} fill="currentColor" className="absolute -right-1 -top-1" style={{ color: "var(--warn)" }} />}
               </button>
             ))}
           </div>

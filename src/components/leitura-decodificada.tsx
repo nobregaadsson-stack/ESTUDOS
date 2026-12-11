@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { X } from "lucide-react";
 
 const CORES = [
   ["red", "Exceções e pegadinhas", "var(--hl-red-b)"],
@@ -77,11 +78,11 @@ export function HistoricoCobranca({ slug }: { slug: string }) {
     <aside className="no-print fixed inset-y-0 right-0 z-50 w-full max-w-md overflow-y-auto border-l p-4 font-sans text-sm shadow-2xl" style={{ background: "var(--surface)", borderColor: "var(--border)" }} aria-label="Histórico de cobrança">
       <div className="mb-3 flex items-start justify-between gap-2">
         <div>
-          <div className="text-xs font-semibold uppercase tracking-wide muted">Histórico de cobrança</div>
+          <div className="text-xs font-semibold muted">Histórico de cobrança</div>
           {h && <div className="mt-1 text-base font-semibold">“{h.expressao.length > 90 ? h.expressao.slice(0, 90) + "…" : h.expressao}”</div>}
           {h && <div className="text-xs muted">{h.dispositivo}</div>}
         </div>
-        <button className="btn btn-sm btn-ghost" onClick={fechar} aria-label="Fechar">✕</button>
+        <button className="btn btn-sm btn-ghost" onClick={fechar} aria-label="Fechar"><X size={16} /></button>
       </div>
       {carregando && <p className="muted">Buscando questões…</p>}
       {erro && <p style={{ color: "var(--bad)" }}>{erro}</p>}

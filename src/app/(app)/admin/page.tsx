@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PenLine, ScrollText, TriangleAlert } from "lucide-react";
 import { prisma } from "@/lib/db";
 import { fmtData } from "@/lib/dates";
 import { PageHeader, Stat, Section } from "@/components/ui";
@@ -25,9 +26,9 @@ export default async function Page() {
       </div>
       <Section title="Pendências">
         <ul className="card space-y-2 text-sm">
-          {versoesPend.map((v) => <li key={v.id}>📜 Versão {v.numero} de <Link className="link" href={`/admin/legislacao/${v.diplomaId}?versao=${v.id}`}>{rotuloLei(v.diploma)}</Link> aguardando aprovação</li>)}
-          {pendQ > 0 && <li>✍️ <Link className="link" href="/admin/questoes?status=PENDENTE_REVISAO">{pendQ} questão(ões) aguardando revisão</Link></li>}
-          {desat > 0 && <li>⚠️ <Link className="link" href="/admin/questoes?status=AFETADAS">{desat} questão(ões) vinculadas a dispositivos alterados</Link></li>}
+          {versoesPend.map((v) => <li key={v.id} className="flex items-center gap-1.5"><ScrollText size={14} className="muted" />Versão {v.numero} de <Link className="link" href={`/admin/legislacao/${v.diplomaId}?versao=${v.id}`}>{rotuloLei(v.diploma)}</Link> aguardando aprovação</li>)}
+          {pendQ > 0 && <li className="flex items-center gap-1.5"><PenLine size={14} className="muted" /><Link className="link" href="/admin/questoes?status=PENDENTE_REVISAO">{pendQ} questão(ões) aguardando revisão</Link></li>}
+          {desat > 0 && <li className="flex items-center gap-1.5"><TriangleAlert size={14} style={{ color: "var(--warn)" }} /><Link className="link" href="/admin/questoes?status=AFETADAS">{desat} questão(ões) vinculadas a dispositivos alterados</Link></li>}
           {!versoesPend.length && !pendQ && !desat && <li className="muted">Nenhuma pendência.</li>}
         </ul>
       </Section>

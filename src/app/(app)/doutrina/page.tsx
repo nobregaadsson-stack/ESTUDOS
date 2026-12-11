@@ -39,7 +39,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ d
       </form>
       {itens.length === 0 ? <Empty title="Nenhum registro" /> : [...grupos].map(([disc, ds]) => (
         <section key={disc} className="space-y-3">
-          <h2 className="text-sm font-semibold uppercase tracking-wide muted">{disc}</h2>
+          <h2 className="text-[15px] font-bold tracking-tight">{disc}</h2>
           {ds.map((d) => (
             <article key={d.id} className="card space-y-2">
               <div className="flex flex-wrap items-center gap-2"><h3 className="font-semibold">{d.assunto}</h3><span className={`badge ${ORIGEM_QUESTAO[d.origem]?.cls ?? ""}`}>{d.origem === "CONCURSO" ? "Cobrado em prova" : "Conteúdo da plataforma"}</span>{d.banca && <span className="badge">{d.banca.sigla}</span>}{d.ano && <span className="badge">{d.ano}</span>}{d.concurso && <span className="badge">{d.concurso.orgao} — {d.concurso.cargo}</span>}</div>

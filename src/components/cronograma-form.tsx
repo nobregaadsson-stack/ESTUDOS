@@ -1,5 +1,6 @@
 "use client";
 import { useActionState, useState } from "react";
+import { Check, Library, Target } from "lucide-react";
 import { criarCronograma } from "@/app/actions/cronogramas";
 
 type Disc = { id: string; nome: string };
@@ -64,7 +65,7 @@ export function CronogramaForm({ tipoInicial, disciplinas, diplomas, concursos, 
         {PASSOS.map((p, i) => (
           <li key={p.titulo}>
             <button type="button" onClick={() => setPasso(i)} className="card-flat flex w-full items-center gap-3 p-3 text-left" style={{ borderColor: i === passo ? "var(--accent)" : undefined, opacity: i > passo ? 0.75 : 1 }} aria-current={i === passo ? "step" : undefined}>
-              <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-xs font-semibold" style={{ background: i <= passo ? "var(--accent)" : "var(--surface-2)", color: i <= passo ? "#fff" : undefined }}>{i < passo ? "✓" : i + 1}</span>
+              <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-xs font-semibold" style={{ background: i <= passo ? "var(--accent)" : "var(--surface-2)", color: i <= passo ? "#fff" : undefined }}>{i < passo ? <Check size={13} strokeWidth={3} /> : i + 1}</span>
               <span className="min-w-0"><span className="block text-sm font-semibold">{p.titulo}</span><span className="block truncate text-xs muted">{p.dica}</span></span>
             </button>
           </li>
@@ -78,10 +79,10 @@ export function CronogramaForm({ tipoInicial, disciplinas, diplomas, concursos, 
           {/* 1 — Objetivo */}
           <div className={visivel(0)}>
             <div className="grid gap-3 md:grid-cols-2">
-              {([["EXTENSIVO", "📚", "Projeto extensivo", "Leitura completa das leis, intercalando disciplinas, com questões, flashcards e revisões. Ideal com meses de antecedência."], ["RETA_FINAL", "🎯", "Reta Final", "Foco nos artigos mais cobrados, com simulados periódicos e revisões rápidas. Ideal para as últimas semanas."]] as const).map(([v, ic, t, d]) => (
-                <label key={v} className="card cursor-pointer space-y-1" style={{ borderColor: tipo === v ? "var(--accent)" : undefined, boxShadow: tipo === v ? "0 0 0 1px var(--accent)" : undefined }}>
+              {([["EXTENSIVO", Library, "Projeto extensivo", "Leitura completa das leis, intercalando disciplinas, com questões, flashcards e revisões. Ideal com meses de antecedência."], ["RETA_FINAL", Target, "Reta Final", "Foco nos artigos mais cobrados, com simulados periódicos e revisões rápidas. Ideal para as últimas semanas."]] as const).map(([v, ic, t, d]) => (
+                <label key={v} className="card card-hover cursor-pointer space-y-1" style={{ borderColor: tipo === v ? "var(--accent)" : undefined, boxShadow: tipo === v ? "0 0 0 1px var(--accent)" : undefined }}>
                   <input type="radio" name="tipo" value={v} checked={tipo === v} onChange={() => setTipo(v)} className="sr-only" />
-                  <div className="text-2xl" aria-hidden>{ic}</div>
+                  <span className="icon-tile mb-2" style={{ background: tipo === v ? "var(--accent-soft)" : "var(--surface-2)", color: tipo === v ? "var(--accent)" : "var(--text-2)" }}>{(() => { const I = ic; return <I size={19} />; })()}</span>
                   <div className="font-semibold">{t}</div>
                   <p className="text-xs muted">{d}</p>
                 </label>
@@ -212,7 +213,7 @@ export function CronogramaForm({ tipoInicial, disciplinas, diplomas, concursos, 
 
         {/* Resumo lateral */}
         <aside className="card h-fit space-y-3 text-sm lg:sticky lg:top-4">
-          <div className="text-xs font-semibold uppercase tracking-wide muted">Resumo do plano</div>
+          <div className="text-xs font-semibold muted">Resumo do plano</div>
           <dl className="space-y-2">
             <div className="flex justify-between gap-2"><dt className="muted">Tipo</dt><dd className="font-medium">{tipo === "RETA_FINAL" ? "Reta Final" : "Extensivo"}</dd></div>
             {conc && <div className="flex justify-between gap-2"><dt className="muted">Concurso</dt><dd className="truncate text-right font-medium" title={conc.nome}>{conc.nome}</dd></div>}

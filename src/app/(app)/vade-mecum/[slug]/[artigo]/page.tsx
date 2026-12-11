@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Gavel, Hash, Layers } from "lucide-react";
 import { notFound } from "next/navigation";
 import { requireUser } from "@/lib/auth";
 import { prisma } from "@/lib/db";
@@ -68,9 +69,9 @@ export default async function Page({ params, searchParams }: { params: Promise<{
           </div>
           <div className="card space-y-3 text-sm">
             <div className="font-semibold">Conteúdos relacionados</div>
-            <div><div className="label">Jurisprudência</div>{juris.length ? juris.map((j) => <Link key={j.id} href={`/jurisprudencia/${j.id}`} className="link block">⚖️ {j.tribunal} {j.tipo === "SUMULA_VINCULANTE" ? "SV" : ""} {j.numero} — {j.titulo}</Link>) : <span className="faint">—</span>}</div>
-            <div><div className="label">Prazos e números</div>{tabelas.length ? tabelas.map((t) => <div key={t.id}>🔢 {t.assunto}: <strong>{t.valor}</strong></div>) : <span className="faint">—</span>}</div>
-            <div><div className="label">Flashcards</div>{nCards ? <Link href={`/flashcards/revisar?artigo=${art.id}`} className="link">🗂️ Revisar {nCards} cartão(ões)</Link> : <span className="faint">—</span>}</div>
+            <div><div className="label">Jurisprudência</div>{juris.length ? juris.map((j) => <Link key={j.id} href={`/jurisprudencia/${j.id}`} className="link flex items-center gap-1.5"><Gavel size={13} />{j.tribunal} {j.tipo === "SUMULA_VINCULANTE" ? "SV" : ""} {j.numero} — {j.titulo}</Link>) : <span className="faint">—</span>}</div>
+            <div><div className="label">Prazos e números</div>{tabelas.length ? tabelas.map((t) => <div key={t.id} className="flex items-baseline gap-1.5"><Hash size={12} className="muted" />{t.assunto}: <strong>{t.valor}</strong></div>) : <span className="faint">—</span>}</div>
+            <div><div className="label">Flashcards</div>{nCards ? <Link href={`/flashcards/revisar?artigo=${art.id}`} className="link inline-flex items-center gap-1.5"><Layers size={14} />Revisar {nCards} cartão(ões)</Link> : <span className="faint">—</span>}</div>
           </div>
         </aside>
       </div>

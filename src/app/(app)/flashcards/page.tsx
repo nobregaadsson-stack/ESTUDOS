@@ -2,7 +2,8 @@ import Link from "next/link";
 import { requireUser } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { criarCartao } from "@/app/actions/flashcards";
-import { PageHeader, Stat, Section } from "@/components/ui";
+import { PageHeader, Stat, Section, Progress } from "@/components/ui";
+import { ArrowRight, Layers, Play } from "lucide-react";
 
 export const metadata = { title: "Flashcards" };
 
@@ -22,22 +23,34 @@ export default async function Page() {
   return (
     <div className="space-y-6">
       <PageHeader title="Flashcards" subtitle="Repetição espaçada (SM-2 adaptado): avalie cada cartão como Errei, Difícil, Bom ou Fácil e o sistema agenda a próxima revisão."
-        actions={<Link href="/flashcards/revisar" className="btn btn-primary">▶ Revisar agora ({due + Math.min(novos, 20)})</Link>} />
+        actions={<Link href="/flashcards/revisar" className="btn btn-primary"><Play size={14} fill="currentColor" />Revisar agora ({due + Math.min(novos, 20)})</Link>} />
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
         <Stat label="Para revisar" value={due} /><Stat label="Novos disponíveis" value={novos} hint="Até 20 novos por sessão" />
         <Stat label="Revisados hoje" value={revHoje} /><Stat label="Meus cartões" value={meus.length} />
       </div>
       <Section title="Baralhos">
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="stagger grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {decks.map((d) => {
             const vencidos = d.flashcards.filter((f) => f.states[0] && f.states[0].due <= agora).length;
             const novosD = d.flashcards.filter((f) => !f.states[0]).length;
             return (
-              <div key={d.id} className="card space-y-2">
-                <div className="flex items-center gap-2"><span className="font-medium">🗂️ {d.nome}</span>{!d.ownerId && <span className="badge">plataforma</span>}</div>
-                <div className="flex gap-2 text-xs"><span className="badge">{d.flashcards.length} cartões</span><span className="badge badge-amber">{vencidos} para revisar</span><span className="badge badge-blue">{novosD} novos</span></div>
-                <Link href={`/flashcards/revisar?deck=${d.id}`} className="btn btn-sm">Estudar baralho</Link>
-              </div>
+              <Link key={d.id} href={`/flashcards/revisar?deck=${d.id}`} className="card card-hover group relative flex flex-col gap-3 overflow-hidden !pl-5">
+                <span className="absolute inset-y-0 left-0 w-1" style={{ background: d.ownerId ? "var(--series-3)" : "var(--accent)" }} aria-hidden />
+                <div className="flex items-start gap-3">
+                  <span className="icon-tile !h-9 !w-9" style={{ background: "var(--accent-soft)", color: "var(--accent)" }}><Layers size={17} /></span>
+                  <div className="min-w-0 flex-1">
+                    <div className="font-semibold leading-snug">{d.nome}</div>
+                    <div className="text-xs faint">{d.ownerId ? "Baralho pessoal" : "Baralho da plataforma"} · {d.flashcards.length} cartões</div>
+                  </div>
+                </div>
+                <div className="grid grid-cols-3 gap-2 text-center">
+                  <div><div className="text-lg font-bold tabular-nums">{d.flashcards.length - novosD}</div><div className="text-[11px] faint">Estudados</div></div>
+                  <div><div className="text-lg font-bold tabular-nums" style={{ color: vencidos ? "var(--warn)" : undefined }}>{vencidos}</div><div className="text-[11px] faint">Para revisar</div></div>
+                  <div><div className="text-lg font-bold tabular-nums">{novosD}</div><div className="text-[11px] faint">Novos</div></div>
+                </div>
+                <Progress value={d.flashcards.length - novosD} max={d.flashcards.length} />
+                <span className="inline-flex items-center gap-1 text-sm font-semibold link">Estudar baralho<ArrowRight size={14} className="transition-transform duration-200 group-hover:translate-x-1" /></span>
+              </Link>
             );
           })}
         </div>

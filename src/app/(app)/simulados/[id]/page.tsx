@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Star } from "lucide-react";
 import { notFound } from "next/navigation";
 import { requireUser } from "@/lib/auth";
 import { prisma, json } from "@/lib/db";
@@ -78,7 +79,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
               <summary className="flex cursor-pointer flex-wrap items-center gap-2 text-sm">
                 <span className="font-semibold">{k + 1}.</span>
                 <span className={`badge ${l.ok ? "badge-green" : l.r ? "badge-red" : "badge-gray"}`}>{l.ok ? "Acertou" : l.r ? "Errou" : "Em branco"}</span>
-                {marcadas.has(l.q.id) && <span className="badge badge-amber">★ Marcada</span>}
+                {marcadas.has(l.q.id) && <span className="badge badge-amber"><Star size={11} fill="currentColor" />Marcada</span>}
                 {l.q.origem === "IA" && <span className="badge badge-purple">GERADA POR IA</span>}
                 <span className="muted">{l.q.disciplina.nome}{ref(l.q) ? ` · ${ref(l.q)}` : ""}</span>
               </summary>

@@ -1,4 +1,7 @@
 import Link from "next/link";
+import { ListOrdered, Shuffle, CircleX, RotateCcw, Sparkles, Timer, SlidersHorizontal } from "lucide-react";
+
+const ICONE: Record<string, typeof ListOrdered> = { sequencial: ListOrdered, aleatorio: Shuffle, erros: CircleX, revisao: RotateCcw, "nao-respondidas": Sparkles };
 import type { FiltrosQuestao } from "@/lib/questoes";
 import type { opcoesFiltro } from "@/lib/questoes";
 
@@ -18,11 +21,14 @@ export function FiltrosQuestoes({ f, op, base = "/questoes" }: { f: FiltrosQuest
   const modo = f.modo ?? "sequencial";
   return (
     <div className="space-y-3">
-      <div className="flex flex-wrap gap-1">
-        {MODOS.map(([k, l, d]) => <Link key={k} href={qs({ modo: k })} title={d} className={`tab ${modo === k ? "tab-active" : ""}`}>{l}</Link>)}
-        <Link href="/simulados/novo" className="tab">Modo simulado ↗</Link>
+      <div className="flex flex-wrap items-center gap-2">
+        <div className="segmented">
+          {MODOS.map(([k, l, d]) => { const I = ICONE[k]; return <Link key={k} href={qs({ modo: k })} title={d} aria-current={modo === k ? "page" : undefined} className={modo === k ? "on" : ""}><I size={14} />{l}</Link>; })}
+        </div>
+        <Link href="/simulados/novo" className="btn btn-soft btn-sm"><Timer size={14} />Modo simulado</Link>
       </div>
       <form method="get" action={base} className="card grid grid-cols-2 gap-3 md:grid-cols-4 lg:grid-cols-6">
+        <div className="col-span-full -mb-1 flex items-center gap-2 text-sm font-semibold"><SlidersHorizontal size={15} className="muted" />Filtros</div>
         <input type="hidden" name="modo" value={modo} />
         {f.artigo && <input type="hidden" name="artigo" value={f.artigo} />}
         {f.caderno && <input type="hidden" name="caderno" value={f.caderno} />}

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { TriangleAlert } from "lucide-react";
 import type { Prisma } from "@prisma/client";
 import { requireUser } from "@/lib/auth";
 import { prisma } from "@/lib/db";
@@ -54,7 +55,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
                 {revisados.has(j.id) && <span className="badge badge-green">revisado</span>}
               </div>
               <div className="font-medium">{j.titulo}</div>
-              {j.situacao !== "VIGENTE" && <p className="rounded px-2 py-1 text-xs badge-red">⚠️ Entendimento {j.situacao.toLowerCase()} — não representa a posição atual do tribunal.{j.situacaoNota ? ` ${j.situacaoNota}` : ""}</p>}
+              {j.situacao !== "VIGENTE" && <p className="rounded px-2 py-1 text-xs badge-red"><TriangleAlert size={12} className="mr-1 inline" />Entendimento {j.situacao.toLowerCase()} — não representa a posição atual do tribunal.{j.situacaoNota ? ` ${j.situacaoNota}` : ""}</p>}
               <p className="text-sm muted">{j.resumo}</p>
               <div className="text-xs faint">{j.disciplina.nome} · {j.tipo === "JULGADO" ? `j. ${fmtData(j.dataJulgamento)}` : `aprovação ${fmtData(j.dataJulgamento)}`} · referência {fmtData(j.dataReferencia)}{j.dispositivos.length ? ` · ${j.dispositivos.map((d) => `${d.dispositivo.diploma.apelido} ${d.dispositivo.rotulo}`).join(", ")}` : ""}</div>
             </Link>

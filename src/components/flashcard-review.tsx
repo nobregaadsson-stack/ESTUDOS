@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState, useTransition } from "react";
+import { BookOpenText, Flag, PartyPopper, Star } from "lucide-react";
 import Link from "next/link";
 import { avaliarCartao, marcarCartao } from "@/app/actions/flashcards";
 import type { Nota } from "@/lib/srs";
@@ -29,7 +30,7 @@ export function RevisaoFlashcards({ fila }: { fila: CartaoFila[] }) {
   });
   if (!c) return (
     <div className="card py-12 text-center">
-      <div className="text-3xl">🎉</div>
+      <div className="grid h-14 w-14 place-items-center rounded-full" style={{ background: "color-mix(in srgb, var(--good) 14%, transparent)", color: "var(--good)" }}><PartyPopper size={26} /></div>
       <div className="mt-2 text-lg font-semibold">Fila de revisão concluída</div>
       <p className="text-sm muted">{feitos.total} cartão(ões) revisado(s) · {feitos.acertos} lembrados (Bom/Fácil).</p>
       <Link href="/flashcards" className="btn mt-4">Voltar aos baralhos</Link>
@@ -53,7 +54,7 @@ export function RevisaoFlashcards({ fila }: { fila: CartaoFila[] }) {
             <div className="label">Verso</div>
             <p className="law whitespace-pre-wrap text-lg">{c.verso}</p>
             {c.fundamento && <p className="text-sm muted">{c.fundamento}</p>}
-            {c.ref && (c.refHref ? <Link href={c.refHref} className="link text-sm" onClick={(e) => e.stopPropagation()}>📖 {c.ref}</Link> : <p className="text-sm">{c.ref}</p>)}
+            {c.ref && (c.refHref ? <Link href={c.refHref} className="link text-sm" onClick={(e) => e.stopPropagation()}><BookOpenText size={14} className="mr-1 inline" />{c.ref}</Link> : <p className="text-sm">{c.ref}</p>)}
           </div>
         ) : <p className="pt-6 text-sm faint">Clique ou pressione espaço para ver a resposta</p>}
       </div>
@@ -67,8 +68,8 @@ export function RevisaoFlashcards({ fila }: { fila: CartaoFila[] }) {
         </div>
       )}
       <div className="flex justify-center gap-2 text-sm">
-        <button className="btn btn-sm btn-ghost" onClick={async () => { await marcarCartao(c.id, "favorito", !fav); setFav(!fav); }}>{fav ? "★ Favorito" : "☆ Favoritar"}</button>
-        <button className="btn btn-sm btn-ghost" onClick={async () => { await marcarCartao(c.id, "dificil", !dif); setDif(!dif); }}>{dif ? "⚑ Marcado como difícil" : "⚐ Marcar como difícil"}</button>
+        <button className="btn btn-sm btn-ghost" onClick={async () => { await marcarCartao(c.id, "favorito", !fav); setFav(!fav); }}><Star size={14} fill={fav ? "currentColor" : "none"} style={{ color: fav ? "var(--warn)" : undefined }} />{fav ? "Favorito" : "Favoritar"}</button>
+        <button className="btn btn-sm btn-ghost" onClick={async () => { await marcarCartao(c.id, "dificil", !dif); setDif(!dif); }}><Flag size={14} fill={dif ? "currentColor" : "none"} style={{ color: dif ? "var(--bad)" : undefined }} />{dif ? "Marcado como difícil" : "Marcar como difícil"}</button>
       </div>
       <p className="text-center text-xs faint">Atalhos: espaço = virar · 1 Errei · 2 Difícil · 3 Bom · 4 Fácil</p>
     </div>

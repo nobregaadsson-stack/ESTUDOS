@@ -1,7 +1,9 @@
 import Link from "next/link";
+import { Check, ChevronsRight, Ellipsis, Undo2 } from "lucide-react";
 import { MenuDetalhes } from "@/components/menu-detalhes";
 import { fmtData } from "@/lib/dates";
 import { TIPOS_ATIVIDADE, STATUS_ATIVIDADE, linkAtividade } from "@/lib/constants";
+import { AtividadeTile } from "@/components/icons";
 import { COR_TIPO } from "@/lib/cronograma-ui";
 import { adiarAtividade, definirStatusAtividade, excluirAtividade, moverAtividade, registrarProgresso } from "@/app/actions/cronogramas";
 
@@ -21,8 +23,8 @@ export function AtividadeLinha({ a, hoje, movidaPara, mostrarDisciplina = false 
   const vencida = !repro && !feita && a.data < hoje;
   const cor = COR_TIPO[a.tipo] ?? "var(--accent)";
   return (
-    <li className={`group flex flex-wrap items-center gap-3 px-4 py-2.5 text-sm ${repro ? "opacity-60" : ""}`} style={{ borderLeft: `3px solid ${repro ? "var(--border)" : cor}` }}>
-      <span aria-hidden className="text-base">{TIPOS_ATIVIDADE[a.tipo]?.icon}</span>
+    <li className={`group flex flex-wrap items-center gap-3 px-4 py-2.5 text-sm transition-colors hover:bg-[var(--surface-2)] ${repro ? "opacity-60" : ""}`} style={{ borderLeft: `3px solid ${repro ? "var(--border)" : cor}` }}>
+      <AtividadeTile tipo={a.tipo} size={32} />
       <div className="min-w-0 flex-1">
         {repro ? <span className="line-through">{a.titulo}</span> : <Link href={linkAtividade({ ...a, id: a.id })} className={`hover:underline ${feita ? "line-through opacity-70" : ""}`}>{a.titulo}</Link>}
         <div className="text-xs faint">
@@ -37,11 +39,11 @@ export function AtividadeLinha({ a, hoje, movidaPara, mostrarDisciplina = false 
       <span className={`badge ${s.cls}`}>{s.label}</span>
       {!repro && (
         <div className="flex items-center gap-1">
-          {!feita && <form action={definirStatusAtividade}>{oculto("id", a.id)}{oculto("status", "CONCLUIDA")}<button className="btn btn-sm" title="Marcar como concluída">✓</button></form>}
-          {feita && <form action={definirStatusAtividade}>{oculto("id", a.id)}{oculto("status", "PENDENTE")}<button className="btn btn-sm btn-ghost" title="Desfazer conclusão">↺</button></form>}
-          {!feita && <form action={adiarAtividade}>{oculto("id", a.id)}{oculto("dias", 1)}<button className="btn btn-sm btn-ghost" title="Adiar para amanhã">→1d</button></form>}
-          <MenuDetalhes rotulo="⋯" ariaLabel="Mais ações">
-            <div className="card absolute right-0 z-20 mt-1 w-72 space-y-3 text-xs shadow-lg" style={{ padding: "0.75rem" }}>
+          {!feita && <form action={definirStatusAtividade}>{oculto("id", a.id)}{oculto("status", "CONCLUIDA")}<button className="btn btn-sm" title="Marcar como concluída" aria-label="Marcar como concluída"><Check size={14} strokeWidth={2.5} /></button></form>}
+          {feita && <form action={definirStatusAtividade}>{oculto("id", a.id)}{oculto("status", "PENDENTE")}<button className="btn btn-sm btn-ghost" title="Desfazer conclusão" aria-label="Desfazer conclusão"><Undo2 size={14} /></button></form>}
+          {!feita && <form action={adiarAtividade}>{oculto("id", a.id)}{oculto("dias", 1)}<button className="btn btn-sm btn-ghost" title="Adiar para amanhã" aria-label="Adiar para amanhã"><ChevronsRight size={14} />1d</button></form>}
+          <MenuDetalhes rotulo={<Ellipsis size={16} />} ariaLabel="Mais ações">
+            <div className="card menu-pop absolute right-0 z-20 mt-1 w-72 space-y-3 text-xs" style={{ padding: "0.75rem", boxShadow: "var(--shadow-lg)" }}>
               {!feita && (
                 <form action={moverAtividade} className="flex items-end gap-2">
                   {oculto("id", a.id)}

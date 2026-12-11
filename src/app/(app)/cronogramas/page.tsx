@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Plus } from "lucide-react";
 import { requireUser } from "@/lib/auth";
 import { diplomasPrincipais, resolverDiploma } from "@/lib/diplomas";
 import { prisma, json } from "@/lib/db";
@@ -51,11 +52,11 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ t
         subtitle={sp.tipo === "RETA_FINAL" ? "Concentra o tempo nos artigos com mais questões de concurso cadastradas na base, com simulados periódicos e revisões rápidas." : "Leitura integral dos artigos selecionados, intercalando disciplinas por peso, com questões, flashcards e revisões."} />
       {projetos.length > 0 && (
         <div className="card-flat mb-4 flex flex-wrap items-center gap-2 px-4 py-2.5 text-sm">
-          <span className="text-xs font-semibold uppercase tracking-wide muted">Meus projetos</span>
+          <span className="text-xs font-semibold muted">Meus projetos</span>
           {projetos.map((p) => <Link key={p.id} href={`/cronogramas/${p.id}`} className={`badge ${p.ativo ? "badge-green" : "badge-gray"} hover:underline`}>{p.nome}{p.ativo ? " · ativo" : ""}</Link>)}
         </div>
       )}
-      <details className="card mb-4 text-sm" open={!!naoEncontrada}><summary className="cursor-pointer font-semibold">＋ Precisa de outra lei? Inclua do acervo federal</summary>
+      <details className="card mb-4 text-sm" open={!!naoEncontrada}><summary className="flex cursor-pointer items-center gap-2 font-semibold"><Plus size={16} className="muted" />Precisa de outra lei? Inclua do acervo federal</summary>
       <form className="mt-3 flex flex-wrap items-end gap-2" action="/cronogramas">
         {sp.tipo && <input type="hidden" name="tipo" value={sp.tipo} />}{sp.edital && <input type="hidden" name="edital" value={sp.edital} />}
         <input type="hidden" name="extras" value={extras.join(",")} />

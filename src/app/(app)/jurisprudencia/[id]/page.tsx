@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Check, TriangleAlert } from "lucide-react";
 import { notFound } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import { requireUser } from "@/lib/auth";
@@ -27,10 +28,10 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
   return (
     <div className="space-y-6">
       <PageHeader title={j.titulo} subtitle={`${j.tribunal} · ${j.disciplina.nome}${j.assunto ? ` · ${j.assunto}` : ""}`} crumbs={[{ href: "/jurisprudencia", label: "Jurisprudência" }]}
-        actions={<form action={revisar}><input type="hidden" name="id" value={j.id} /><button className="btn btn-primary">✔ Registrar revisão{revisoes ? ` (${revisoes})` : ""}</button></form>} />
+        actions={<form action={revisar}><input type="hidden" name="id" value={j.id} /><button className="btn btn-primary"><Check size={15} />Registrar revisão{revisoes ? ` (${revisoes})` : ""}</button></form>} />
       <div className="grid gap-6 lg:grid-cols-3">
         <div className="space-y-4 lg:col-span-2">
-          {j.situacao !== "VIGENTE" && <div className="card badge-red text-sm"><strong>⚠️ Entendimento {j.situacao.toLowerCase()}.</strong> O texto abaixo é mantido para fins históricos e não representa a posição atual do tribunal.{j.situacaoNota ? ` ${j.situacaoNota}` : ""}</div>}
+          {j.situacao !== "VIGENTE" && <div className="card badge-red text-sm"><strong><TriangleAlert size={14} className="mr-1 inline" />Entendimento {j.situacao.toLowerCase()}.</strong> O texto abaixo é mantido para fins históricos e não representa a posição atual do tribunal.{j.situacaoNota ? ` ${j.situacaoNota}` : ""}</div>}
           <div className="card space-y-3">
             <div className="label">{j.tipo === "JULGADO" ? "Entendimento firmado / tese" : "Enunciado"}</div>
             <blockquote className="law border-l-4 pl-4" style={{ borderColor: "var(--accent)" }}>{j.entendimento}</blockquote>

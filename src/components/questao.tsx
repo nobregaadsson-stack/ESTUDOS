@@ -1,5 +1,6 @@
 "use client";
 import { DiffTexto } from "./diff";
+import { BookOpenText, Check, CircleCheck, CircleX, MessageSquare, NotebookPen, Star, TriangleAlert, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState, useTransition } from "react";
 import { responder, toggleFavorito, listarCadernos, adicionarAoCaderno, comentarQuestao, listarComentarios, type Correcao } from "@/app/actions/questoes";
@@ -21,9 +22,9 @@ export function QuestaoCard({ q, modo, indice, total }: { q: QuestaoView; modo: 
   const refazer = () => { setRes(null); setSel(null); t0.current = Date.now(); };
 
   return (
-    <article className="card space-y-4" id={`q-${q.id}`}>
+    <article className="card space-y-5 !p-5 sm:!p-6" id={`q-${q.id}`}>
       <header className="flex flex-wrap items-center gap-2 text-xs">
-        {indice !== undefined && <span className="font-semibold">Questão {indice + 1}{total ? ` de ${total}` : ""}</span>}
+        {indice !== undefined && <span className="mr-1 inline-flex items-center gap-1.5 text-[13px] font-bold"><span className="grid h-7 min-w-7 place-items-center rounded-lg px-1.5 text-xs" style={{ background: "var(--ink-soft)", color: "var(--ink)" }}>{indice + 1}</span>{total ? <span className="font-medium faint">de {total}</span> : null}</span>}
         <span className={`badge ${origem.cls}`} title={origem.desc}>{origem.label}</span>
         {q.banca && <span className="badge">{q.banca}</span>}
         {q.ano && <span className="badge">{q.ano}</span>}
@@ -32,7 +33,7 @@ export function QuestaoCard({ q, modo, indice, total }: { q: QuestaoView; modo: 
         <span className="badge">{q.disciplina}</span>
         {q.dispositivo && <span className="badge badge-blue">{q.diploma} · {q.dispositivo}</span>}
         {q.historico.total > 0 && <span className={`badge ${q.historico.ultima ? "badge-green" : "badge-red"}`}>Você: {q.historico.acertos}/{q.historico.total} acertos</span>}
-        <button className="ml-auto text-base" title={fav ? "Remover dos favoritos" : "Favoritar"} aria-label="Favoritar questão" onClick={async () => setFav(await toggleFavorito("QUESTAO", q.id))}>{fav ? "★" : "☆"}</button>
+        <button className="btn btn-ghost btn-icon ml-auto" title={fav ? "Remover dos favoritos" : "Favoritar"} aria-label="Favoritar questão" onClick={async () => setFav(await toggleFavorito("QUESTAO", q.id))}><Star size={17} fill={fav ? "currentColor" : "none"} style={{ color: fav ? "var(--warn)" : undefined }} /></button>
       </header>
 
       <div className="space-y-2">
@@ -45,7 +46,13 @@ export function QuestaoCard({ q, modo, indice, total }: { q: QuestaoView; modo: 
           {(["C", "E"] as const).map((op) => {
             const isSel = sel === op, isGab = res?.gabarito === op;
             const style = res ? (isGab ? { borderColor: "var(--good)", background: "color-mix(in srgb, var(--good) 12%, transparent)" } : isSel ? { borderColor: "var(--bad)", background: "color-mix(in srgb, var(--bad) 10%, transparent)" } : {}) : {};
-            return <button key={op} className="btn min-w-28 font-semibold" style={style} disabled={!!res || pending} onClick={() => enviar(op)}>{op === "C" ? "CERTO" : "ERRADO"}</button>;
+            const cor = op === "C" ? "var(--good)" : "var(--bad)";
+            return (
+              <button key={op} className="btn group min-w-32 !py-2.5 font-bold disabled:!opacity-100" style={style} disabled={!!res || pending} onClick={() => enviar(op)}>
+                <span className="grid h-5 w-5 place-items-center rounded-full transition-colors" style={{ background: `color-mix(in srgb, ${cor} 15%, transparent)`, color: cor }}>{op === "C" ? <Check size={13} strokeWidth={3} /> : <X size={13} strokeWidth={3} />}</span>
+                {op === "C" ? "Certo" : "Errado"}
+              </button>
+            );
           })}
         </div>
       ) : (
@@ -54,8 +61,8 @@ export function QuestaoCard({ q, modo, indice, total }: { q: QuestaoView; modo: 
             const isSel = sel === a.letra, isGab = res?.gabarito === a.letra;
             const style = res ? (isGab ? { borderColor: "var(--good)", background: "color-mix(in srgb, var(--good) 10%, transparent)" } : isSel ? { borderColor: "var(--bad)", background: "color-mix(in srgb, var(--bad) 8%, transparent)" } : {}) : {};
             return (
-              <button key={a.letra} disabled={!!res || pending} onClick={() => enviar(a.letra)} className="flex w-full items-start gap-3 rounded-lg border p-3 text-left text-sm transition-colors hover:bg-[var(--surface-2)]" style={{ borderColor: "var(--border)", ...style }}>
-                <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full border text-xs font-bold" style={{ borderColor: "var(--border)" }}>{a.letra}</span><span>{a.texto}</span>
+              <button key={a.letra} disabled={!!res || pending} onClick={() => enviar(a.letra)} className="group flex w-full items-start gap-3 rounded-xl border p-3.5 text-left text-sm transition-colors duration-150 hover:border-[var(--border-strong)] hover:bg-[var(--surface-2)] disabled:cursor-default" style={{ borderColor: "var(--border)", ...style }}>
+                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full border text-xs font-bold transition-colors duration-150 group-hover:border-[var(--ink)] group-hover:text-[var(--ink)]" style={{ borderColor: isGab && res ? "var(--good)" : "var(--border-strong)", background: isGab && res ? "var(--good)" : isSel ? "var(--surface-3)" : undefined, color: isGab && res ? "#fff" : undefined }}>{a.letra}</span><span>{a.texto}</span>
               </button>
             );
           })}
@@ -71,9 +78,9 @@ export function QuestaoCard({ q, modo, indice, total }: { q: QuestaoView; modo: 
 function Feedback({ res, q, onRefazer }: { res: Correcao; q: QuestaoView; onRefazer: () => void }) {
   const f = res.fundamento;
   return (
-    <div className="space-y-4 rounded-lg border p-4" style={{ borderColor: res.correta ? "var(--good)" : "var(--bad)" }}>
+    <div className={`fade-rise space-y-4 overflow-hidden rounded-xl border p-4 sm:p-5 ${res.correta ? "" : "shake"}`} style={{ borderColor: `color-mix(in srgb, ${res.correta ? "var(--good)" : "var(--bad)"} 45%, transparent)`, background: `color-mix(in srgb, ${res.correta ? "var(--good)" : "var(--bad)"} 5%, var(--surface))` }}>
       <div className="flex flex-wrap items-center gap-3">
-        <span className="text-lg font-semibold" style={{ color: res.correta ? "var(--good)" : "var(--bad)" }}>{res.correta ? "✔ Você acertou" : "✘ Você errou"}</span>
+        <span className="text-lg font-semibold" style={{ color: res.correta ? "var(--good)" : "var(--bad)" }}><span className="inline-flex items-center gap-1.5">{res.correta ? <CircleCheck size={17} /> : <CircleX size={17} />}{res.correta ? "Você acertou" : "Você errou"}</span></span>
         <span className="text-sm muted">Gabarito: <strong>{q.tipo === "CE" ? (res.gabarito === "C" ? "CERTO" : "ERRADO") : res.gabarito}</strong></span>
         <span className="text-xs faint">Seu histórico nesta questão: {res.historico.acertos}/{res.historico.total}</span>
         <button className="btn btn-sm ml-auto" onClick={onRefazer}>Refazer</button>
@@ -81,7 +88,7 @@ function Feedback({ res, q, onRefazer }: { res: Correcao; q: QuestaoView; onRefa
 
       {f && (
         <div>
-          <div className="mb-1 text-xs font-semibold uppercase tracking-wide muted">Fundamento legal — {f.diploma}, {f.rotulo}</div>
+          <div className="mb-1.5 text-xs font-semibold muted">Fundamento legal — {f.diploma}, {f.rotulo}</div>
           <blockquote className="law rounded-lg p-3 text-[0.98rem]" style={{ background: "var(--surface-2)" }}>
             {f.trechoIni !== null && f.trechoFim !== null ? (<>{f.texto.slice(0, f.trechoIni)}<mark className={res.alteracoes.some((a) => a.relevante) ? "hl-red" : "hl-blue"}>{f.texto.slice(f.trechoIni, f.trechoFim)}</mark>{f.texto.slice(f.trechoFim)}</>) : f.texto}
           </blockquote>
@@ -92,7 +99,7 @@ function Feedback({ res, q, onRefazer }: { res: Correcao; q: QuestaoView; onRefa
 
       {res.alteracoes.length > 0 && (
         <div className="space-y-2">
-          <div className="text-xs font-semibold uppercase tracking-wide muted">Alterações na literalidade</div>
+          <div className="text-xs font-semibold muted">Alterações na literalidade</div>
           {res.alteracoes.map((a, i) => (
             <div key={i} className="rounded-lg border p-3 text-sm" style={{ borderColor: "var(--border)" }}>
               <div className="mb-1 flex flex-wrap items-center gap-2">
@@ -109,7 +116,7 @@ function Feedback({ res, q, onRefazer }: { res: Correcao; q: QuestaoView; onRefa
         </div>
       )}
 
-      {res.pegadinha && <div className="text-sm"><span className="font-semibold">⚠ Pegadinha: </span>{res.pegadinha}</div>}
+      {res.pegadinha && <div className="text-sm"><span className="inline-flex items-center gap-1 font-semibold"><TriangleAlert size={14} />Pegadinha: </span>{res.pegadinha}</div>}
       {res.comentario && <div className="text-sm"><span className="font-semibold">Comentário: </span>{res.comentario}</div>}
       {q.tipo === "ME" && res.alternativas.some((a) => a.explicacao) && (
         <ul className="list-disc space-y-1 pl-5 text-sm">{res.alternativas.filter((a) => a.explicacao).map((a) => <li key={a.letra}><strong>{a.letra}:</strong> {a.explicacao}</li>)}</ul>
@@ -127,9 +134,9 @@ function Ferramentas({ q }: { q: QuestaoView }) {
   return (
     <div className="border-t pt-3 text-sm" style={{ borderColor: "var(--border)" }}>
       <div className="flex flex-wrap gap-2">
-        <button className="btn btn-sm btn-ghost" onClick={() => setAba(aba === "caderno" ? "" : "caderno")}>📒 Adicionar ao caderno</button>
-        <button className="btn btn-sm btn-ghost" onClick={() => setAba(aba === "comentarios" ? "" : "comentarios")}>💬 Comentários ({q.comentarios})</button>
-        {q.artigoId && q.diplomaSlug && <Link className="btn btn-sm btn-ghost" href={`/vade-mecum/${q.diplomaSlug}/${q.artigoId}`}>📖 Questões deste artigo</Link>}
+        <button className="btn btn-sm btn-ghost" onClick={() => setAba(aba === "caderno" ? "" : "caderno")}><NotebookPen size={15} />Adicionar ao caderno</button>
+        <button className="btn btn-sm btn-ghost" onClick={() => setAba(aba === "comentarios" ? "" : "comentarios")}><MessageSquare size={15} />Comentários ({q.comentarios})</button>
+        {q.artigoId && q.diplomaSlug && <Link className="btn btn-sm btn-ghost" href={`/vade-mecum/${q.diplomaSlug}/${q.artigoId}`}><BookOpenText size={15} />Questões deste artigo</Link>}
       </div>
       {aba === "caderno" && <AddCaderno questaoId={q.id} />}
       {aba === "comentarios" && <Comentarios questaoId={q.id} />}

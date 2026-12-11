@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Gavel } from "lucide-react";
 import { criarCartao } from "@/app/actions/flashcards";
 import { fmtData } from "@/lib/dates";
 
@@ -16,7 +17,7 @@ export function PainelArtigo({ slug, artigoId, rotulo, disciplinaId, incidencia,
   return (
     <aside className="no-print space-y-3 font-sans text-sm" aria-label={`Raio-X do ${rotulo}`}>
       <div className="card-flat space-y-1.5 p-3">
-        <div className="text-xs font-semibold uppercase tracking-wide muted">Raio-X do artigo</div>
+        <div className="text-xs font-semibold muted">Raio-X do artigo</div>
         <dl className="space-y-1 text-xs">
           <div className="flex justify-between gap-2"><dt className="muted">Questões cadastradas</dt><dd className="font-semibold">{total}</dd></div>
           <div className="flex justify-between gap-2"><dt className="muted">Banca que mais cobrou</dt><dd className="font-semibold">{bancaTop ? `${bancaTop.sigla} (${bancaTop.n})` : "—"}</dd></div>
@@ -28,7 +29,7 @@ export function PainelArtigo({ slug, artigoId, rotulo, disciplinaId, incidencia,
 
       {pontos.length > 0 && (
         <div className="card-flat space-y-1.5 p-3">
-          <div className="text-xs font-semibold uppercase tracking-wide muted">Pontos de atenção</div>
+          <div className="text-xs font-semibold muted">Pontos de atenção</div>
           <ul className="space-y-1 text-xs">
             {pontos.map((p, i) => (
               <li key={i} className="flex gap-2"><span className="dot mt-1 shrink-0" style={{ background: cores[p.cls] }} /><span>{p.texto}{p.auto && <span className="faint"> · automático</span>}</span></li>
@@ -39,10 +40,10 @@ export function PainelArtigo({ slug, artigoId, rotulo, disciplinaId, incidencia,
       )}
 
       <div className="card-flat space-y-1.5 p-3">
-        <div className="text-xs font-semibold uppercase tracking-wide muted">Atalhos</div>
+        <div className="text-xs font-semibold muted">Atalhos</div>
         <div className="flex flex-col gap-1 text-xs">
           {total > 0 ? <Link href={`/vade-mecum/${slug}/${artigoId}`} className="link">Ver questões deste artigo ({total})</Link> : <span className="faint">Sem questões cadastradas</span>}
-          {jurisprudencias.length > 0 ? jurisprudencias.slice(0, 3).map((j) => <Link key={j.id} href={`/jurisprudencia/${j.id}`} className="link truncate" title={j.titulo}>⚖ {j.titulo}</Link>) : <span className="faint">Sem jurisprudência vinculada</span>}
+          {jurisprudencias.length > 0 ? jurisprudencias.slice(0, 3).map((j) => <Link key={j.id} href={`/jurisprudencia/${j.id}`} className="link truncate" title={j.titulo}><Gavel size={12} className="mr-1 inline" />{j.titulo}</Link>) : <span className="faint">Sem jurisprudência vinculada</span>}
           {jurisprudencias.length > 3 && <span className="faint">+{jurisprudencias.length - 3} julgado(s)</span>}
           {flashcards > 0 && <Link href="/flashcards" className="link">Flashcards deste artigo ({flashcards})</Link>}
         </div>

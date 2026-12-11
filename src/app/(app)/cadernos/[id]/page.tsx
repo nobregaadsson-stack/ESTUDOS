@@ -21,7 +21,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
   if (!c) notFound();
   return (
     <div className="space-y-6">
-      <PageHeader title={`📒 ${c.nome}`} subtitle={c.descricao} crumbs={[{ href: "/cadernos", label: "Meus cadernos" }]} actions={<Link href={`/questoes?caderno=${c.id}`} className="btn btn-primary">Resolver caderno</Link>} />
+      <PageHeader title={c.nome} subtitle={c.descricao} crumbs={[{ href: "/cadernos", label: "Meus cadernos" }]} actions={<Link href={`/questoes?caderno=${c.id}`} className="btn btn-primary">Resolver caderno</Link>} />
       {c.questoes.length === 0 ? <Empty title="Caderno vazio">Adicione questões pelo botão “Adicionar ao caderno”.</Empty> : (
         <div className="card-flat overflow-x-auto"><table className="table"><thead><tr><th>Questão</th><th>Diploma</th><th>Banca</th><th></th></tr></thead><tbody>
           {c.questoes.map(({ questao: q }) => (

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Check, Gavel, StickyNote, TriangleAlert } from "lucide-react";
 import { LegendaDestaques } from "@/components/legenda-destaques";
 import { notFound } from "next/navigation";
 import { requireUser } from "@/lib/auth";
@@ -32,8 +33,8 @@ export default async function Page({ params, searchParams }: { params: Promise<{
   const fonteNome = d.fonteUrl ? (d.fonteUrl.includes("planalto.gov.br") ? "Portal da Legislação (Planalto)" : d.fonteUrl.includes("normas.leg.br") ? "normas.leg.br (LexML)" : "fonte oficial") : null;
   const avisos = (
     <>
-      {d.revogada && <div className="rounded-lg px-4 py-3 text-sm badge-red">⚠ Norma registrada como <strong>revogada</strong> pela fonte. O texto é mantido para consulta histórica e não deve ser estudado como direito vigente.</div>}
-      {d.origem && versao.aviso && <div className="rounded-lg px-4 py-3 text-sm badge-amber">⚠ {versao.aviso}</div>}
+      {d.revogada && <div className="rounded-lg px-4 py-3 text-sm badge-red"><TriangleAlert size={14} className="mr-1 inline" />Norma registrada como <strong>revogada</strong> pela fonte. O texto é mantido para consulta histórica e não deve ser estudado como direito vigente.</div>}
+      {d.origem && versao.aviso && <div className="rounded-lg px-4 py-3 text-sm badge-amber"><TriangleAlert size={14} className="mr-1 inline" />{versao.aviso}</div>}
     </>
   );
   if (!disps.length) return <div className="space-y-6"><PageHeader title={rotuloLei(d)} subtitle={d.ementa ?? undefined} crumbs={[{ href: "/legislacao", label: "Legislação" }]} />{avisos}<Empty title="Texto ainda não importado">{d.fonteUrl ? <>Consulte o texto na <a className="link" href={d.fonteUrl} target="_blank" rel="noreferrer">{fonteNome}</a>. </> : null}O administrador pode importar o texto oficial pelo painel.</Empty></div>;
@@ -101,7 +102,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
         crumbs={[{ href: "/legislacao", label: "Legislação Decodificada" }, { href: `/legislacao/${slug}`, label: rotuloLei(d) }]}
         actions={<div className="no-print flex gap-2"><Link href={`/vade-mecum/${slug}`} className="btn">Questões</Link><Link href={`/raio-x?lei=${slug}`} className="btn">Raio-X</Link></div>} />
       <div className="no-print space-y-2">{avisos}</div>
-      {alterado.length > 0 && <div className="no-print rounded-lg px-4 py-3 text-sm badge-amber">⚠ Esta legislação sofreu alterações registradas na plataforma ({alterado.length} dispositivo(s)) desde a última versão que você estudou. Os dispositivos alterados estão sinalizados.</div>}
+      {alterado.length > 0 && <div className="no-print rounded-lg px-4 py-3 text-sm badge-amber"><TriangleAlert size={14} className="mr-1 inline" />Esta legislação sofreu alterações registradas na plataforma ({alterado.length} dispositivo(s)) desde a última versão que você estudou. Os dispositivos alterados estão sinalizados.</div>}
       {(modo === "cores" || modo === "negrito" || modo === "comentada") && <LegendaDestaques questoes={questoes.length} automatico={inicioEspecial !== null} className="no-print" />}
       {(modo === "cores" || modo === "negrito" || modo === "comentada") && <ControleDestaques alvoId="leitura-raiz" />}
       {de > 0 && <div className="no-print rounded-lg px-4 py-2 text-sm badge-blue">Meta do cronograma: leitura dos arts. {de} a {ate}. A leitura é registrada automaticamente após alguns segundos em cada artigo.</div>}
@@ -132,7 +133,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
     if (!qs.length && !juris.length) return <p className="no-print mt-3 rounded-lg p-3 font-sans text-xs muted" style={{ background: "var(--surface-2)" }}>Lei comentada: ainda não há questões comentadas nem jurisprudência vinculadas a este artigo.</p>;
     return (
       <div className="no-print mt-3 space-y-2 rounded-lg p-3 font-sans text-sm" style={{ background: "var(--surface-2)" }}>
-        <div className="text-xs font-semibold uppercase tracking-wide muted">Comentários, pegadinhas e questões</div>
+        <div className="text-xs font-semibold muted">Comentários, pegadinhas e questões</div>
         {qs.slice(0, 5).map((q) => (
           <div key={q.id} className="space-y-1 border-t pt-2 first:border-t-0 first:pt-0" style={{ borderColor: "var(--border)" }}>
             <div className="flex flex-wrap gap-1.5 text-xs"><span className="badge">{q.origem === "CONCURSO" ? "Concurso" : q.origem === "IA" ? "Inédita (IA)" : "Inédita"}</span>{q.banca && <span className="badge">{q.banca.sigla}</span>}{q.ano && <span className="badge">{q.ano}</span>}<span className="badge">Gabarito: {q.tipo === "CE" ? (q.gabaritoCE === "C" ? "Certo" : "Errado") : q.alternativas.find((a) => a.correta)?.letra ?? "—"}</span></div>
@@ -142,7 +143,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
           </div>
         ))}
         {qs.length > 5 && <p className="text-xs faint">+{qs.length - 5} questão(ões) em “Resolver questões”.</p>}
-        {juris.slice(0, 3).map((j) => <p key={j.id} className="text-xs">⚖ <Link href={`/jurisprudencia/${j.id}`} className="link">{j.titulo}</Link></p>)}
+        {juris.slice(0, 3).map((j) => <p key={j.id} className="text-xs"><Gavel size={12} className="mr-1 inline muted" /><Link href={`/jurisprudencia/${j.id}`} className="link">{j.titulo}</Link></p>)}
       </div>
     );
   }
@@ -150,7 +151,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
   function itemMenu(a: (typeof disps)[number]) {
     const n = inc.porArtigo.get(a.id)?.total ?? 0;
     const fora = de && (a.numeroArtigo! < de || a.numeroArtigo! > ate);
-    return <a key={a.id} href={`#${a.id}`} className={`flex items-center justify-between rounded px-2 py-1 hover:bg-[var(--surface-2)] ${fora ? "opacity-50" : ""}`}><span>{lidoMap.has(a.id) ? "✔ " : ""}{a.rotulo}</span>{n > 0 && <span className="badge">{n}</span>}</a>;
+    return <a key={a.id} href={`#${a.id}`} className={`flex items-center justify-between rounded px-2 py-1 hover:bg-[var(--surface-2)] ${fora ? "opacity-50" : ""}`}><span className="inline-flex items-center gap-1">{lidoMap.has(a.id) && <Check size={12} style={{ color: "var(--good)" }} />}{a.rotulo}</span>{n > 0 && <span className="badge">{n}</span>}</a>;
   }
 
   // Menu lateral por Parte › Título › Capítulo (Código Penal): títulos da Parte Especial abertos, os demais recolhidos.
@@ -200,7 +201,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
             );
           })()}
           {modo === "comentada" && ehEspecial(x) && <Comentarios qs={comentPorArt.get(x.id) ?? []} juris={jurPorArt.get(x.id) ?? []} />}
-          {modo === "anotacoes" && notasArt.map((n) => <p key={n.id} className="mt-2 rounded-lg p-2 font-sans text-sm" style={{ background: "var(--hl-user)" }}>📝 <strong>{rotuloDe.get(n.dispositivoId)}:</strong> {n.texto}</p>)}
+          {modo === "anotacoes" && notasArt.map((n) => <p key={n.id} className="mt-2 rounded-lg p-2 font-sans text-sm" style={{ background: "var(--hl-user)" }}><StickyNote size={13} className="mr-1 inline" /><strong>{rotuloDe.get(n.dispositivoId)}:</strong> {n.texto}</p>)}
           {modo !== "impressao" && <div className="mt-3 border-t pt-2" style={{ borderColor: "var(--border)" }}>
             <AcoesArtigo artigoId={x.id} slug={slug} favorito={favSet.has(x.id)} lido={lidoMap.has(x.id)} temDestaque={marcas.some((m) => partes.some((p) => p.id === m.dispositivoId))}
               notas={notasArt.map((n) => ({ id: n.id, texto: n.texto, dispositivoId: n.dispositivoId, rotulo: rotuloDe.get(n.dispositivoId) ?? "" }))}

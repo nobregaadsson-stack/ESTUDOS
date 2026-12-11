@@ -20,7 +20,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Fil
       <FiltrosQuestoes f={f} op={op} />
       <p className="text-sm muted">{total} questão(ões) encontrada(s){total > itens.length ? ` · exibindo ${itens.length}` : ""}.</p>
       {itens.length === 0 ? (
-        <Empty title="Nenhuma questão encontrada">{modo === "erros" ? "Você não tem questões erradas com esses filtros. 🎉" : modo === "revisao" ? "Resolva questões primeiro: o modo revisão usa o seu histórico." : "Ajuste os filtros ou cadastre questões no painel administrativo."}</Empty>
+        <Empty title="Nenhuma questão encontrada">{modo === "erros" ? "Você não tem questões erradas com esses filtros." : modo === "revisao" ? "Resolva questões primeiro: o modo revisão usa o seu histórico." : "Ajuste os filtros ou cadastre questões no painel administrativo."}</Empty>
       ) : (
         <div className="space-y-4">{itens.map((q, i) => <QuestaoCard key={q.id + modo} q={q} modo={modo.toUpperCase()} indice={i} total={total} />)}</div>
       )}

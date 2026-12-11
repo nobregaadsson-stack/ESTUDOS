@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState, useTransition } from "react";
+import { Maximize, Play } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { registrarTempoEstudo } from "@/app/actions/cronogramas";
 
@@ -56,7 +57,7 @@ export function CronogramaTimer({ atividades }: { atividades: Opcao[] }) {
   const alvo = atividades.find((a) => a.id === est.atividadeId)?.titulo;
   const controles = (grande = false) => (
     <div className={`flex flex-wrap items-center gap-2 ${grande ? "justify-center" : ""}`}>
-      {rodando ? <button type="button" className={`btn ${grande ? "btn-lg" : "btn-sm"}`} onClick={pausar}>⏸ Pausar</button> : <button type="button" className={`btn btn-primary ${grande ? "btn-lg" : "btn-sm"}`} onClick={iniciar}>▶ {seg ? "Continuar" : "Iniciar"}</button>}
+      {rodando ? <button type="button" className={`btn ${grande ? "btn-lg" : "btn-sm"}`} onClick={pausar}>⏸ Pausar</button> : <button type="button" className={`btn btn-primary ${grande ? "btn-lg" : "btn-sm"}`} onClick={iniciar}><Play size={grande ? 18 : 13} fill="currentColor" />{seg ? "Continuar" : "Iniciar"}</button>}
       {seg > 0 && <button type="button" className={`btn ${grande ? "btn-lg" : "btn-sm"}`} onClick={encerrar} disabled={pend}>⏹ Encerrar e registrar</button>}
     </div>
   );
@@ -65,7 +66,7 @@ export function CronogramaTimer({ atividades }: { atividades: Opcao[] }) {
     <>
       <div className="card flex flex-wrap items-center gap-4" style={{ padding: "0.9rem 1.1rem" }}>
         <div>
-          <div className="text-xs font-semibold uppercase tracking-wide muted">Cronômetro de estudo</div>
+          <div className="text-xs font-semibold muted">Cronômetro de estudo</div>
           <div className="text-3xl font-semibold tabular-nums" style={{ letterSpacing: "0.02em" }} aria-live="off">{pronto ? fmt(seg) : "00:00"}</div>
         </div>
         <div className="min-w-[12rem] flex-1">
@@ -76,7 +77,7 @@ export function CronogramaTimer({ atividades }: { atividades: Opcao[] }) {
         </div>
         <div className="flex flex-wrap items-center gap-2">
           {controles()}
-          <button type="button" className="btn btn-sm btn-ghost" onClick={() => setFoco(true)} title="Tela cheia, sem distrações">⛶ Modo foco</button>
+          <button type="button" className="btn btn-sm btn-ghost" onClick={() => setFoco(true)} title="Tela cheia, sem distrações"><Maximize size={14} />Modo foco</button>
         </div>
       </div>
 
