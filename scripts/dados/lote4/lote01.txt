@@ -1,0 +1,100 @@
+0|gerais|Língua Portuguesa — Figuras de linguagem
+1|gerais|Língua Portuguesa — Ambiguidade
+2|gerais|Língua Portuguesa — Semântica
+3|gerais|Língua Portuguesa — Estrangeirismos
+4|gerais|Língua Portuguesa — Conectivos
+5|gerais|Língua Portuguesa — Argumentação
+6|gerais|Língua Portuguesa — Ortografia
+7|gerais|Língua Portuguesa — Interpretação de texto
+8|gerais|Raciocínio lógico — Proposições
+9|gerais|Matemática — Problemas
+10|gerais|Matemática — Problemas
+11|gerais|Matemática — Equações
+12|gerais|Matemática — Probabilidade
+13|gerais|Atualidades — Amazônia
+14|gerais|História do Amazonas
+15|gerais|História do Amazonas
+16|gerais|Informática — Microsoft Word
+17|gerais|Informática — Planilhas eletrônicas
+18|gerais|Informática — Planilhas eletrônicas
+19|gerais|Administração — Funções administrativas
+20|gerais|Administração — Papéis gerenciais
+21|gerais|Administração — Funções administrativas
+22|gerais|Administração — Organização
+23|gerais|Administração — Níveis organizacionais
+24|gerais|Administração — Departamentalização
+25|gerais|Administração — Controle
+26|gerais|Administração — Controle
+27|gerais|Administração — Motivação
+28|gerais|Administração — Comunicação
+29|gerais|Arquivologia — Lei de Arquivos (Lei 8.159/1991)
+30|gerais|Arquivologia
+31|gerais|Arquivologia
+32|gerais|Arquivologia — Ciclo vital dos documentos
+33|gerais|Arquivologia — Classificação
+34|gerais|Arquivologia — Valor dos documentos
+35|gerais|Arquivologia
+36|gerais|Arquivologia
+37|gerais|Arquivologia — Documentos de guarda permanente
+38|dc|Direitos sociais
+39|dc|Direitos fundamentais
+40|dc|Direitos fundamentais
+41|dc|Nacionalidade
+42|dc|Organização sindical
+43|dc|Temas constitucionais
+44|dc|Servidores públicos — Teto remuneratório
+45|dc|Orçamento — Medidas provisórias
+46|dc|Poder Executivo — Decreto
+47|dc|Imunidades parlamentares
+48|dp|Excludentes de ilicitude
+49|dp|Culpabilidade
+50|dp|Parte especial do Direito Penal
+51|dp|Crimes hediondos
+52|dp|Crimes contra o patrimônio
+53|dp|Parte especial do Direito Penal
+54|dpp|Prisão em flagrante
+55|dp|Aplicação da pena
+56|dp|Teoria do crime
+57|dp|Parte especial do Direito Penal
+58|dpp|Atribuições da autoridade policial
+59|dpp|Inquérito policial
+60|dpp|Interceptação telefônica
+61|dpp|Busca e apreensão
+62|dpp|Prisão preventiva
+63|dadm|Descentralização e desconcentração
+64|dadm|Atos administrativos
+65|dadm|Contratos administrativos
+66|dadm|Bens públicos
+67|dadm|Improbidade administrativa
+68|dadm|Improbidade administrativa
+69|dadm|Licitação (Lei 14.133/2021)
+70|dadm|Processo administrativo disciplinar
+71|gerais|Língua Portuguesa — Classes de palavras
+72|gerais|Língua Portuguesa — Voz passiva
+73|gerais|Língua Portuguesa — Locuções
+74|gerais|Língua Portuguesa — Reescrita de frases
+75|gerais|Língua Portuguesa — Pontuação
+76|gerais|Raciocínio lógico — Análise combinatória
+77|gerais|Raciocínio lógico — Análise combinatória
+78|gerais|Raciocínio lógico — Problemas
+79|gerais|Raciocínio lógico — Dedução
+80|gerais|Atualidades
+81|gerais|Atualidades
+82|gerais|Informática — Segurança da informação
+83|gerais|Informática — Windows
+84|gerais|Informática — Internet e intranet
+85|gerais|Informática — Apresentações
+86|instit|Legislação da Polícia Civil da Bahia
+87|dh|Estatuto da Igualdade Racial (Lei 12.288/2010)
+88|dh|Convenção sobre a Eliminação da Discriminação contra a Mulher
+89|medlegal|Identificação humana
+90|dadm|Provimento de cargos
+91|instit|Estatuto dos servidores da Bahia
+92|instit|Processo administrativo estadual (Bahia)
+93|instit|Lei Orgânica da Polícia Civil da Bahia
+94|dadm|Processo administrativo disciplinar
+95|leg|Estatuto da Advocacia
+96|dadm|Administração indireta
+97|dadm|Atos administrativos
+98|dadm|Licitação
+99|dc|Controle externo

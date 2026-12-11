@@ -1,0 +1,80 @@
+70|instit|Processo administrativo da Bahia (Lei 12.209/2011)
+71|dadm|Licitação (Lei 14.133/2021)
+72|demp|Falência
+73|dciv|Obrigações
+74|dc|Ordem social
+75|dpp|Jurisprudência dos tribunais superiores (processo penal)
+76|dp|Excludentes de ilicitude
+77|dp|Excludentes de ilicitude
+78|dp|Crime impossível
+79|dp|Prescrição
+80|dp|Roubo
+81|dpp|Lei Maria da Penha
+82|dp|Crimes contra a administração pública
+83|dp|Falso testemunho ou falsa perícia
+84|dpp|Procedimentos
+85|dpp|Inquérito policial
+86|dpp|Prisão em flagrante
+87|dpp|Inquérito policial
+88|dc|Remédios constitucionais
+89|dc|Recursos extraordinário e especial
+90|dtrib|Pagamento e compensação do crédito tributário
+91|dtrib|Imunidades tributárias
+92|dtrib|Espécies tributárias
+93|damb|Lei de Crimes Ambientais (Lei 9.605/1998)
+94|damb|Competência em matéria ambiental
+95|damb|Infrações administrativas ambientais (Decreto 6.514/2008)
+96|dp|Excludentes de ilicitude
+97|dp|Corrupção de menores
+98|damb|Lei de Crimes Ambientais (Lei 9.605/1998)
+99|dpp|Lei Maria da Penha
+100|leg|Crimes de trânsito
+101|gerais|Raciocínio lógico e matemático
+102|gerais|Raciocínio lógico e matemático
+103|gerais|Atualidades
+104|medlegal|Tanatologia forense
+105|medlegal|Traumatologia forense
+106|instit|Legislação do Estado da Bahia
+107|gerais|Contabilidade
+108|dtrib|Espécies tributárias
+109|dadm|Licitação (Lei 14.133/2021)
+110|dadm|Organização da Administração Pública
+111|dadm|Poderes da Administração
+112|dadm|Agentes públicos
+113|dadm|Organização da Administração Pública
+114|dc|Ação popular
+115|dp|Princípio da insignificância
+116|dp|Tempo do crime
+117|dp|Excludentes de ilicitude
+118|dp|Erro de tipo e erro de proibição
+119|dp|Concurso de crimes
+120|dp|Apropriação indébita
+121|dp|Concussão
+122|dp|Crimes contra a honra
+123|dpp|Nulidades
+124|dpp|Recursos
+125|dpp|Recursos
+126|dpp|Fiança
+127|dpp|Prisão domiciliar
+128|dpp|Acordo de não persecução penal
+129|dpp|Inquérito policial
+130|dp|Crimes hediondos
+131|dpp|Lei Maria da Penha
+132|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+133|gerais|Raciocínio lógico e matemático
+134|dc|Competências legislativas
+135|instit|Constituição do Estado do Ceará
+136|dc|Processo legislativo
+137|dadm|Processo administrativo (Lei 9.784/1999)
+138|dadm|Processo administrativo (Lei 9.784/1999)
+139|dadm|Intervenção do Estado na propriedade
+140|dadm|Processo administrativo disciplinar
+141|dp|Teoria do crime
+142|dp|Escolas penais
+143|dp|Princípio da insignificância
+144|dp|Código Penal (parte geral)
+145|dp|Lei penal no espaço
+146|dp|Crimes contra o respeito aos mortos
+147|dpp|Ação penal
+148|dpp|Juizados Especiais Criminais (Lei 9.099/1995)
+149|dpp|Provas

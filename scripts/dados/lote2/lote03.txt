@@ -1,0 +1,85 @@
+170|damb|Crimes ambientais
+171|damb|Crimes ambientais
+172|damb|ICMBio
+173|damb|Crimes ambientais
+174|damb|Infrações administrativas ambientais
+175|dh|Convenção contra a Tortura
+176|dh|Uso da força por agentes estatais
+177|dh|Declaração Universal dos Direitos Humanos
+178|dpp|Busca pessoal
+179|dh|Direitos das pessoas presas
+180|gerais|História de Goiás
+181|gerais|História de Goiás
+182|gerais|História de Goiás
+183|gerais|Cultura de Goiás
+184|gerais|Geografia de Goiás
+185|instit|Lei Orgânica da Polícia Civil de Goiás
+186|instit|Lei Orgânica da Polícia Civil de Goiás
+187|instit|Responsabilização administrativa de servidores (Goiás)
+188|instit|Regime jurídico dos servidores de Goiás
+189|instit|Processo administrativo (Goiás)
+190|gerais|Língua Portuguesa — Orações
+191|gerais|Língua Portuguesa — Reescrita de frases
+192|gerais|Língua Portuguesa — Classes gramaticais
+193|gerais|Informática — Redes de computadores
+194|gerais|Informática — Linux
+195|instit|Lei Orgânica da Polícia Civil do Pará
+196|instit|Lei Orgânica da Polícia Civil do Pará
+197|instit|Lei Orgânica da Polícia Civil do Pará
+198|instit|Lei Orgânica da Polícia Civil do Pará
+199|dadm|Licitação (pregão)
+200|dadm|Responsabilidade civil do Estado
+201|dadm|Processo administrativo
+202|dc|Classificação das constituições
+203|dc|Teoria da Constituição
+204|dc|Neoconstitucionalismo
+205|dc|Direitos fundamentais
+206|dc|Presidente da República
+207|dc|Controle de constitucionalidade
+208|dc|Estado de defesa
+209|dp|Parte geral do Direito Penal
+210|dp|Concurso de pessoas
+211|dp|Parte geral do Direito Penal
+212|dp|Crimes contra o patrimônio
+213|dp|Concurso de pessoas
+214|dp|Parte geral do Direito Penal
+215|dp|Prescrição
+216|dp|Parte geral do Direito Penal
+217|dp|Parte geral do Direito Penal
+218|dpp|Inquérito policial
+219|dpp|Prisão em flagrante
+220|dpp|Lei Anticrime (Lei 13.964/2019)
+221|dpp|Acordo de não persecução penal
+222|dpp|Cadeia de custódia
+223|dpp|Busca pessoal
+224|dpp|Audiência de custódia
+225|dpp|Habeas corpus
+226|dp|Lei de Execução Penal
+227|dciv|LINDB
+228|dciv|Domicílio
+229|dciv|Posse
+230|dciv|Responsabilidade civil
+231|dciv|Posse
+232|dpc|Jurisdição
+233|dpc|Competência
+234|dpc|Procedimentos
+235|dpc|Tutela de urgência
+236|dpc|Competência
+237|damb|Unidades de conservação (SNUC)
+238|damb|Código Florestal
+239|damb|Responsabilidade civil ambiental
+240|dh|Teoria geral dos direitos humanos
+241|dh|Declaração Universal dos Direitos Humanos
+242|dh|Tratados de direitos humanos
+243|leg|Estatuto da Criança e do Adolescente (ECA)
+244|leg|Estatuto do Desarmamento (Lei 10.826/2003)
+245|deleit|Crimes eleitorais
+246|dp|Lei de Execução Penal
+247|damb|Crimes ambientais
+248|crim|Direito penal do inimigo
+249|crim|Objeto da Criminologia
+250|crim|Cifra negra
+251|crim|Teoria do etiquetamento (labeling approach)
+252|crim|Escola de Chicago
+253|medlegal|Identificação humana
+254|medlegal|Asfixias mecânicas

@@ -1,0 +1,304 @@
+1|gerais|Língua Portuguesa — Acentuação
+2|gerais|Língua Portuguesa — Morfologia
+3|gerais|Língua Portuguesa — Sintaxe
+4|gerais|Língua Portuguesa — Orações subordinadas
+5|gerais|Língua Portuguesa — Pontuação
+6|gerais|Língua Portuguesa — Divisão silábica
+7|gerais|Língua Portuguesa — Semântica
+8|gerais|História do Acre
+9|gerais|Geografia do Acre
+10|gerais|Aspectos sociais do Acre
+11|gerais|História do Acre
+12|gerais|Povos indígenas do Acre
+13|gerais|Informática — Windows
+14|gerais|Informática — Windows
+15|gerais|Informática — Aplicativos
+16|gerais|Informática — Extensões de arquivos
+17|gerais|Informática — Pastas e arquivos
+18|gerais|Informática — Armazenamento
+19|gerais|Informática — Navegadores
+20|gerais|Informática — Aplicativos de escritório
+21|gerais|Informática — Malware e antivírus
+22|gerais|Informática — Atalhos de teclado
+23|instit|Legislação do IAPEN-AC
+24|instit|Código de Conduta do Servidor (Acre)
+25|dp|Resolução CNJ 307/2019 — Egressos
+26|leg|Assistência Social (Lei 8.742/1993)
+27|leg|Educação em espaços de privação de liberdade
+28|leg|Política Nacional de Segurança Pública (Lei 13.675/2018)
+29|leg|Sistema Único de Segurança Pública (Decreto 9.489/2018)
+30|leg|Estatuto da Pessoa Idosa
+31|dpp|Lei Maria da Penha
+32|dp|Crimes de racismo (Lei 7.716/1989)
+33|dp|Homicídio
+34|dp|Parte geral do Código Penal
+35|dp|Lesão corporal
+36|dp|Parte especial do Direito Penal
+37|dp|Parte especial do Direito Penal
+38|dp|Crime de tortura
+39|leg|Legislação penal extravagante
+40|dp|Crimes hediondos
+41|dp|Direito Penal
+42|leg|Estatuto do Desarmamento
+43|leg|Estatuto do Desarmamento
+44|dp|Lei de Abuso de Autoridade
+45|dp|Lei de Abuso de Autoridade
+46|dp|Lei de Drogas
+47|dp|Lei de Execução Penal
+48|dp|Lei de Execução Penal
+49|gerais|Língua Portuguesa — Classes de palavras
+50|gerais|Língua Portuguesa — Regência
+52|gerais|Redação oficial
+53|gerais|Raciocínio lógico — Análise combinatória
+54|gerais|Raciocínio lógico — Proposições
+55|gerais|Raciocínio lógico — Proposições
+57|instit|Valores do Poder Executivo de Goiás
+58|instit|Decreto estadual 9.837/2021 — Código de Ética (Goiás)
+59|instit|Decreto estadual 9.837/2021 — Código de Ética (Goiás)
+60|instit|Decreto estadual 9.837/2021 — Código de Ética (Goiás)
+61|gerais|Informática — Internet
+62|instit|Decreto estadual de Goiás 10.254/2023
+63|gerais|Informática — Sistema Eletrônico de Informações (SEI)
+64|dadm|Poder de polícia
+65|dadm|Princípio da publicidade
+66|dadm|Bens públicos
+67|dadm|Improbidade administrativa
+68|dc|Segurança pública
+69|dadm|Princípio da legalidade
+70|dpp|Federalização de crimes contra direitos humanos
+71|dc|Acesso à justiça
+72|dc|Princípios fundamentais
+73|dh|Declaração dos Direitos do Homem e do Cidadão
+74|dp|Parte geral do Direito Penal
+75|dp|Crimes cibernéticos
+76|dp|Lei penal
+77|dp|Emoção e paixão
+78|dp|Extinção da punibilidade
+79|dp|Escusas absolutórias
+80|dp|Crimes contra a Administração Pública
+81|dpp|Prisão temporária
+82|dp|Crimes de racismo (Lei 7.716/1989)
+83|leg|Estatuto da Criança e do Adolescente (ECA)
+84|dpp|Juiz das garantias
+85|dpp|Ministério Público
+86|dpp|Prisões cautelares
+87|dpp|Medidas cautelares diversas da prisão
+88|dpp|Habeas corpus
+89|dh|Declaração de Pequim
+90|dh|Convenção contra o Genocídio
+91|dh|Convenção contra o Genocídio
+92|dh|Regras Mínimas da ONU para o Tratamento de Presos
+93|dh|Convenção Americana de Direitos Humanos
+94|instit|Lei estadual 12.786/1995 (Goiás)
+95|dp|Lei de Execução Penal — Disciplina
+96|dp|Lei de Execução Penal — Faltas disciplinares
+97|instit|Lei estadual 12.786/1995 (Goiás)
+98|instit|Lei estadual 12.786/1995 (Goiás)
+99|dp|Lei de Execução Penal — Assistência
+100|dp|Lei de Execução Penal
+101|dp|Lei de Execução Penal
+102|dp|Lei de Execução Penal
+103|dp|Lei de Execução Penal
+104|dp|Crimes de racismo (Lei 7.716/1989)
+105|dp|Crime de tortura
+106|leg|Estatuto do Desarmamento
+107|leg|Estatuto do Desarmamento
+108|dpp|Lei Maria da Penha
+109|dpp|Lei Maria da Penha
+110|dp|Lei de Drogas
+111|dp|Organização criminosa (Lei 12.850/2013)
+112|dp|Crimes hediondos
+113|gerais|Língua Portuguesa — Interpretação de texto
+114|gerais|Língua Portuguesa — Preposições
+115|gerais|Língua Portuguesa — Reescrita de frases
+116|gerais|Língua Portuguesa — Semântica
+117|gerais|Informática — Inteligência artificial
+118|gerais|Raciocínio lógico — Negação de proposições
+119|gerais|Raciocínio lógico — Argumentação
+120|gerais|Raciocínio lógico — Proposições
+121|gerais|Raciocínio lógico — Sentenças abertas
+122|gerais|Raciocínio lógico — Negação de proposições
+123|gerais|Raciocínio lógico — Lógica proposicional
+124|gerais|Raciocínio lógico — Problemas
+125|gerais|Raciocínio lógico — Argumentação
+126|gerais|Raciocínio lógico — Argumentação
+127|gerais|Raciocínio lógico — Sequências
+128|dp|Lei de Execução Penal — Trabalho
+129|dp|Lei de Execução Penal — Trabalho
+130|dp|Lei de Execução Penal — Deveres do condenado
+131|instit|Corregedoria da Polícia Penal (RS)
+132|instit|Estatuto da Polícia Penal do RS
+133|instit|Estatuto da Polícia Penal do RS
+134|instit|Instrução Normativa 014/2023 (PPRS)
+135|instit|Instrução Normativa 014/2023 (PPRS)
+136|instit|Visitas ao preso (PPRS)
+137|instit|Instrução Normativa 001/2025 (PPRS)
+138|instit|Constituição do Estado do Rio Grande do Sul
+139|instit|Segurança pública (RS)
+140|instit|Constituição do Estado do Rio Grande do Sul
+141|dc|Direitos e garantias fundamentais
+142|dc|Direitos e deveres individuais e coletivos
+143|dc|Direitos do preso
+144|dc|Poder Judiciário
+145|dadm|Improbidade administrativa
+146|dp|Lei de Execução Penal — Sanções disciplinares
+147|dp|Lei de Execução Penal
+148|instit|Decreto estadual 46.534/2009 (RS)
+149|dp|Lei de Execução Penal
+150|dp|Regime Disciplinar Diferenciado
+151|dp|Prescrição
+152|dp|Código Penal
+153|dp|Código Penal
+154|dp|Concurso de pessoas
+155|dp|Crimes hediondos
+156|dp|Crimes hediondos
+157|dp|Crimes hediondos
+158|leg|Estatuto do Desarmamento
+159|leg|Estatuto do Desarmamento
+160|dp|Lei de Drogas
+161|dpp|Prisão temporária
+162|dpp|Lei Maria da Penha
+163|dpp|Lei Maria da Penha
+164|dpp|Lei Maria da Penha
+165|dpp|Lei Maria da Penha
+166|dh|Convenção Americana de Direitos Humanos
+176|gerais|Informática — Armazenamento de dados
+177|gerais|Informática — Permissões de arquivos
+178|gerais|Informática — LibreOffice Writer
+179|gerais|Raciocínio lógico — Conjuntos
+180|gerais|Raciocínio lógico — Problemas
+181|gerais|Raciocínio lógico — Calendário
+182|gerais|Matemática — Geometria
+183|gerais|Matemática — Conjuntos numéricos
+184|dadm|Gestão de contratos
+185|dadm|Princípios implícitos da Administração Pública
+186|dadm|Contrato de gestão
+187|leg|Lei de Acesso à Informação
+188|dadm|Ética no serviço público
+189|instit|Código de Ética e Conduta (Ceará)
+190|leg|LGPD (Lei 13.709/2018)
+191|instit|Código de Ética e Conduta (Decreto 31.198/2013 — Ceará)
+192|instit|Constituição do Estado do Ceará
+193|instit|Normas internas da SAP-CE
+194|instit|Normas internas da SAP-CE
+195|instit|Normas internas da SAP-CE
+196|instit|Normas internas da SAP-CE
+197|instit|Normas internas da SAP-CE
+198|instit|Lei Estadual 18.428/2023 (Ceará)
+199|dadm|Processo administrativo
+200|dadm|Processo administrativo disciplinar
+201|dadm|Organização administrativa
+202|dadm|Atos administrativos
+203|dadm|Atos administrativos
+204|dadm|Atos administrativos
+205|dadm|Administração Pública — temas atuais
+206|dadm|Poderes administrativos
+207|dadm|Cassação
+208|dc|Temas constitucionais
+209|dc|Princípios constitucionais
+210|dc|Estado de defesa e estado de sítio
+211|dc|Seguridade social
+212|dc|Preâmbulo
+213|dc|Direitos fundamentais
+214|dc|Poder constituinte
+215|dc|Organização político-administrativa
+216|dc|Temas constitucionais
+217|dc|Direitos políticos
+218|dh|Programa Nacional de Direitos Humanos (PNDH-3)
+219|dh|Programa Nacional de Direitos Humanos (PNDH-3)
+220|dh|Comissão Interamericana de Direitos Humanos
+221|dh|Regras de Mandela
+222|dc|Direitos fundamentais
+223|dh|Regras de Bangkok
+224|dc|Poder Judiciário
+225|dpp|Ação penal privada subsidiária
+226|dc|Forças Armadas
+227|dp|Parte especial do Direito Penal
+228|dp|Imputabilidade penal
+229|dp|Infanticídio
+230|dp|Roubo
+231|dp|Crimes cibernéticos
+232|dp|Penas restritivas de direitos
+233|dp|Homicídio
+234|dp|Extinção da punibilidade
+235|dp|Concussão
+236|dadm|Lei Anticorrupção (Lei 12.846/2013)
+237|dadm|Improbidade administrativa
+238|dpp|Pacote Anticrime (Lei 13.964/2019)
+239|dp|Lei de Execução Penal
+240|dp|Educação no sistema prisional
+241|dp|Saúde no sistema prisional (PNAISP)
+242|dp|Monitoração eletrônica
+247|gerais|Língua Portuguesa — Colocação pronominal
+249|gerais|Língua Portuguesa — Concordância verbal
+251|gerais|Matemática
+252|gerais|Matemática
+253|gerais|Matemática
+254|gerais|Matemática
+255|gerais|Matemática
+256|gerais|Matemática
+257|gerais|Matemática
+258|gerais|Matemática
+259|gerais|Matemática
+260|gerais|Matemática
+261|gerais|Matemática
+262|gerais|Matemática
+263|gerais|Matemática
+264|instit|Organização da SAP-SP
+265|gerais|Informática — Planilhas eletrônicas
+266|instit|Estatuto dos Funcionários Públicos de São Paulo
+267|dadm|Direito Administrativo
+268|dc|Direitos e garantias fundamentais
+269|dc|Nacionalidade
+270|dp|Crimes contra a Administração Pública
+271|dp|Concurso de pessoas e de crimes
+272|dp|Princípios do Direito Penal
+273|dp|Lei de Execução Penal
+274|instit|Estatuto da Polícia Penal de São Paulo
+275|instit|Atribuições do policial penal
+276|instit|Procedimentos Operacionais da Polícia Penal (P.O. 01)
+277|instit|Procedimentos Operacionais da Polícia Penal (P.O. 02)
+278|instit|Procedimentos Operacionais da Polícia Penal (P.O. 02)
+279|instit|Procedimentos Operacionais da Polícia Penal (P.O. 03)
+280|instit|Procedimentos Operacionais da Polícia Penal (P.O. 03)
+281|instit|Procedimentos Operacionais da Polícia Penal (P.O. 04)
+282|instit|Procedimentos Operacionais da Polícia Penal (P.O. 04)
+283|instit|Procedimentos Operacionais da Polícia Penal (P.O. 05)
+284|instit|Procedimentos Operacionais da Polícia Penal (P.O. 06)
+285|instit|Procedimentos Operacionais da Polícia Penal (P.O. 06)
+286|instit|Procedimentos Operacionais da Polícia Penal (P.O. 07)
+287|instit|Procedimentos Operacionais da Polícia Penal (P.O. 07)
+288|instit|Procedimentos Operacionais da Polícia Penal (P.O. 07)
+289|instit|Procedimentos Operacionais da Polícia Penal (P.O. 09)
+290|instit|Procedimentos Operacionais — Gerenciamento de crises
+291|instit|Procedimentos Operacionais da Polícia Penal (P.O. 10)
+292|instit|Procedimentos Operacionais da Polícia Penal (P.O. 11)
+293|instit|Protocolo de Contingenciamento em Cenários de Crise
+294|instit|Protocolo de Contingenciamento em Cenários de Crise
+295|instit|Protocolo de Contingenciamento em Cenários de Crise
+296|instit|Protocolo de Contingenciamento em Cenários de Crise
+297|instit|Protocolo de Contingenciamento em Cenários de Crise
+298|instit|Protocolo de Contingenciamento em Cenários de Crise
+299|instit|Protocolo de Contingenciamento em Cenários de Crise
+300|instit|Protocolo de Contingenciamento em Cenários de Crise
+301|instit|Protocolo de Contingenciamento em Cenários de Crise
+302|instit|Protocolo de Contingenciamento em Cenários de Crise
+303|instit|Protocolo de Contingenciamento em Cenários de Crise
+304|instit|Protocolo de Contingenciamento em Cenários de Crise
+305|instit|Protocolo de Contingenciamento em Cenários de Crise
+306|instit|Protocolo de Contingenciamento em Cenários de Crise
+307|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+308|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+309|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+310|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+311|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+312|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+313|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+314|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+315|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+316|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+317|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+318|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+319|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+320|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)
+321|instit|Estatuto dos Servidores Civis de Goiás (Lei 20.756/2020)

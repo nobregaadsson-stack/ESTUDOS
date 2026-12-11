@@ -1,0 +1,85 @@
+85|crim|Criminologia crítica
+86|crim|Teoria do etiquetamento (labeling approach)
+87|crim|Escola Clássica
+88|crim|Criminologia crítica
+89|dh|Dimensões dos direitos humanos
+90|dh|Convenção contra a Tortura
+91|dh|Tratamento de pessoas privadas de liberdade
+92|dh|Liberdade de expressão
+93|dh|Direitos das pessoas com deficiência
+94|dh|Sistema Interamericano de direitos humanos
+95|dp|Teoria do crime
+96|dp|Crime de incêndio
+97|dp|Crimes contra o patrimônio
+98|dp|Teoria geral da pena
+99|dp|Crimes contra o respeito aos mortos
+100|dp|Extinção da punibilidade
+101|dp|Crimes contra a paz pública
+102|dp|Circunstâncias do crime
+103|dp|Crimes contra a paz pública
+104|dp|Penas restritivas de direitos
+105|dp|Livramento condicional
+106|dp|Extinção da punibilidade
+107|dpp|Competência
+108|dpp|Competência
+109|dpp|Prisão e medidas cautelares
+110|dpp|Prisão em flagrante e liberdade provisória
+111|dpp|Provas
+112|dpp|Ação penal
+113|dpp|Sistema de valoração das provas
+114|dpp|Competência
+115|dpp|Inquérito policial
+116|dpp|Questões e incidentes processuais
+117|dpp|Institutos despenalizadores
+118|dpp|Inquérito policial
+119|dp|Organização criminosa (Lei 12.850/2013)
+120|dp|Lei de Drogas
+121|dp|Organização criminosa (Lei 12.850/2013)
+122|leg|Estatuto da Criança e do Adolescente (ECA)
+123|dpp|Lei Maria da Penha
+124|dp|Crimes contra as relações de consumo
+125|dpp|Lei Maria da Penha
+126|dp|Crime de tortura
+127|dp|Lei de Abuso de Autoridade
+128|leg|Estatuto da Criança e do Adolescente (ECA)
+129|dc|Organização do Estado
+130|dc|Poder Legislativo
+131|dc|Poder Legislativo
+132|dc|Administração Pública
+133|dc|Poder Judiciário e funções essenciais à justiça
+134|dc|Tribunal de Contas
+135|dc|Administração Pública
+136|dc|Princípios constitucionais
+137|dc|Segurança pública
+138|dc|Segurança pública
+139|dadm|Intervenção do Estado na propriedade
+140|dadm|Atos administrativos
+141|dadm|Processo administrativo
+142|dadm|Licitação (pregão)
+143|dadm|Processo administrativo disciplinar
+144|dadm|Bens públicos
+145|dadm|Poder de polícia
+146|dadm|Responsabilidade civil do Estado
+147|dadm|Regime jurídico administrativo
+148|dadm|Poderes administrativos
+149|dadm|Serviços públicos
+150|medlegal|Tanatologia forense
+151|medlegal|Tanatologia forense
+152|medlegal|Identificação humana
+153|crim|Vitimologia
+154|crim|Teoria das técnicas de neutralização
+155|dciv|Responsabilidade civil
+156|dciv|Vícios redibitórios
+157|dciv|LINDB
+158|demp|Direito de empresa
+159|demp|Recuperação judicial
+160|deleit|Alistamento eleitoral
+161|deleit|Registro de candidaturas
+162|deleit|Propaganda e transporte de eleitores
+163|deleit|Elegibilidade e inelegibilidades
+164|deleit|Convenções partidárias
+165|dtrib|Competência tributária
+166|dtrib|Crédito tributário
+167|dtrib|Lançamento tributário
+168|dtrib|Execução fiscal
+169|dtrib|Responsabilidade tributária

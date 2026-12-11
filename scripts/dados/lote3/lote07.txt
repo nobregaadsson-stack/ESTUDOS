@@ -1,0 +1,79 @@
+540|dpp|Audiência de custódia
+541|dpp|Prisão domiciliar
+542|dpp|Prisão temporária
+543|dpp|Prisão preventiva
+544|dp|Sucessão de leis penais no tempo
+545|dp|Lei penal no espaço
+548|dp|Lavagem de dinheiro
+549|dp|Lavagem de dinheiro
+550|dpp|Acesso a dados na investigação
+551|dp|Lei de Abuso de Autoridade
+558|gerais|Contabilidade — Registros contábeis
+559|gerais|Contabilidade — Conceito e patrimônio
+560|gerais|Contabilidade — Depreciação
+561|gerais|Contabilidade — Fatos contábeis
+562|gerais|Contabilidade — Ativo imobilizado
+563|gerais|Contabilidade — Balancete
+564|gerais|Contabilidade — Mensuração de passivos
+565|gerais|Contabilidade — Demonstração do resultado
+566|medlegal|Documentos médico-legais
+568|gerais|Língua Portuguesa — Coesão
+569|gerais|Língua Portuguesa — Colocação pronominal
+570|dc|Estrangeiros e extradição
+571|dh|Convenção contra a Tortura
+572|dp|Lei penal no espaço
+573|dp|Excludentes de ilicitude
+574|dp|Crimes contra a liberdade individual
+575|dp|Crimes contra o patrimônio
+576|dpp|Inquérito policial
+577|dpp|Colaboração premiada
+578|leg|Código de Defesa do Consumidor
+579|dp|Lei das Contravenções Penais
+580|dpp|Interceptação telefônica
+581|dadm|Deveres do servidor
+582|dadm|Responsabilidade civil do Estado
+583|crim|Conceito de Criminologia
+584|crim|Objeto da Criminologia
+585|crim|Método da Criminologia
+586|crim|Teorias do consenso
+587|crim|Teorias do conflito
+588|crim|Vitimologia
+589|crim|Vitimologia
+590|crim|Vitimologia
+591|crim|Prevenção do delito
+592|crim|Prevenção do delito
+593|gerais|Informática — Windows
+594|gerais|Informática — Windows
+595|gerais|Informática — Microsoft Word
+596|gerais|Informática — Planilhas eletrônicas
+597|gerais|Informática — Correio eletrônico
+598|gerais|Informática — Correio eletrônico
+599|gerais|Informática — VoIP
+600|gerais|Informática — Aplicativos
+601|gerais|Informática — URL
+602|gerais|Informática — Firewall
+603|gerais|Informática — Deep web
+604|gerais|Informática — Armazenamento
+605|gerais|Informática — Windows
+606|gerais|Informática — Phishing
+607|gerais|Informática — Ransomware
+608|gerais|Raciocínio lógico — Proposições
+610|gerais|Raciocínio lógico — Sequências
+611|gerais|Raciocínio lógico — Problemas
+612|gerais|Raciocínio lógico — Problemas
+613|gerais|Raciocínio lógico — Problemas
+614|gerais|Raciocínio lógico — Sequências
+615|gerais|Raciocínio lógico — Negação de proposições
+616|gerais|Raciocínio lógico — Proposições
+617|gerais|Raciocínio lógico — Princípio da casa dos pombos
+618|gerais|Raciocínio lógico — Princípio da casa dos pombos
+619|gerais|Raciocínio lógico — Argumentação
+620|gerais|Raciocínio lógico — Conjuntos
+621|gerais|Raciocínio lógico — Argumentação
+622|gerais|Raciocínio lógico — Problemas
+623|gerais|Raciocínio lógico — Problemas
+624|gerais|Raciocínio lógico — Conjuntos
+625|gerais|Raciocínio lógico — Problemas
+627|gerais|Informática — Correio eletrônico
+628|gerais|Informática — Protocolos
+629|gerais|Informática — Armazenamento

@@ -1,0 +1,702 @@
+[
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "A República Federativa do Brasil tem como fundamentos a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa, o pluralismo político e a erradicação da pobreza.",
+  "gabarito": "E",
+  "temas": [
+   "Princípios fundamentais e organização do Estado"
+  ],
+  "dificuldade": 2,
+  "comentario": "A erradicação da pobreza é objetivo fundamental (art. 3º, III), e não fundamento (art. 1º). (Fundamento: CF/88, arts. 1º e 3º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, arts. 1º e 3º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Constituem objetivos fundamentais da República Federativa do Brasil erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.",
+  "gabarito": "C",
+  "temas": [
+   "Princípios fundamentais e organização do Estado"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 3º, III, da CF. (Fundamento: CF/88, art. 3º, III.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 3º, III.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "É vedado à União, aos Estados, ao DF e aos Municípios estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou com seus representantes relações de dependência ou aliança, sem qualquer exceção.",
+  "gabarito": "E",
+  "temas": [
+   "Princípios fundamentais e organização do Estado"
+  ],
+  "dificuldade": 2,
+  "comentario": "O art. 19, I, ressalva, na forma da lei, a colaboração de interesse público. (Fundamento: CF/88, art. 19, I.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 19, I.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "A criação, a incorporação, a fusão e o desmembramento de Municípios far-se-ão por lei estadual, dentro do período determinado por lei complementar federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após a divulgação dos Estudos de Viabilidade Municipal.",
+  "gabarito": "C",
+  "temas": [
+   "Princípios fundamentais e organização do Estado"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 18, § 4º. (Fundamento: CF/88, art. 18, § 4º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 18, § 4º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Os direitos fundamentais do art. 5º da CF são assegurados exclusivamente a brasileiros e a estrangeiros residentes no País, de modo que o estrangeiro em trânsito pelo território nacional não pode invocá-los.",
+  "gabarito": "E",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "O STF interpreta o art. 5º, caput, de forma sistemática. Os direitos fundamentais alcançam também o estrangeiro não residente. (Fundamento: CF/88, art. 5º, caput.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, caput.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "A casa é asilo inviolável do indivíduo, e ninguém nela pode penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, a qualquer hora do dia ou da noite, por determinação judicial.",
+  "gabarito": "E",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "A entrada por determinação judicial só é permitida durante o dia. (Fundamento: CF/88, art. 5º, XI.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, XI.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "A CF admite a interceptação das comunicações telefônicas, por ordem judicial, nas hipóteses e na forma estabelecidas em lei, para fins de investigação criminal ou instrução processual penal.",
+  "gabarito": "C",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 5º, XII, regulamentado pela Lei 9.296/1996. (Fundamento: CF/88, art. 5º, XII; Lei 9.296/1996.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, XII; Lei 9.296/1996.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Não haverá penas de morte, de caráter perpétuo, de trabalhos forçados, de banimento ou cruéis, em nenhuma hipótese.",
+  "gabarito": "E",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "A pena de morte é admitida em caso de guerra declarada (art. 5º, XLVII, \"a\", c/c o art. 84, XIX). (Fundamento: CF/88, art. 5º, XLVII.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, XLVII.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei.",
+  "gabarito": "C",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 5º, LXI. (Fundamento: CF/88, art. 5º, LXI.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, LXI.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "A prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao Ministério Público e à família do preso ou à pessoa por ele indicada.",
+  "gabarito": "E",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "A comunicação imediata é feita ao juiz competente. (Fundamento: CF/88, art. 5º, LXII.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, LXII.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "O civilmente identificado nunca será submetido a identificação criminal.",
+  "gabarito": "E",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "O art. 5º, LVIII, ressalva as hipóteses previstas em lei. (Fundamento: CF/88, art. 5º, LVIII.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, LVIII.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",
+  "gabarito": "C",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "Princípio da presunção de inocência. (Fundamento: CF/88, art. 5º, LVII.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, LVII.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "O contraditório e a ampla defesa, com os meios e recursos a eles inerentes, são assegurados apenas aos litigantes em processo judicial.",
+  "gabarito": "E",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "Eles valem também em processo administrativo e para os acusados em geral. (Fundamento: CF/88, art. 5º, LV.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, LV.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "O mandado de segurança coletivo pode ser impetrado por partido político com representação no Congresso Nacional e por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados.",
+  "gabarito": "C",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 5º, LXX. (Fundamento: CF/88, art. 5º, LXX.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, LXX.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "O habeas data destina-se a assegurar o conhecimento de informações relativas a qualquer pessoa, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público.",
+  "gabarito": "E",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "Ele se refere à pessoa do impetrante. (Fundamento: CF/88, art. 5º, LXXII.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, LXXII.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, mediante prévia autorização da autoridade competente, desde que não frustrem outra reunião anteriormente convocada para o mesmo local.",
+  "gabarito": "E",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "Não se exige autorização, apenas prévio aviso à autoridade. (Fundamento: CF/88, art. 5º, XVI.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, XVI.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "A prática do racismo e a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado democrático constituem crimes inafiançáveis e imprescritíveis.",
+  "gabarito": "C",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "Combina o art. 5º, XLII e XLIV. (Fundamento: CF/88, art. 5º, XLII e XLIV.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, XLII e XLIV.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "A CF admite a prisão civil por dívida do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel.",
+  "gabarito": "E",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "O texto constitucional prevê as duas hipóteses, mas a Súmula Vinculante 25 do STF considera ilícita a prisão do depositário infiel, qualquer que seja a modalidade de depósito. (Fundamento: CF/88, art. 5º, LXVII; STF, Súmula Vinculante 25.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, LXVII; STF, Súmula Vinculante 25.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "É plena a liberdade de associação para fins lícitos, vedada a de caráter paramilitar.",
+  "gabarito": "C",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 5º, XVII. (Fundamento: CF/88, art. 5º, XVII.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, XVII.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "A lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a tortura, o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos, por eles respondendo apenas os executores e os mandantes.",
+  "gabarito": "E",
+  "temas": [
+   "Direitos e garantias fundamentais"
+  ],
+  "dificuldade": 2,
+  "comentario": "Respondem também os que, podendo evitá-los, se omitirem. (Fundamento: CF/88, art. 5º, XLIII.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, XLIII.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "São brasileiros natos os nascidos no estrangeiro, de pai brasileiro ou de mãe brasileira, desde que venham a residir na República Federativa do Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira.",
+  "gabarito": "C",
+  "temas": [
+   "Nacionalidade e direitos políticos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 12, I, \"c\". (Fundamento: CF/88, art. 12, I, \"c\".)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 12, I, \"c\".",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "São privativos de brasileiro nato os cargos de Presidente e Vice-Presidente da República, de Presidente da Câmara dos Deputados, de Presidente do Senado Federal, de Ministro do STF, da carreira diplomática, de oficial das Forças Armadas e de Ministro de Estado das Relações Exteriores.",
+  "gabarito": "E",
+  "temas": [
+   "Nacionalidade e direitos políticos"
+  ],
+  "dificuldade": 2,
+  "comentario": "O cargo privativo é o de Ministro de Estado da Defesa, e não o das Relações Exteriores. (Fundamento: CF/88, art. 12, § 3º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 12, § 3º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "A idade mínima de trinta e cinco anos é exigida para Presidente, Vice-Presidente da República e Senador, e a de trinta anos, para Governador e Vice-Governador de Estado e do DF.",
+  "gabarito": "C",
+  "temas": [
+   "Nacionalidade e direitos políticos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Condições de elegibilidade do art. 14, § 3º, VI, \"a\" e \"b\". (Fundamento: CF/88, art. 14, § 3º, VI.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 14, § 3º, VI.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "O Presidente da República, os Governadores, os Prefeitos e quem os houver sucedido ou substituído no curso dos mandatos poderão ser reeleitos para um único período subsequente.",
+  "gabarito": "C",
+  "temas": [
+   "Nacionalidade e direitos políticos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 14, § 5º. (Fundamento: CF/88, art. 14, § 5º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 14, § 5º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Para concorrerem a outros cargos, o Presidente da República, os Governadores e os Prefeitos devem renunciar aos respectivos mandatos até quatro meses antes do pleito.",
+  "gabarito": "E",
+  "temas": [
+   "Nacionalidade e direitos políticos"
+  ],
+  "dificuldade": 2,
+  "comentario": "O prazo é de seis meses. (Fundamento: CF/88, art. 14, § 6º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 14, § 6º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "O alistamento eleitoral e o voto são obrigatórios para os maiores de dezoito anos e facultativos para os analfabetos, os maiores de sessenta e cinco anos e os maiores de dezesseis e menores de dezoito anos.",
+  "gabarito": "E",
+  "temas": [
+   "Nacionalidade e direitos políticos"
+  ],
+  "dificuldade": 2,
+  "comentario": "A faculdade vale para os maiores de setenta anos (art. 14, § 1º, II, \"b\"). (Fundamento: CF/88, art. 14, § 1º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 14, § 1º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Compete privativamente à União legislar sobre direito civil, penal, processual e do trabalho, bem como sobre procedimentos em matéria processual.",
+  "gabarito": "E",
+  "temas": [
+   "Competências e Poder Legislativo"
+  ],
+  "dificuldade": 2,
+  "comentario": "Procedimentos em matéria processual são de competência concorrente. (Fundamento: CF/88, arts. 22, I, e 24, XI.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, arts. 22, I, e 24, XI.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Na competência legislativa concorrente, a superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário.",
+  "gabarito": "C",
+  "temas": [
+   "Competências e Poder Legislativo"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 24, § 4º. (Fundamento: CF/88, art. 24, § 4º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 24, § 4º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Compete exclusivamente ao Congresso Nacional aprovar o estado de defesa e a intervenção federal, autorizar o estado de sítio ou suspender qualquer uma dessas medidas.",
+  "gabarito": "C",
+  "temas": [
+   "Competências e Poder Legislativo"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 49, IV. (Fundamento: CF/88, art. 49, IV.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 49, IV.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Compete privativamente à Câmara dos Deputados processar e julgar o Presidente da República nos crimes de responsabilidade.",
+  "gabarito": "E",
+  "temas": [
+   "Competências e Poder Legislativo"
+  ],
+  "dificuldade": 2,
+  "comentario": "A Câmara autoriza, por dois terços, a instauração do processo. Quem processa e julga é o Senado. (Fundamento: CF/88, arts. 51, I, e 52, I.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, arts. 51, I, e 52, I.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Desde a posse, os membros do Congresso Nacional não poderão ser presos, salvo em flagrante de crime inafiançável, caso em que os autos serão remetidos em até quarenta e oito horas à respectiva Casa, que decidirá sobre a prisão por maioria absoluta.",
+  "gabarito": "E",
+  "temas": [
+   "Competências e Poder Legislativo"
+  ],
+  "dificuldade": 2,
+  "comentario": "A imunidade prisional vale desde a expedição do diploma, e os autos seguem em vinte e quatro horas, para decisão pelo voto da maioria dos membros. (Fundamento: CF/88, art. 53, § 2º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 53, § 2º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "A CF não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio.",
+  "gabarito": "C",
+  "temas": [
+   "Competências e Poder Legislativo"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 60, § 1º. (Fundamento: CF/88, art. 60, § 1º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 60, § 1º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Não será objeto de deliberação a proposta de emenda tendente a abolir a forma republicana de governo, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais.",
+  "gabarito": "E",
+  "temas": [
+   "Competências e Poder Legislativo"
+  ],
+  "dificuldade": 2,
+  "comentario": "A cláusula pétrea é a forma federativa de Estado, e não a forma republicana de governo. (Fundamento: CF/88, art. 60, § 4º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 60, § 4º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "O prazo de sessenta dias de vigência da medida provisória, prorrogável uma vez por igual período, suspende-se durante os períodos de recesso do Congresso Nacional.",
+  "gabarito": "C",
+  "temas": [
+   "Competências e Poder Legislativo"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 62, §§ 3º e 4º. (Fundamento: CF/88, art. 62, §§ 3º e 4º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 62, §§ 3º e 4º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "É vedada a edição de medida provisória sobre direito penal, direito civil e direito processual penal.",
+  "gabarito": "E",
+  "temas": [
+   "Competências e Poder Legislativo"
+  ],
+  "dificuldade": 2,
+  "comentario": "A vedação alcança direito penal, processual penal e processual civil. O direito civil não está incluído. (Fundamento: CF/88, art. 62, § 1º, I, \"b\".)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 62, § 1º, I, \"b\".",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "As leis complementares serão aprovadas por maioria absoluta.",
+  "gabarito": "C",
+  "temas": [
+   "Competências e Poder Legislativo"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 69. (Fundamento: CF/88, art. 69.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 69.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Compete privativamente ao Presidente da República declarar guerra no caso de agressão estrangeira, independentemente de autorização ou referendo do Congresso Nacional.",
+  "gabarito": "E",
+  "temas": [
+   "Poder Executivo"
+  ],
+  "dificuldade": 2,
+  "comentario": "A declaração exige autorização do Congresso ou referendo, quando ocorrida no intervalo das sessões legislativas. (Fundamento: CF/88, art. 84, XIX.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 84, XIX.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Se, decorrido o prazo de cento e oitenta dias, o julgamento do Presidente da República não estiver concluído, cessará o afastamento, sem prejuízo do regular prosseguimento do processo.",
+  "gabarito": "C",
+  "temas": [
+   "Poder Executivo"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 86, § 2º. (Fundamento: CF/88, art. 86, § 2º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 86, § 2º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Compete ao STF processar e julgar originariamente os Governadores dos Estados e do DF nos crimes comuns.",
+  "gabarito": "E",
+  "temas": [
+   "Poder Judiciário e funções essenciais à Justiça"
+  ],
+  "dificuldade": 2,
+  "comentario": "A competência é do STJ. (Fundamento: CF/88, art. 105, I, \"a\".)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 105, I, \"a\".",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "A vitaliciedade, no primeiro grau, só será adquirida após dois anos de exercício, dependendo a perda do cargo, nesse período, de deliberação do tribunal a que o juiz estiver vinculado.",
+  "gabarito": "C",
+  "temas": [
+   "Poder Judiciário e funções essenciais à Justiça"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 95, I. (Fundamento: CF/88, art. 95, I.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 95, I.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Quando o STF apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo, citará previamente o Advogado-Geral da União, que defenderá o ato ou texto impugnado.",
+  "gabarito": "C",
+  "temas": [
+   "Poder Judiciário e funções essenciais à Justiça"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 103, § 3º. (Fundamento: CF/88, art. 103, § 3º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 103, § 3º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a hierarquia funcional.",
+  "gabarito": "E",
+  "temas": [
+   "Poder Judiciário e funções essenciais à Justiça"
+  ],
+  "dificuldade": 2,
+  "comentario": "O terceiro princípio é a independência funcional. (Fundamento: CF/88, art. 127, § 1º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 127, § 1º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "O tempo de duração do estado de defesa não será superior a sessenta dias, podendo ser prorrogado uma vez, por igual período, se persistirem as razões que justificaram a sua decretação.",
+  "gabarito": "E",
+  "temas": [
+   "Defesa do Estado"
+  ],
+  "dificuldade": 2,
+  "comentario": "O prazo é de trinta dias, prorrogável uma vez por igual período. (Fundamento: CF/88, art. 136, § 2º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 136, § 2º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "O estado de sítio decretado em razão de comoção grave de repercussão nacional não poderá ser decretado por mais de trinta dias, nem prorrogado, de cada vez, por prazo superior.",
+  "gabarito": "C",
+  "temas": [
+   "Defesa do Estado"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 138, § 1º. No estado de sítio por declaração de guerra, o prazo é o tempo que a guerra durar. (Fundamento: CF/88, art. 138, § 1º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 138, § 1º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Caberá habeas corpus contra punições disciplinares militares, por se tratar de garantia constitucional da liberdade de locomoção.",
+  "gabarito": "E",
+  "temas": [
+   "Defesa do Estado"
+  ],
+  "dificuldade": 2,
+  "comentario": "O art. 142, § 2º, veda o habeas corpus em relação a punições disciplinares militares. (Fundamento: CF/88, art. 142, § 2º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 142, § 2º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, por meio da polícia federal, da polícia rodoviária federal, da polícia ferroviária federal, das polícias civis, das polícias militares e corpos de bombeiros militares e das polícias penais federal, estaduais e distrital.",
+  "gabarito": "C",
+  "temas": [
+   "Segurança pública"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 144, caput, com a redação da EC 104/2019, que incluiu as polícias penais. (Fundamento: CF/88, art. 144, caput.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 144, caput.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "À polícia federal incumbe exercer, com exclusividade, as funções de polícia judiciária da União.",
+  "gabarito": "C",
+  "temas": [
+   "Segurança pública"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 144, § 1º, IV. (Fundamento: CF/88, art. 144, § 1º, IV.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 144, § 1º, IV.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, inclusive as militares.",
+  "gabarito": "E",
+  "temas": [
+   "Segurança pública"
+  ],
+  "dificuldade": 2,
+  "comentario": "São excluídas as infrações penais militares. (Fundamento: CF/88, art. 144, § 4º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 144, § 4º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Aos corpos de bombeiros militares incumbe a polícia ostensiva e a preservação da ordem pública, ao passo que às polícias militares cabe a execução de atividades de defesa civil.",
+  "gabarito": "E",
+  "temas": [
+   "Segurança pública"
+  ],
+  "dificuldade": 2,
+  "comentario": "As atribuições estão invertidas. (Fundamento: CF/88, art. 144, § 5º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 144, § 5º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dc",
+  "assertiva": "Às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais.",
+  "gabarito": "C",
+  "temas": [
+   "Segurança pública"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 144, § 5º-A. (Fundamento: CF/88, art. 144, § 5º-A.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 144, § 5º-A.",
+  "licenca": "Conteúdo original da plataforma"
+ }
+]

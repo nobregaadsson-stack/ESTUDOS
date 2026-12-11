@@ -1,0 +1,90 @@
+270|dadm|Responsabilidade civil do Estado
+271|dp|Lei de Abuso de Autoridade
+272|dp|Crimes contra a dignidade sexual
+273|dp|Crimes contra a Administração Pública
+274|dpp|Normas gerais do processo penal
+275|dpp|Inquérito policial
+276|dpp|Inquérito policial
+277|dp|Furto qualificado
+278|gerais|Redação oficial
+279|gerais|Redação oficial
+280|gerais|Redação oficial
+281|gerais|Informática — Microsoft Word
+282|gerais|Informática — Planilhas eletrônicas
+283|gerais|Informática — Computação em nuvem
+284|gerais|Informática — Apresentações
+285|gerais|Informática — Planilhas eletrônicas
+286|gerais|Informática — Correio eletrônico
+287|gerais|Raciocínio lógico — Problemas
+288|gerais|Raciocínio lógico — Problemas
+289|gerais|Raciocínio lógico — Problemas
+290|gerais|Raciocínio lógico — Tabela-verdade
+291|gerais|Raciocínio lógico — Negação de proposições
+292|gerais|Raciocínio lógico — Equivalência lógica
+293|gerais|Raciocínio lógico — Argumentação
+294|gerais|Contabilidade — Conceito e objeto
+295|gerais|Contabilidade — Patrimônio
+296|dadm|Atos e fatos administrativos
+297|gerais|Contabilidade — Desconto de duplicatas
+298|gerais|Contabilidade — Contas e razonete
+299|gerais|Contabilidade — Balanço patrimonial
+300|gerais|Contabilidade — Demonstração do resultado
+301|gerais|Estatística
+302|gerais|Estatística — Probabilidade
+303|gerais|Estatística — Probabilidade
+304|gerais|Estatística — Amostragem
+305|gerais|Estatística — Amostragem
+306|gerais|Estatística — Estimação
+307|gerais|Língua Portuguesa — Concordância
+308|gerais|Língua Portuguesa — Concordância
+309|gerais|Língua Portuguesa — Interpretação de texto
+310|gerais|Língua Portuguesa — Interpretação de texto
+311|gerais|Língua Portuguesa — Figuras de linguagem
+312|gerais|Língua Portuguesa — Interpretação de texto
+313|gerais|Matemática — Regra de três
+314|gerais|Matemática — Análise combinatória
+315|gerais|Raciocínio lógico — Argumentação
+316|gerais|Raciocínio lógico — Equivalência lógica
+317|gerais|História e geografia do Paraná
+318|gerais|História e geografia do Paraná
+319|gerais|Cultura do Paraná
+320|gerais|Atualidades — Desenvolvimento humano
+321|gerais|Atualidades do Paraná
+322|gerais|Informática — Sistemas operacionais
+323|gerais|Informática — Sistemas de arquivos
+324|gerais|Informática — Android
+325|gerais|Informática — Criptografia
+326|gerais|Informática — Cookies
+327|gerais|Informática — Segurança da informação
+328|gerais|Informática — Internet
+329|gerais|Informática — Engenharia social
+330|gerais|Informática — Proteção de dados (LGPD)
+331|dp|Crimes cibernéticos
+332|dp|Crimes cibernéticos
+333|gerais|Informática — Segurança da informação
+334|leg|Marco Civil da Internet (Lei 12.965/2014)
+335|dp|Crimes cibernéticos
+336|gerais|Informática — Phishing
+337|gerais|Informática — Segurança da informação
+338|gerais|Informática — Programação
+339|gerais|Informática — Segurança da informação
+340|gerais|Informática — Windows
+341|dp|Crimes cibernéticos
+342|leg|Marco Civil da Internet (Lei 12.965/2014)
+343|leg|Proteção de dados pessoais
+344|leg|Depoimento especial (Lei 13.431/2017)
+345|medlegal|Local de crime
+346|medlegal|Documentoscopia
+347|crim|Teorias criminológicas
+348|medlegal|Papiloscopia
+349|medlegal|Sexologia forense
+350|medlegal|Toxicologia forense
+351|medlegal|Toxicologia forense
+352|gerais|Contabilidade
+353|gerais|Contabilidade
+354|gerais|Contabilidade
+355|gerais|Contabilidade
+356|gerais|Contabilidade — Depreciação
+357|gerais|Estatística — Medidas de posição
+358|gerais|Estatística — Variância
+359|gerais|Estatística — Outliers

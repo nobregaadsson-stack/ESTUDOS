@@ -1,0 +1,75 @@
+680|dpp|Evolução histórica do processo penal
+681|dpp|Lei processual penal no tempo e no espaço
+682|dpp|Prova digital
+683|dpp|Ação penal privada
+684|dpp|Competência
+685|dpp|Competência
+686|dpp|Cadeia de custódia
+687|dpp|Código de Processo Penal
+688|dpp|Medidas cautelares
+689|dpp|Fiança
+690|dpp|Sentença
+691|dpp|Interceptação telefônica
+692|dp|Crimes contra a Administração Pública
+693|leg|Estatuto da Pessoa Idosa
+694|leg|Estatuto do Desarmamento (Lei 10.826/2003)
+695|dpp|Lei Maria da Penha
+696|dp|Lei de Drogas
+697|dpp|Identificação criminal
+698|dpp|Investigação criminal pelo Delegado (Lei 12.830/2013)
+699|dpp|Depoimento especial (Lei 13.431/2017)
+700|leg|Lei de Migração (Lei 13.445/2017)
+701|leg|Lei Geral de Proteção de Dados (LGPD)
+702|dp|Lei de Abuso de Autoridade
+703|dpp|Lei Anticrime (Lei 13.964/2019)
+704|dp|Crimes em licitações e contratos
+705|dpp|Lei Maria da Penha
+706|dc|Administração Pública
+707|dc|Poder constituinte
+708|dc|Classificação das constituições
+709|dc|Controle de constitucionalidade
+710|dc|Habeas corpus
+711|dc|Direitos políticos
+712|dc|Federação
+713|dc|Organização do Estado
+714|dc|Organização do Estado
+715|dc|Competência do Congresso Nacional
+716|instit|Constituição do Estado de São Paulo
+717|dc|Direito à educação
+718|dc|Segurança pública
+719|dh|Declaração Universal dos Direitos Humanos
+720|dh|Convenção Americana sobre Direitos Humanos
+721|dh|Sistemas de proteção dos direitos humanos
+722|dh|Código de Conduta para Funcionários Responsáveis pela Aplicação da Lei
+723|dh|Regras de Bangkok
+724|dh|Declaração sobre Defensores de Direitos Humanos
+725|dh|Princípios Básicos de Justiça para as Vítimas
+726|dh|Princípios de Yogyakarta
+727|dh|Estatuto de Roma
+728|dh|Programa Estadual de Direitos Humanos de São Paulo
+729|dadm|Lei da Liberdade Econômica (Lei 13.874/2019)
+730|dh|Lei Estadual 10.948/2001 (discriminação por orientação sexual)
+731|dh|Enfrentamento à homofobia
+732|dh|Violência contra a mulher
+733|dadm|Servidores públicos
+734|dadm|Princípio da publicidade
+735|dadm|Infrações e sanções administrativas (Lei 14.133/2021)
+736|dadm|Desapropriação indireta
+737|dadm|Processo administrativo disciplinar
+738|dadm|Improbidade administrativa
+739|dadm|Delegação de competência
+740|dadm|Responsabilidade civil do Estado
+741|instit|Lei Orgânica da Polícia Civil de São Paulo
+742|dadm|Licitação nas estatais (Lei 13.303/2016)
+743|instit|Estatuto dos servidores de São Paulo
+744|dadm|Uso de bens públicos
+745|dadm|Contratos administrativos
+746|dadm|Empresas estatais
+747|medlegal|Toxicologia forense
+748|medlegal|Traumatologia forense
+749|medlegal|Transplante de órgãos (Lei 9.434/1997)
+750|medlegal|Asfixias mecânicas
+751|dciv|União estável
+752|dciv|Posse
+753|dciv|Regime de bens
+754|dciv|Alienação parental

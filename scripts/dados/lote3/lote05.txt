@@ -1,0 +1,90 @@
+360|gerais|Matemática — Análise combinatória
+361|gerais|Estatística — Amostragem
+362|instit|Estatuto dos servidores do Paraná
+363|instit|Estatuto dos Policiais Civis do Paraná
+364|dpp|Identificação criminal
+365|instit|Estatuto dos Policiais Civis do Paraná
+366|instit|Legislação da Polícia Civil do Paraná
+367|dp|Furto
+368|dp|Crimes contra o patrimônio
+369|dp|Crimes contra a Administração Pública
+370|dpp|Medidas protetivas de urgência
+371|dpp|Legislação processual penal recente
+372|dpp|Colaboração premiada
+373|dc|Repartição de competências
+374|dc|Competência legislativa
+375|dc|Controle de constitucionalidade
+376|dadm|Desapropriação
+377|dc|Processo legislativo
+378|dadm|Improbidade administrativa
+379|dc|Direitos fundamentais
+380|dh|Caso Maria da Penha
+381|dh|Agenda 2030 e ODS
+382|gerais|Língua Portuguesa — Reescrita de frases
+383|gerais|Língua Portuguesa — Reescrita de frases
+384|gerais|Língua Portuguesa — Reescrita de frases
+385|gerais|Língua Portuguesa — Coerência
+386|gerais|Língua Portuguesa — Linguagem formal
+387|gerais|Língua Portuguesa — Semântica
+388|gerais|Língua Portuguesa — Locuções adverbiais
+389|gerais|Língua Portuguesa — Orações reduzidas
+390|gerais|Língua Portuguesa — Interpretação de texto
+391|dc|Nacionalidade
+392|dc|Partidos políticos
+393|dc|Direitos políticos
+394|dc|Habeas data
+395|dc|Processo legislativo
+396|dc|Direitos políticos
+397|dc|Servidores públicos
+398|dc|Administração Pública
+399|dc|Segurança pública
+400|dc|Segurança pública
+401|dc|Competência ambiental
+402|dc|Ordem social
+403|dc|Direitos fundamentais
+404|dc|Servidores públicos
+405|dc|Direito de petição
+406|dadm|Regime jurídico administrativo
+407|dadm|Princípios da licitação
+408|dadm|Poder regulamentar
+409|dadm|Competência administrativa
+410|dadm|Servidores públicos
+411|dadm|Licitação (Lei 14.133/2021)
+412|dadm|Responsabilidade civil do Estado
+413|instit|Estatuto dos Funcionários Civis do Rio de Janeiro
+414|instit|Estatuto dos Funcionários Civis do Rio de Janeiro
+415|instit|Estatuto dos Funcionários Civis do Rio de Janeiro
+416|instit|Estatuto dos Funcionários Civis do Rio de Janeiro
+417|dp|Parte geral do Direito Penal
+418|dp|Lesão corporal
+419|dp|Continuidade normativo-típica
+420|dp|Crimes contra a dignidade sexual
+421|dp|Conflito aparente de normas
+422|dp|Classificação dos crimes
+423|dp|Erro sobre o nexo causal
+424|dp|Iter criminis
+425|dp|Perseguição
+426|dp|Crimes contra o patrimônio
+427|dp|Concurso de pessoas
+428|dp|Erro de execução
+429|dp|Parte geral do Direito Penal
+430|dp|Violência doméstica
+431|dpp|Inquérito policial
+432|dpp|Uso de algemas
+433|dpp|Uso da força
+434|dpp|Inquérito policial
+435|dpp|Atribuições da polícia judiciária
+436|dpp|Inquérito policial
+437|dpp|Lei Maria da Penha
+438|dpp|Diligências do inquérito policial
+439|dpp|Lei Maria da Penha
+440|dpp|Lei Maria da Penha
+441|dpp|Prova testemunhal
+442|dpp|Prisão em flagrante
+443|dpp|Garantias constitucionais do processo penal
+444|dpp|Busca e apreensão
+445|gerais|Informática — Planilhas eletrônicas
+446|gerais|Informática — Planilhas eletrônicas
+447|gerais|Informática — Planilhas eletrônicas
+448|gerais|Informática — Windows
+449|gerais|Informática — Windows

@@ -1,0 +1,100 @@
+340|dh|Sistema Interamericano de Direitos Humanos
+341|dh|Refúgio
+342|dh|Agenda 2030 e Objetivos de Desenvolvimento Sustentável
+343|dh|Programa Nacional de Direitos Humanos
+344|dh|Tratados de direitos humanos
+345|dh|Tratados de direitos humanos
+346|dh|Convenção sobre os Direitos das Pessoas com Deficiência
+347|medlegal|Antropologia forense
+348|medlegal|Toxicologia forense
+349|medlegal|Traumatologia forense
+350|medlegal|Traumatologia forense
+351|medlegal|Sexologia forense
+352|crim|Teorias criminológicas
+353|crim|Vitimologia
+354|crim|Teorias criminológicas
+355|crim|Criminologia contemporânea
+356|crim|Criminologia clínica
+357|dc|Formas e sistemas de governo
+358|dp|Crime preterdoloso
+359|dp|Corrupção passiva
+360|dp|Peculato
+361|dp|Crimes contra a família
+362|dp|Furto
+363|dp|Estupro de vulnerável
+364|dp|Crimes contra a honra
+365|dpp|Inquérito policial
+366|dpp|Inquérito policial
+367|dpp|Inquérito policial
+368|dpp|Busca e apreensão
+369|dpp|Inquérito policial
+370|dpp|Prisão em flagrante
+371|dp|Crimes de racismo (Lei 7.716/1989)
+372|dp|Organização criminosa (Lei 12.850/2013)
+373|dp|Crimes hediondos
+374|dpp|Interceptação telefônica
+375|leg|Estatuto da Criança e do Adolescente (ECA)
+376|dc|Segurança pública
+377|dc|Ministério Público
+378|dadm|Princípios da Administração
+379|dp|Crimes contra a liberdade individual
+380|dpp|Juiz das garantias
+381|dpp|Inquérito policial
+382|dpp|Juizados Especiais Criminais (Lei 9.099/1995)
+383|gerais|Arquivologia
+384|instit|Legislação do Estado do Piauí
+385|instit|Legislação do Estado do Piauí
+386|instit|Lei Orgânica Nacional das Polícias Civis
+387|instit|Estatuto da Polícia Civil do Piauí
+388|instit|Conhecimentos sobre o Piauí
+389|instit|Conhecimentos sobre o Piauí
+390|instit|Conhecimentos sobre o Piauí
+391|instit|Legislação do Estado do Piauí
+392|dc|Segurança pública
+393|dc|Inviolabilidade do domicílio
+394|dc|Poder constituinte e reforma da Constituição
+395|dc|Ministério Público
+396|dc|Segurança pública
+397|dc|Defesa do Estado e das instituições democráticas
+398|dc|Controle externo e Tribunais de Contas
+399|dc|Arguição de Descumprimento de Preceito Fundamental (ADPF)
+400|dadm|Licitação (Lei 14.133/2021)
+401|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+402|dc|Inviolabilidade do domicílio
+403|instit|Legislação do Estado do Piauí
+404|dadm|Bens públicos
+405|dadm|Licitação (Lei 14.133/2021)
+406|dadm|Poderes da Administração
+407|dadm|Atos administrativos
+408|dadm|Desconcentração e descentralização
+409|instit|Estatuto da Polícia Civil do Piauí
+410|dp|Penas
+411|dp|Homicídio
+412|dp|Assédio sexual
+413|dp|Moeda falsa
+414|dp|Denunciação caluniosa
+415|dp|Pena de multa
+416|dpp|Lei Maria da Penha
+417|dp|Crimes hediondos
+418|dp|Concussão
+419|dpp|Prisão em flagrante
+420|dp|Lei penal no espaço
+421|dp|Furto
+422|dpp|Ação penal
+423|dpp|Tribunal do Júri
+424|dpp|Competência (processo penal)
+425|dpp|Sentença e execução penal
+426|leg|Estatuto da Criança e do Adolescente (ECA)
+427|dpp|Procedimentos
+428|dpp|Organização criminosa (Lei 12.850/2013)
+429|dpp|Proteção à vítima e à testemunha (Lei 9.807/1999)
+430|dpp|Sujeitos do processo
+431|dpp|Colaboração premiada
+432|dpp|Tribunal do Júri
+433|dpp|Prisão temporária
+434|demp|Desconsideração da personalidade jurídica
+435|dciv|Responsabilidade civil
+436|dciv|Cessão de crédito
+437|dcons|Oferta e publicidade
+438|dciv|Filiação e parentesco
+439|dh|Pacto Internacional de Direitos Econômicos, Sociais e Culturais

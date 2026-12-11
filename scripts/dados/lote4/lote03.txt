@@ -1,0 +1,98 @@
+200|dpp|Juizados Especiais Federais
+201|dp|Crimes contra a ordem tributária
+203|gerais|Estatística — Média
+204|gerais|Estatística — Variância
+205|gerais|Estatística — Assimetria
+206|gerais|Estatística — Curtose
+207|gerais|Estatística — Probabilidade
+209|gerais|Estatística — Amostragem
+210|gerais|Estatística — Amostragem
+211|gerais|Arquivologia — Lei de Arquivos (Lei 8.159/1991)
+212|gerais|Arquivologia — Diplomática
+213|gerais|Arquivologia — Diplomática
+214|gerais|Arquivologia — Gestão de documentos
+215|gerais|Arquivologia — Avaliação de documentos
+216|gerais|Arquivologia — Identificação de documentos
+217|gerais|Arquivologia — Microfilmagem
+218|gerais|Língua Portuguesa — Reescrita de frases
+219|gerais|Língua Portuguesa — Orações
+220|gerais|Língua Portuguesa — Conectivos
+221|gerais|Língua Portuguesa — Reescrita de frases
+222|gerais|Língua Portuguesa — Reescrita de frases
+223|gerais|Informática — Correio eletrônico
+224|gerais|Informática — Segurança da informação
+225|gerais|Informática — Segurança da informação
+226|gerais|Informática — Redes sociais
+227|gerais|Informática — Segurança da informação
+228|dp|Furto — princípio da insignificância
+229|dp|Furto — princípio da insignificância
+230|dp|Princípio da legalidade
+231|dp|Crimes contra a vida
+232|dp|Lei penal no tempo
+233|dp|Imputabilidade penal
+234|dp|Crimes contra a vida
+235|dp|Crimes contra a dignidade sexual
+236|dp|Lei penal temporária
+237|dp|Porte de munição
+238|dp|Aborto
+239|dp|Concurso de pessoas
+240|dp|Tipicidade conglobante
+241|dp|Decadência
+242|dp|Erro de proibição
+243|dp|Detração penal
+244|dp|Induzimento ao suicídio
+245|dp|Porte de munição
+246|dp|Princípios penais
+247|dp|Participação
+248|dp|Prescrição
+249|damb|Crimes ambientais
+250|dp|Crimes de racismo
+251|dp|Lei Antiterrorismo
+252|dp|Lavagem de dinheiro
+253|dpp|Investigação criminal pelo delegado (Lei 12.830/2013)
+254|leg|Estatuto da Criança e do Adolescente (ECA)
+255|dp|Maus-tratos e abandono
+256|dp|Pacote Anticrime (Lei 13.964/2019)
+257|dpp|Investigação criminal
+258|dpp|Juiz das garantias
+259|dpp|Ação penal privada
+260|dpp|Busca e apreensão domiciliar
+261|dpp|Prisão em flagrante
+262|dpp|Prisão em flagrante
+263|dpp|Reconhecimento de pessoas
+264|dp|Lei de Execução Penal
+265|dp|Organização criminosa (Lei 12.850/2013)
+266|dpp|Revisão criminal
+267|dpp|Provas
+268|dpp|Prisão preventiva
+269|dpp|Busca e apreensão
+270|dadm|Improbidade administrativa
+271|dadm|Improbidade administrativa
+272|dadm|Administração Pública
+273|dadm|Licitação — sobrepreço
+274|dadm|Princípio da eficiência
+275|dadm|Administração patrimonialista
+276|dadm|Contratos administrativos
+277|dadm|Responsabilidade civil do Estado
+278|dadm|Improbidade administrativa
+279|dadm|Processo administrativo
+280|dadm|Servidores públicos
+281|leg|LGPD (Lei 13.709/2018)
+282|dadm|Poder de polícia
+283|dadm|Organização administrativa
+284|dc|Administração Pública
+285|dc|Emendas constitucionais
+286|dc|Direitos políticos
+287|dc|Cargos privativos de brasileiro nato
+288|dc|Estado de defesa e estado de sítio
+289|dc|Repartição de competências
+290|dc|Objetivos fundamentais da República
+291|dc|Eficácia das normas constitucionais
+292|dc|Direito de associação
+293|dc|Direitos individuais — Princípios penais
+294|dc|Remédios constitucionais
+295|dc|Mandado de segurança coletivo
+296|dc|Defensoria Pública
+297|dc|Responsabilidade do Presidente da República
+298|instit|Estatuto da Polícia Civil do Ceará
+299|instit|Lei Orgânica da Polícia Civil do Ceará

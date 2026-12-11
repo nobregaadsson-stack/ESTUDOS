@@ -1,0 +1,93 @@
+400|dp|Parte especial do Direito Penal
+401|dp|Crimes contra o patrimônio
+402|dp|Princípios de Direito Penal
+403|dp|Lei penal no espaço
+404|dp|Concurso de pessoas
+405|dp|Crimes contra a Administração Pública
+406|dp|Lei penal no espaço
+407|dpp|Inquérito policial
+409|dpp|Código de Processo Penal
+410|dpp|Código de Processo Penal
+411|dp|Crimes contra a ordem tributária
+412|dpp|Disposições preliminares do CPP
+413|dpp|Inquérito policial
+414|dpp|Prisão em flagrante
+415|dpp|Fiança
+416|dpp|Liberdade provisória
+417|dpp|Lei Maria da Penha
+418|dp|Lavagem de dinheiro
+419|dp|Lei de Drogas
+420|dp|Crimes cibernéticos
+421|dp|Lei de Abuso de Autoridade
+422|dpp|Interceptação telefônica
+423|gerais|Arquivologia — Princípios arquivísticos
+424|gerais|Arquivologia — Métodos de classificação
+425|gerais|Arquivologia — Preservação
+427|gerais|Língua Portuguesa — Função sintática
+428|gerais|Língua Portuguesa — Acentuação
+429|gerais|Língua Portuguesa — Conjugação verbal
+430|gerais|Língua Portuguesa — Voz passiva
+433|gerais|Língua Portuguesa — Crase
+435|gerais|Raciocínio lógico — Negação de proposições
+436|gerais|Raciocínio lógico — Sequências
+437|gerais|Raciocínio lógico — Conjuntos
+438|gerais|Raciocínio lógico — Argumentação
+439|gerais|Raciocínio lógico — Argumentação
+440|gerais|Raciocínio lógico — Equivalência lógica
+441|gerais|Raciocínio lógico — Argumentação
+442|gerais|Raciocínio lógico — Negação de proposições
+443|gerais|Raciocínio lógico — Sequências
+445|gerais|Raciocínio lógico — Proposições
+446|gerais|Raciocínio lógico — Equivalência lógica
+447|gerais|Raciocínio lógico — Conjuntos
+448|gerais|Raciocínio lógico — Análise combinatória
+449|dc|Princípios fundamentais
+450|dh|Tratados internacionais de direitos humanos
+451|dh|Tratados internacionais de direitos humanos
+452|dp|Concurso de pessoas
+453|dp|Crimes contra a dignidade sexual
+454|dp|Crimes contra a saúde pública
+455|dp|Crimes culposos
+456|dpp|Ação penal
+457|dpp|Acordo de não persecução penal
+458|dpp|Medidas cautelares
+459|leg|Código de Trânsito Brasileiro (CTB)
+460|leg|Estatuto da Pessoa Idosa
+461|dp|Lavagem de dinheiro
+462|dp|Crimes hediondos
+463|dadm|Autarquias
+464|dadm|Poder de polícia
+465|crim|Tolerância Zero
+467|crim|Criminologia
+468|crim|Polícia e controle social
+469|gerais|Informática — Windows
+470|gerais|Informática — Windows
+471|gerais|Informática — Windows
+472|gerais|Informática — Impressoras
+473|gerais|Informática — Armazenamento
+474|gerais|Informática — Correio eletrônico
+475|gerais|Informática — Correio eletrônico
+476|gerais|Informática — Correio eletrônico
+477|gerais|Informática — VoIP
+478|gerais|Informática — Navegação anônima
+479|gerais|Informática — Segurança da informação
+480|gerais|Informática — Deep web e dark web
+481|gerais|Informática — Videoconferência
+482|dc|Direitos fundamentais
+483|dc|Servidores públicos
+484|dc|Família, criança e adolescente
+485|dh|Convenção Interamericana contra o Racismo
+486|dh|Convenção de Belém do Pará
+487|dp|Estatuto de Roma
+488|dh|Convenção Americana de Direitos Humanos
+489|dp|Crimes contra a vida
+490|dp|Parte especial do Direito Penal
+491|dp|Crimes contra o patrimônio
+492|dp|Perseguição
+493|dp|Estelionato
+494|dp|Crimes contra o Estado Democrático de Direito
+495|dpp|Juiz das garantias
+496|dpp|Inquérito policial
+497|dpp|Procedimento penal
+498|dpp|Restituição de coisas apreendidas
+499|dpp|Instrução probatória

@@ -1,0 +1,88 @@
+500|dpp|Prisões cautelares
+501|dp|Lei das Contravenções Penais
+502|dp|Crimes de racismo (Lei 7.716/1989)
+503|leg|Código de Trânsito Brasileiro (CTB)
+504|dpp|Lei Maria da Penha
+505|dpp|Proteção a vítimas e testemunhas
+506|dp|Lei de Abuso de Autoridade
+507|dadm|Princípio da publicidade
+508|dadm|Servidores públicos
+509|dadm|Bens públicos
+510|dadm|Controle da Administração Pública
+511|crim|Criminologia clínica
+512|crim|Métodos da Criminologia
+513|crim|Escola de Chicago
+514|crim|Vitimologia
+515|crim|Vitimologia
+516|crim|Política criminal de drogas
+517|crim|Criminologia crítica
+518|crim|Prevenção do delito
+519|crim|Criminologia crítica
+520|crim|Criminologia queer
+521|crim|Criminologia verde
+522|crim|Transtornos de impulso
+524|gerais|Informática — Protocolos
+525|gerais|Informática — Deep web e dark web
+526|gerais|Informática — Backup
+527|gerais|Informática — Malware
+528|gerais|Informática — Segurança de redes
+529|gerais|Informática — Criptomoedas
+530|gerais|Raciocínio lógico — Negação de proposições
+531|gerais|Raciocínio lógico — Sequências
+532|gerais|Raciocínio lógico — Problemas
+533|gerais|Raciocínio lógico — Equivalência lógica
+534|gerais|Raciocínio lógico — Proposições
+535|gerais|Língua Portuguesa — Voz passiva
+536|gerais|Língua Portuguesa — Pontuação
+537|gerais|Língua Portuguesa — Função sintática
+538|gerais|Língua Portuguesa — Tempos verbais
+539|gerais|Língua Portuguesa — Figuras de linguagem
+540|gerais|Língua Portuguesa — Interpretação de texto
+541|gerais|Língua Portuguesa — Colocação pronominal
+543|gerais|Língua Portuguesa — Interpretação de texto
+544|gerais|Língua Portuguesa — Coesão
+551|gerais|Informática — API
+555|gerais|Contabilidade — Ativo intangível
+556|gerais|Arquivologia — Princípio da proveniência
+557|gerais|Arquivologia — Descrição arquivística
+558|gerais|Arquivologia — Gestão de documentos
+559|gerais|Arquivologia — Classificação
+560|gerais|Arquivologia — Prazos de guarda
+561|gerais|Língua Portuguesa — Voz passiva
+564|gerais|Língua Portuguesa — Concordância verbal
+565|gerais|Língua Portuguesa — Reescrita de frases
+566|gerais|Língua Portuguesa — Variação linguística
+568|gerais|Raciocínio lógico — Proposições
+569|gerais|Raciocínio lógico — Bicondicional
+570|gerais|Raciocínio lógico — Negação de proposições
+571|gerais|Raciocínio lógico — Negação de proposições
+572|gerais|Informática — Protocolos
+573|gerais|Informática — Windows
+574|gerais|Informática — Intranet
+575|gerais|Informática — Internet
+576|gerais|Informática — Compactação de arquivos
+577|gerais|Informática — Correio eletrônico
+578|gerais|Informática — Planilhas eletrônicas
+579|gerais|Informática — Mozilla Firefox
+580|gerais|Informática — Google Chrome
+581|gerais|Informática — Spam
+582|instit|Estatuto dos servidores de Mato Grosso
+583|dadm|Licitação (Lei 14.133/2021)
+586|dc|Poder de reforma constitucional
+587|dc|Emendas constitucionais
+590|dp|Aplicação da pena
+591|dp|Regime inicial de cumprimento da pena
+592|dp|Parte especial do Direito Penal
+593|dpp|Prisão temporária
+594|dpp|Código de Processo Penal
+595|dpp|Código de Processo Penal
+596|dpp|Código de Processo Penal
+597|dp|Lei de Abuso de Autoridade
+598|dpp|Juizados Especiais Criminais
+599|dpp|Juizados Especiais Criminais
+600|leg|Estatuto da Criança e do Adolescente (ECA)
+601|instit|Lei Orgânica da Polícia Judiciária Civil de Mato Grosso
+602|instit|Lei Orgânica da Polícia Judiciária Civil de Mato Grosso
+603|instit|Lei Orgânica da Polícia Judiciária Civil de Mato Grosso
+604|instit|Atribuições dos cargos da Polícia Judiciária Civil
+605|instit|Regime jurídico dos servidores de Mato Grosso

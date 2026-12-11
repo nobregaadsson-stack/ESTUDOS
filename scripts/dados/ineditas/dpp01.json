@@ -1,0 +1,702 @@
+[
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "A competência da polícia judiciária, exercida pelas autoridades policiais no território de suas respectivas circunscrições, não exclui a de autoridades administrativas a quem a lei atribua a mesma função.",
+  "gabarito": "C",
+  "temas": [
+   "Inquérito policial"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 4º, parágrafo único. (Fundamento: CPP, art. 4º, parágrafo único.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 4º, parágrafo único.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Qualquer pessoa do povo que tiver conhecimento da existência de infração penal em que caiba ação pública poderá comunicá-la à autoridade policial, exclusivamente por escrito.",
+  "gabarito": "E",
+  "temas": [
+   "Inquérito policial"
+  ],
+  "dificuldade": 2,
+  "comentario": "A comunicação pode ser verbal ou escrita. (Fundamento: CPP, art. 5º, § 3º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 5º, § 3º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Nos crimes de ação penal pública, o inquérito policial somente poderá ser iniciado mediante requisição da autoridade judiciária ou do Ministério Público.",
+  "gabarito": "E",
+  "temas": [
+   "Inquérito policial"
+  ],
+  "dificuldade": 2,
+  "comentario": "O inquérito também pode ser iniciado de ofício, pela autoridade policial, ou a requerimento do ofendido. (Fundamento: CPP, art. 5º, I e II.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 5º, I e II.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Nos crimes em que a ação penal pública depender de representação, o inquérito policial não poderá sem ela ser iniciado.",
+  "gabarito": "C",
+  "temas": [
+   "Inquérito policial"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 5º, § 4º. (Fundamento: CPP, art. 5º, § 4º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 5º, § 4º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "O inquérito policial deverá terminar no prazo de trinta dias, se o indiciado estiver preso, e no de dez dias, se estiver solto.",
+  "gabarito": "E",
+  "temas": [
+   "Inquérito policial"
+  ],
+  "dificuldade": 2,
+  "comentario": "Os prazos estão invertidos: dez dias se preso e trinta se solto. (Fundamento: CPP, art. 10.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 10.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "A autoridade policial não poderá mandar arquivar autos de inquérito.",
+  "gabarito": "C",
+  "temas": [
+   "Inquérito policial"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 17. (Fundamento: CPP, art. 17.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 17.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "O ofendido ou seu representante legal e o indiciado poderão requerer qualquer diligência, que será obrigatoriamente realizada pela autoridade policial.",
+  "gabarito": "E",
+  "temas": [
+   "Inquérito policial"
+  ],
+  "dificuldade": 2,
+  "comentario": "A diligência será realizada ou não, a juízo da autoridade. (Fundamento: CPP, art. 14.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 14.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "A busca pessoal independerá de mandado no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, ou quando a medida for determinada no curso de busca domiciliar.",
+  "gabarito": "C",
+  "temas": [
+   "Inquérito policial"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 244. (Fundamento: CPP, art. 244.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 244.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Nos crimes de ação pública, esta será promovida por denúncia do Ministério Público, mas dependerá, quando a lei o exigir, de requisição do Ministro da Justiça ou de representação do ofendido ou de quem tiver qualidade para representá-lo.",
+  "gabarito": "C",
+  "temas": [
+   "Ação penal"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 24. (Fundamento: CPP, art. 24.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 24.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "A representação será irretratável depois de oferecida a denúncia.",
+  "gabarito": "C",
+  "temas": [
+   "Ação penal"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 25. (Fundamento: CPP, art. 25.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 25.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Salvo disposição em contrário, o ofendido ou seu representante legal decairá do direito de queixa ou de representação se não o exercer em seis meses, contados da data do fato.",
+  "gabarito": "E",
+  "temas": [
+   "Ação penal"
+  ],
+  "dificuldade": 2,
+  "comentario": "O prazo conta do dia em que o ofendido vier a saber quem é o autor do crime. (Fundamento: CPP, art. 38.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 38.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Será admitida ação privada nos crimes de ação pública se esta não for intentada no prazo legal, cabendo ao Ministério Público aditar a queixa, repudiá-la e oferecer denúncia substitutiva, e, a todo tempo, no caso de negligência do querelante, retomar a ação como parte principal.",
+  "gabarito": "C",
+  "temas": [
+   "Ação penal"
+  ],
+  "dificuldade": 2,
+  "comentario": "Ação penal privada subsidiária da pública. (Fundamento: CPP, art. 29.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 29.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "O perdão concedido a um dos querelados aproveitará a todos, inclusive àquele que o recusar.",
+  "gabarito": "E",
+  "temas": [
+   "Ação penal"
+  ],
+  "dificuldade": 2,
+  "comentario": "O perdão aproveita a todos, mas não produz efeito em relação ao que o recusar. (Fundamento: CPP, art. 51.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 51.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "A denúncia deverá conter, obrigatoriamente, a exposição do fato criminoso com todas as suas circunstâncias, a qualificação do acusado, a classificação do crime e o rol de testemunhas.",
+  "gabarito": "E",
+  "temas": [
+   "Ação penal"
+  ],
+  "dificuldade": 2,
+  "comentario": "O rol de testemunhas só é exigido quando necessário. (Fundamento: CPP, art. 41.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 41.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "A denúncia ou queixa será rejeitada quando for manifestamente inepta, faltar pressuposto processual ou condição para o exercício da ação penal, ou faltar justa causa para o exercício da ação penal.",
+  "gabarito": "C",
+  "temas": [
+   "Procedimento comum e sentença"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 395. (Fundamento: CPP, art. 395.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 395.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "No procedimento ordinário, se não rejeitar liminarmente a denúncia, o juiz a receberá e ordenará a citação do acusado para responder à acusação, por escrito, no prazo de dez dias.",
+  "gabarito": "C",
+  "temas": [
+   "Procedimento comum e sentença"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 396. (Fundamento: CPP, art. 396.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 396.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "O juiz absolverá sumariamente o acusado quando verificar a existência manifesta de causa excludente da culpabilidade, inclusive a inimputabilidade.",
+  "gabarito": "E",
+  "temas": [
+   "Procedimento comum e sentença"
+  ],
+  "dificuldade": 2,
+  "comentario": "A absolvição sumária por excludente de culpabilidade não alcança a inimputabilidade. (Fundamento: CPP, art. 397, II.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 397, II.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Na audiência de instrução e julgamento do procedimento ordinário, o acusado será interrogado antes da inquirição das testemunhas, a fim de garantir sua ampla defesa.",
+  "gabarito": "E",
+  "temas": [
+   "Procedimento comum e sentença"
+  ],
+  "dificuldade": 2,
+  "comentario": "O interrogatório é o último ato da instrução. (Fundamento: CPP, art. 400.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 400.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "No procedimento ordinário, poderão ser inquiridas até cinco testemunhas arroladas pela acusação e cinco pela defesa.",
+  "gabarito": "E",
+  "temas": [
+   "Procedimento comum e sentença"
+  ],
+  "dificuldade": 2,
+  "comentario": "O limite no procedimento ordinário é de oito testemunhas por parte. (Fundamento: CPP, art. 401.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 401.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Não havendo requerimento de diligências, ou sendo indeferido, serão oferecidas alegações finais orais por vinte minutos, respectivamente, pela acusação e pela defesa, prorrogáveis por mais dez.",
+  "gabarito": "C",
+  "temas": [
+   "Procedimento comum e sentença"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 403. (Fundamento: CPP, art. 403.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 403.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "O juiz formará sua convicção pela livre apreciação da prova e poderá fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, desde que o inquérito tenha sido presidido por delegado de carreira.",
+  "gabarito": "E",
+  "temas": [
+   "Provas"
+  ],
+  "dificuldade": 2,
+  "comentario": "O juiz não pode fundamentar a decisão exclusivamente nos elementos do inquérito, ressalvadas as provas cautelares, não repetíveis e antecipadas. (Fundamento: CPP, art. 155.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 155.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "São inadmissíveis as provas ilícitas, assim entendidas as obtidas em violação a normas constitucionais ou legais, bem como as derivadas das ilícitas, salvo quando não evidenciado o nexo de causalidade entre umas e outras ou quando as derivadas puderem ser obtidas por uma fonte independente das primeiras.",
+  "gabarito": "C",
+  "temas": [
+   "Provas"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 157, caput e § 1º. (Fundamento: CPP, art. 157, caput e § 1º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 157, caput e § 1º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado.",
+  "gabarito": "C",
+  "temas": [
+   "Provas"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 158. (Fundamento: CPP, art. 158.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 158.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Na falta de perito oficial, o exame de corpo de delito será realizado por uma pessoa idônea, portadora de diploma de curso superior.",
+  "gabarito": "E",
+  "temas": [
+   "Provas"
+  ],
+  "dificuldade": 2,
+  "comentario": "Exigem-se duas pessoas idôneas, portadoras de diploma de curso superior. (Fundamento: CPP, art. 159, § 1º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 159, § 1º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "A confissão será divisível e retratável, sem prejuízo do livre convencimento do juiz.",
+  "gabarito": "C",
+  "temas": [
+   "Provas"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 200. (Fundamento: CPP, art. 200.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 200.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "O silêncio do acusado não importará em confissão, mas poderá ser interpretado em prejuízo da defesa quando a prova indiciária for robusta.",
+  "gabarito": "E",
+  "temas": [
+   "Provas"
+  ],
+  "dificuldade": 2,
+  "comentario": "O silêncio não pode ser interpretado em prejuízo da defesa. (Fundamento: CPP, art. 186, parágrafo único.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 186, parágrafo único.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "A testemunha não poderá eximir-se da obrigação de depor, ainda que seja ascendente, descendente, irmão ou cônjuge do acusado, em qualquer hipótese.",
+  "gabarito": "E",
+  "temas": [
+   "Provas"
+  ],
+  "dificuldade": 2,
+  "comentario": "Essas pessoas podem recusar-se a depor, salvo quando não for possível obter ou integrar a prova por outro modo. (Fundamento: CPP, art. 206.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 206.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "As perguntas serão formuladas pelas partes diretamente à testemunha, não admitindo o juiz aquelas que puderem induzir a resposta, não tiverem relação com a causa ou importarem na repetição de outra já respondida.",
+  "gabarito": "C",
+  "temas": [
+   "Provas"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 212, caput. (Fundamento: CPP, art. 212.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 212.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Ninguém poderá ser preso senão em flagrante delito ou por ordem escrita e fundamentada da autoridade judiciária competente, em decorrência de sentença condenatória transitada em julgado ou, no curso da investigação ou do processo, em virtude de prisão temporária ou preventiva.",
+  "gabarito": "C",
+  "temas": [
+   "Prisões e medidas cautelares"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 283. (Fundamento: CPP, art. 283.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 283.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Considera-se em flagrante delito quem é encontrado, no prazo de até vinte e quatro horas, com instrumentos, armas, objetos ou papéis que façam presumir ser ele autor da infração.",
+  "gabarito": "E",
+  "temas": [
+   "Prisões e medidas cautelares"
+  ],
+  "dificuldade": 2,
+  "comentario": "A lei diz \"logo depois\", e não fixa prazo em horas. (Fundamento: CPP, art. 302, IV.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 302, IV.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Qualquer do povo poderá e as autoridades policiais e seus agentes deverão prender quem quer que seja encontrado em flagrante delito.",
+  "gabarito": "C",
+  "temas": [
+   "Prisões e medidas cautelares"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 301. (Fundamento: CPP, art. 301.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 301.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Em até quarenta e oito horas após a realização da prisão, será encaminhado ao juiz competente o auto de prisão em flagrante.",
+  "gabarito": "E",
+  "temas": [
+   "Prisões e medidas cautelares"
+  ],
+  "dificuldade": 2,
+  "comentario": "O prazo é de até vinte e quatro horas. (Fundamento: CPP, art. 306, § 1º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 306, § 1º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Após receber o auto de prisão em flagrante, o juiz deverá promover audiência de custódia, com a presença do preso, de seu advogado ou defensor público e do Ministério Público, no prazo máximo de vinte e quatro horas após a realização da prisão.",
+  "gabarito": "C",
+  "temas": [
+   "Prisões e medidas cautelares"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 310, caput. (Fundamento: CPP, art. 310, caput.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 310, caput.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Em qualquer fase da investigação policial ou do processo penal, a prisão preventiva poderá ser decretada de ofício pelo juiz.",
+  "gabarito": "E",
+  "temas": [
+   "Prisões e medidas cautelares"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cabe a pedido do Ministério Público, do querelante ou do assistente, ou por representação da autoridade policial. (Fundamento: CPP, art. 311.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 311.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "A prisão preventiva poderá ser decretada quando houver prova da existência do crime e indício suficiente de autoria, não sendo exigido o perigo gerado pelo estado de liberdade do imputado.",
+  "gabarito": "E",
+  "temas": [
+   "Prisões e medidas cautelares"
+  ],
+  "dificuldade": 2,
+  "comentario": "O perigo gerado pelo estado de liberdade do imputado é requisito cumulativo. (Fundamento: CPP, art. 312.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 312.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Admite-se a prisão preventiva nos crimes dolosos punidos com pena privativa de liberdade máxima superior a dois anos.",
+  "gabarito": "E",
+  "temas": [
+   "Prisões e medidas cautelares"
+  ],
+  "dificuldade": 2,
+  "comentario": "O limite é pena máxima superior a quatro anos. (Fundamento: CPP, art. 313, I.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 313, I.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Decretada a prisão preventiva, o órgão emissor da decisão deverá revisar a necessidade de sua manutenção a cada noventa dias, mediante decisão fundamentada, de ofício, sob pena de tornar a prisão ilegal.",
+  "gabarito": "C",
+  "temas": [
+   "Prisões e medidas cautelares"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 316, parágrafo único. (Fundamento: CPP, art. 316, parágrafo único.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 316, parágrafo único.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "A prisão temporária terá o prazo de trinta dias, prorrogável por igual período em caso de extrema e comprovada necessidade.",
+  "gabarito": "E",
+  "temas": [
+   "Prisões e medidas cautelares"
+  ],
+  "dificuldade": 2,
+  "comentario": "Em regra, o prazo é de cinco dias, prorrogável por igual período. O prazo de trinta dias vale para crimes hediondos. (Fundamento: Lei 7.960/1989, art. 2º; Lei 8.072/1990, art. 2º, § 4º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 7.960/1989, art. 2º; Lei 8.072/1990, art. 2º, § 4º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "A autoridade policial poderá conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a oito anos.",
+  "gabarito": "E",
+  "temas": [
+   "Prisões e medidas cautelares"
+  ],
+  "dificuldade": 2,
+  "comentario": "O limite é de quatro anos. (Fundamento: CPP, art. 322.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 322.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Não será concedida fiança nos crimes de racismo, tortura, tráfico ilícito de entorpecentes e drogas afins, terrorismo e nos definidos como crimes hediondos.",
+  "gabarito": "C",
+  "temas": [
+   "Prisões e medidas cautelares"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 323. (Fundamento: CPP, art. 323.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 323.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "A competência será, de regra, determinada pelo lugar em que se consumar a infração ou, no caso de tentativa, pelo lugar em que for praticado o primeiro ato de execução.",
+  "gabarito": "E",
+  "temas": [
+   "Competência, nulidades e recursos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Na tentativa, é o lugar do último ato de execução. (Fundamento: CPP, art. 70.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 70.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "A incompetência do juízo anula somente os atos decisórios, devendo o processo, quando for declarada a nulidade, ser remetido ao juiz competente.",
+  "gabarito": "C",
+  "temas": [
+   "Competência, nulidades e recursos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 567. (Fundamento: CPP, art. 567.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 567.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Nenhum ato será declarado nulo se da nulidade não resultar prejuízo para a acusação ou para a defesa.",
+  "gabarito": "C",
+  "temas": [
+   "Competência, nulidades e recursos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Princípio do prejuízo. (Fundamento: CPP, art. 563.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 563.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Os embargos de declaração a acórdãos poderão ser opostos no prazo de dois dias, contado da publicação.",
+  "gabarito": "C",
+  "temas": [
+   "Competência, nulidades e recursos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 619. (Fundamento: CPP, art. 619.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 619.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Caberá recurso em sentido estrito contra a decisão que não receber a denúncia ou a queixa.",
+  "gabarito": "C",
+  "temas": [
+   "Competência, nulidades e recursos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 581, I. (Fundamento: CPP, art. 581, I.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 581, I.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Na revisão criminal, o tribunal poderá agravar a pena quando acolher apenas parcialmente o pedido do condenado.",
+  "gabarito": "E",
+  "temas": [
+   "Competência, nulidades e recursos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Em nenhuma hipótese a pena imposta pela decisão revista pode ser agravada. (Fundamento: CPP, art. 626, parágrafo único.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 626, parágrafo único.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "O Tribunal do Júri é composto por um juiz togado, seu presidente, e por vinte e um jurados, dos quais sete constituirão o Conselho de Sentença em cada sessão de julgamento.",
+  "gabarito": "E",
+  "temas": [
+   "Tribunal do Júri"
+  ],
+  "dificuldade": 2,
+  "comentario": "São vinte e cinco jurados sorteados. (Fundamento: CPP, art. 447.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 447.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "O juiz pronunciará o acusado se convencido da materialidade do fato e da existência de prova cabal da autoria.",
+  "gabarito": "E",
+  "temas": [
+   "Tribunal do Júri"
+  ],
+  "dificuldade": 2,
+  "comentario": "Basta indício suficiente de autoria ou de participação. (Fundamento: CPP, art. 413.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 413.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Na votação do Conselho de Sentença, o quesito sobre se o acusado deve ser absolvido é formulado antes dos quesitos sobre a materialidade do fato e sobre a autoria.",
+  "gabarito": "E",
+  "temas": [
+   "Tribunal do Júri"
+  ],
+  "dificuldade": 2,
+  "comentario": "A ordem é materialidade, autoria ou participação e só então a absolvição. (Fundamento: CPP, art. 483.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 483.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dpp",
+  "assertiva": "Durante os debates no plenário do júri, as partes não poderão, sob pena de nulidade, fazer referências à decisão de pronúncia ou ao silêncio do acusado em seu prejuízo.",
+  "gabarito": "C",
+  "temas": [
+   "Tribunal do Júri"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 478, I e II. (Fundamento: CPP, art. 478, I e II.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CPP, art. 478, I e II.",
+  "licenca": "Conteúdo original da plataforma"
+ }
+]

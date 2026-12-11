@@ -1,0 +1,66 @@
+755|crim|Controle social informal
+756|crim|Escola Clássica
+757|crim|Teorias criminológicas
+758|crim|Teorias criminológicas
+759|gerais|Informática — Planilhas eletrônicas
+760|gerais|Informática — Internet
+761|gerais|Informática — Correio eletrônico
+763|dadm|Delegação de competência
+765|dc|Classificação das constituições
+766|dc|Teoria da Constituição
+767|dc|Teoria da Constituição
+768|dc|Reclamação constitucional
+769|dc|Controle de constitucionalidade
+770|dciv|Domicílio
+771|dadm|Responsabilidade civil do Estado
+772|demp|Dissolução de sociedade limitada
+773|dpc|Jurisdição
+774|dpc|Competência
+775|dpc|Tutela provisória
+776|dpp|Cooperação jurídica internacional
+777|dh|Tráfico de pessoas
+778|dh|Tráfico de pessoas
+779|dp|Lei de Drogas
+780|dp|Teoria do domínio do fato
+781|leg|Estatuto do Desarmamento (Lei 10.826/2003)
+782|damb|Crimes ambientais
+783|dp|Lei de Abuso de Autoridade
+784|dp|Falsidade ideológica
+785|dp|Redução à condição análoga à de escravo
+786|dp|Furto
+787|dp|Extorsão
+788|dp|Medidas de segurança
+789|dp|Prescrição
+790|dp|Extinção da punibilidade
+791|dp|Circunstâncias agravantes
+792|dp|Teoria finalista da ação
+793|dp|Crime culposo
+794|dp|Imputabilidade
+795|dp|Dolo eventual
+796|dp|Autoria mediata
+797|dp|Crimes contra a Administração Pública
+798|dp|Peculato
+799|dp|Facilitação de contrabando ou descaminho
+800|dp|Desobediência
+801|dp|Descaminho
+802|dp|Moeda falsa
+803|dp|Falsa identidade
+804|dp|Falso testemunho
+805|damb|Crimes ambientais
+806|dpp|Suspensão do processo
+807|dp|Lavagem de dinheiro (Lei 9.613/1998)
+808|dp|Lavagem de dinheiro (Lei 9.613/1998)
+809|dp|Lavagem de dinheiro (Lei 9.613/1998)
+810|dp|Lavagem de dinheiro (Lei 9.613/1998)
+811|dpp|Exame de corpo de delito
+812|dpp|Prova pericial
+813|dpp|Reconhecimento de pessoas
+814|dpp|Provas
+815|dpp|Busca domiciliar
+816|dp|Lei de Drogas
+817|dpp|Ação controlada
+821|crim|Prevenção do delito
+822|crim|Objetos da Criminologia
+823|crim|Controle social
+824|dc|Seguridade social
+825|dc|Seguridade social

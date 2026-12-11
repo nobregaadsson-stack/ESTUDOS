@@ -1,0 +1,110 @@
+850|dp|Crimes contra a ordem tributária
+851|dp|Crimes contra a ordem tributária
+852|dtrib|Sigilo bancário e fiscal
+853|dtrib|Repetição do indébito
+854|dtrib|Prescrição e decadência tributária
+855|medlegal|Energia elétrica
+856|medlegal|Documentos médico-legais
+857|dp|Crimes contra a dignidade sexual
+858|dp|Estupro
+859|medlegal|Sexologia forense
+860|medlegal|Sexologia forense
+861|medlegal|Infanticídio
+862|medlegal|Aborto
+863|dpp|Prova pericial
+864|dpp|Provas ilícitas
+865|dpp|Busca e apreensão
+866|dpp|Reconhecimento de pessoas
+867|dpp|Lei Maria da Penha
+868|dpp|Lei Maria da Penha
+869|dpp|Lei Maria da Penha
+870|dpp|Lei Maria da Penha
+871|dpp|Lei Maria da Penha
+872|dpp|Lei Maria da Penha
+873|dpp|Organização criminosa (Lei 12.850/2013)
+874|dp|Lavagem de dinheiro (Lei 9.613/1998)
+875|dpp|Ação controlada
+876|dpp|Prisão em flagrante
+877|dpp|Prisão preventiva
+878|dpp|Fiança
+879|dpp|Competência (processo penal)
+880|damb|Infrações administrativas ambientais
+881|damb|Infrações administrativas ambientais
+882|damb|Responsabilidade civil ambiental
+883|damb|Competência fiscalizatória ambiental
+884|damb|Sistema Nacional do Meio Ambiente (SISNAMA)
+885|damb|Unidades de conservação
+886|instit|Região Integrada de Desenvolvimento do DF e Entorno (RIDE)
+887|instit|Região Integrada de Desenvolvimento do DF e Entorno (RIDE)
+888|instit|Região Integrada de Desenvolvimento do DF e Entorno (RIDE)
+889|instit|Região Integrada de Desenvolvimento do DF e Entorno (RIDE)
+890|instit|II Plano Distrital de Políticas para as Mulheres
+891|instit|II Plano Distrital de Políticas para as Mulheres
+892|instit|II Plano Distrital de Políticas para as Mulheres
+893|gerais|Primeiros socorros
+894|gerais|Primeiros socorros
+895|dcons|Contratos bancários e CDC
+896|leg|Lei Geral de Proteção de Dados (Lei 13.709/2018)
+897|leg|Marco Civil da Internet (Lei 12.965/2014)
+898|dciv|Dano moral
+899|dciv|Invalidade do negócio jurídico
+900|dadm|LINDB e controle da Administração
+901|dpc|Habeas corpus
+902|dpc|Homologação de decisão estrangeira
+903|dpc|Tutela de urgência
+904|dpc|Competência
+905|dciv|Direito agrário
+906|dciv|Contratos agrários
+907|dc|Direitos dos índios
+908|damb|Direito ambiental
+909|damb|Unidades de conservação
+910|damb|Responsabilidade ambiental
+911|damb|Sanções penais e administrativas ambientais
+912|dadm|Regime jurídico-administrativo e princípios
+913|dadm|Bens públicos
+914|dadm|Agentes públicos
+915|dadm|Agências reguladoras
+916|dadm|Poderes da Administração
+917|dadm|Lei Anticorrupção e improbidade
+918|instit|Constituição do Estado do Maranhão
+919|dc|Nacionalidade
+920|dc|Segurança pública
+921|dc|Direitos e garantias individuais
+922|dc|Comissões parlamentares de inquérito
+923|dc|Emendas constitucionais
+924|instit|Constituição do Estado do Maranhão
+925|medlegal|Protocolo de Istambul
+926|medlegal|Traumatologia forense
+927|medlegal|Balística forense
+928|medlegal|Asfixias mecânicas
+929|medlegal|Cronotanatognose
+930|medlegal|Medicina legal
+931|medlegal|Infanticídio
+932|medlegal|Toxicologia forense
+933|dh|Dimensões dos direitos humanos
+934|dh|Convenção Americana sobre Direitos Humanos
+935|dh|Sistema Interamericano de Direitos Humanos
+936|dh|Direitos humanos
+937|dh|Uso da força por agentes estatais
+938|dp|Lei penal no tempo
+939|dp|Lei penal no tempo
+940|dp|Tentativa
+941|dp|Excludentes de ilicitude
+942|dp|Obediência hierárquica
+943|dp|Crimes contra a dignidade sexual
+944|dp|Constituição de milícia privada
+945|dp|Feminicídio
+946|dp|Furto
+947|dp|Direito penal
+948|dp|Crimes contra a liberdade pessoal
+949|dpp|Lei processual penal no tempo
+950|dpp|Inquérito policial
+951|dpp|Inquérito policial
+952|dpp|Conexão e continência
+953|dpp|Reconhecimento de pessoas
+954|dpp|Transação penal
+955|dpp|Prisão em flagrante
+956|dpp|Coisa julgada e habeas corpus
+957|dpp|Processo penal constitucional
+958|dpp|Nulidades
+959|dpp|Recursos

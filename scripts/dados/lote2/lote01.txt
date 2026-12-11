@@ -1,0 +1,85 @@
+0|dc|Teoria da Constituição
+1|dc|Ação direta de inconstitucionalidade por omissão
+2|dc|Emendas à Constituição
+3|dc|Controle de constitucionalidade
+4|dc|Controle de constitucionalidade
+5|dc|Servidores públicos
+6|dc|Nacionalidade
+7|dc|Mandado de injunção
+8|dc|Direitos políticos
+9|dc|Repartição de competências
+10|dc|Controle de constitucionalidade
+11|dc|Direitos fundamentais
+12|dc|Poder Judiciário
+13|dc|Repartição de competências
+14|dp|Princípios do Direito Penal
+15|dpp|Institutos despenalizadores
+16|dp|Bem jurídico
+17|dp|Crimes de posse
+18|dp|Princípio da insignificância
+19|dp|Princípio da insignificância
+20|dp|Descaminho
+21|dp|Denunciação caluniosa
+22|dp|Tipicidade e enquadramento penal
+23|dp|Prescrição
+24|dp|Concurso de crimes
+25|dp|Apropriação indébita
+26|dp|Crimes contra a Administração Pública
+27|dp|Falsidade ideológica
+28|dp|Constituição de milícia privada
+29|dpp|Prisão preventiva
+30|dpp|Lei Anticrime (Lei 13.964/2019)
+31|dpp|Recebimento da denúncia
+32|dpp|Prisão preventiva
+33|dpp|Recursos
+34|dpp|Sequestro de bens
+35|dpp|Prazos processuais
+36|dpp|Aditamento da denúncia
+37|dpp|Medidas cautelares diversas da prisão
+38|dpp|Inquérito policial
+39|dpp|Coisa julgada
+40|dpp|Reconhecimento de pessoas
+41|dp|Lei de Execução Penal
+42|dp|Lei de Execução Penal
+43|dp|Lei de Execução Penal
+44|dpp|Prisão em flagrante
+45|dp|Lavagem de dinheiro (Lei 9.613/1998)
+46|dp|Lavagem de dinheiro (Lei 9.613/1998)
+47|dpp|Colaboração premiada
+48|dp|Organização criminosa (Lei 12.850/2013)
+49|dpp|Competência
+50|leg|Estatuto da Criança e do Adolescente (ECA)
+51|leg|Estatuto do Desarmamento (Lei 10.826/2003)
+52|dpp|Busca e apreensão
+53|dpp|Meios de obtenção de prova
+54|dpp|Busca domiciliar
+55|dpp|Lei Maria da Penha
+56|dpp|Colaboração premiada
+57|dpp|Interceptação telefônica
+58|dadm|Improbidade administrativa
+59|dadm|Servidores públicos
+60|dadm|Tribunal de Contas
+61|dadm|Licitações e contratos
+62|dadm|Processo administrativo disciplinar
+63|dadm|Servidores públicos
+64|damb|Crimes ambientais
+65|damb|Crimes ambientais
+66|damb|Unidades de conservação (SNUC)
+67|damb|Princípios do Direito Ambiental
+68|damb|Responsabilidade ambiental
+69|damb|Crimes ambientais
+70|dtrib|Lei de Responsabilidade Fiscal
+71|dtrib|Lei de Responsabilidade Fiscal
+72|dtrib|Imunidades tributárias
+73|dtrib|Orçamento público
+74|dtrib|Crédito tributário
+75|medlegal|Identificação
+76|medlegal|Imputabilidade penal
+77|medlegal|Traumatologia forense
+78|medlegal|Tanatologia forense
+79|medlegal|Sexologia forense
+80|medlegal|Tanatologia forense
+81|dpp|Cadeia de custódia
+82|medlegal|Local de crime
+83|dpp|Exame de corpo de delito e perícias
+84|dpp|Exame de corpo de delito e perícias

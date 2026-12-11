@@ -1,0 +1,70 @@
+0|dc|Prisão civil
+1|dc|Princípio da igualdade
+2|dc|Direitos sociais
+3|dc|Mandado de injunção
+4|dc|Direitos políticos
+5|dc|Competência dos Municípios
+6|dc|Poder constituinte decorrente
+7|dc|Servidores públicos
+8|dc|Segurança pública
+9|dc|Seguridade social
+10|dp|Corrupção ativa
+11|dp|Estelionato
+12|dp|Culpabilidade
+13|dp|Lei de Execução Penal
+14|dp|Concurso de crimes
+15|leg|Crimes de trânsito
+16|dp|Estupro
+17|dp|Crimes contra a honra
+18|dp|Aplicação da pena
+19|dp|Crimes contra a saúde pública
+20|dp|Furto
+21|dpp|Inquérito policial
+22|dpp|Prisão em flagrante
+23|dpp|Prisão preventiva
+24|dpp|Interceptação telefônica
+25|dadm|Extinção dos atos administrativos
+26|dadm|Princípios da Administração
+27|dadm|Poderes da Administração
+28|dc|Ministério Público
+29|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+30|dadm|Licitação (Lei 14.133/2021)
+31|dadm|Responsabilidade civil do Estado
+32|leg|Estatuto da Pessoa com Deficiência (Lei 13.146/2015)
+33|instit|Estatuto dos Policiais Civis do Amazonas (Lei 2.271/1994)
+34|dp|Furto
+35|dp|Lei penal no espaço
+36|dp|Lei de Drogas
+37|dp|Lavagem de dinheiro (Lei 9.613/1998)
+38|dp|Crimes de racismo (Lei 7.716/1989)
+39|dp|Culpabilidade
+40|dpp|Lei Maria da Penha
+41|dp|Crimes hediondos
+42|dpp|Organização criminosa (Lei 12.850/2013)
+43|dpp|Prisão preventiva
+44|dpp|Cadeia de custódia e provas digitais
+45|dpp|Meios de obtenção de prova
+46|dpp|Provas ilícitas
+47|dpp|Provas
+48|dpp|Medidas cautelares diversas da prisão
+49|dpp|Provas
+50|dc|Direitos do preso
+51|dc|Inviolabilidade do domicílio
+52|dc|Segurança pública
+53|dc|Servidores públicos
+54|dadm|Lei de Acesso à Informação (Lei 12.527/2011)
+55|dadm|Servidores públicos
+56|dadm|Contratos administrativos
+57|dadm|Organização da Administração Pública
+58|dadm|Responsabilidade civil do Estado
+59|dh|Convenção Americana sobre Direitos Humanos
+60|dh|Convenção contra a Tortura
+61|dh|Sistema Interamericano de Direitos Humanos
+62|dp|Lei de Execução Penal
+63|gerais|Raciocínio lógico e matemático
+64|gerais|Raciocínio lógico e matemático
+65|dpp|Lei Maria da Penha
+66|dh|Convenção sobre a Eliminação da Discriminação Racial
+67|medlegal|Tanatologia forense
+68|instit|Legislação do Estado da Bahia
+69|instit|Processo administrativo da Bahia (Lei 12.209/2011)

@@ -1,0 +1,90 @@
+450|gerais|Informática — Criptografia e compactação
+451|gerais|Informática — Correio eletrônico
+452|gerais|Informática — Editores de texto
+453|gerais|Informática — Pesquisa na internet
+454|gerais|Raciocínio lógico — Negação de proposições
+455|gerais|Raciocínio lógico — Problemas
+456|gerais|Atualidades
+457|gerais|História da Amazônia e de Rondônia
+458|gerais|História de Rondônia
+459|gerais|Geografia de Rondônia
+460|gerais|Geografia de Rondônia
+461|gerais|História de Rondônia
+462|gerais|História da Amazônia
+463|gerais|História da Amazônia — Ciclos da borracha
+464|gerais|Atualidades — Religião
+465|gerais|Estatística — Estimação
+466|gerais|Estatística — Probabilidade
+467|gerais|Estatística — Amostragem
+468|gerais|Informática — Segurança de redes
+469|gerais|Informática — Malware
+470|gerais|Informática — Windows
+471|gerais|Informática — Microsoft Word
+472|gerais|Informática — Microsoft Word
+473|gerais|Informática — Windows
+474|gerais|Administração — Teorias administrativas
+475|gerais|Administração — Reforma gerencial
+476|gerais|Administração — Planejamento
+477|gerais|Administração — Planejamento
+478|gerais|Administração — Estrutura organizacional
+479|gerais|Administração — Gestão de pessoas
+480|gerais|Administração — Gestão de pessoas
+481|gerais|Administração — Cultura organizacional
+482|dadm|Administração indireta
+483|gerais|Contabilidade — Informações financeiras
+484|gerais|Contabilidade — Situação líquida
+485|gerais|Contabilidade — Fatos administrativos
+486|gerais|Contabilidade — Débitos e créditos
+487|gerais|Contabilidade — Plano de contas
+488|gerais|Contabilidade — Registros contábeis
+489|gerais|Contabilidade — Conciliação bancária
+490|gerais|Contabilidade — Balanço patrimonial
+491|gerais|Contabilidade — Demonstração do resultado
+492|dtrib|Execução da despesa orçamentária
+493|dpp|Prisão preventiva
+494|dpp|Prisão em flagrante
+495|dpp|Prisão preventiva
+496|dp|Concurso de pessoas
+497|dp|Excludentes de ilicitude
+498|dpp|Prisão em flagrante
+499|dpp|Prisões cautelares
+500|dpp|Inquérito policial
+501|dp|Concurso de pessoas
+502|dp|Crimes contra a Administração Pública
+503|dh|Comissão Interamericana de Direitos Humanos
+504|dc|Direitos sociais
+505|dc|Direitos sociais
+506|dc|Direitos sociais
+507|dc|Direitos políticos
+508|instit|Estatuto da Polícia Civil de Rondônia
+509|instit|Regime jurídico dos servidores de Rondônia
+510|dadm|Princípios da Administração Pública
+511|dadm|Princípios da Administração Pública
+512|dadm|Poder regulamentar
+513|dadm|Atos administrativos
+514|dadm|Agentes públicos
+515|dadm|Teoria do órgão
+516|instit|Estatuto da Polícia Civil de Rondônia
+517|medlegal|Tanatologia forense
+518|medlegal|Traumatologia forense
+519|medlegal|Sexologia forense
+520|medlegal|Asfixias mecânicas
+521|medlegal|Infanticídio
+522|gerais|História de Sergipe
+523|gerais|Geografia e economia de Sergipe
+524|gerais|Economia de Sergipe
+525|gerais|História de Sergipe
+526|dadm|Ética no serviço público
+527|dadm|Ética no serviço público
+528|dadm|Ética no serviço público
+529|dadm|Ética no serviço público
+530|dadm|Responsabilidade do servidor
+531|dadm|Responsabilidade civil do Estado
+532|dadm|Responsabilidade civil do Estado
+533|dadm|Responsabilidade civil do Estado
+534|dadm|Responsabilidade civil do Estado
+535|dc|Eficácia das normas constitucionais
+536|dc|Poder Executivo
+537|dc|Segurança pública
+538|dc|Segurança pública
+539|dpp|Audiência de custódia

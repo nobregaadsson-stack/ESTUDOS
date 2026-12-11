@@ -1,0 +1,100 @@
+440|dh|Tratados de direitos humanos
+441|dh|Declaração Universal dos Direitos Humanos
+442|dh|Convenção Americana sobre Direitos Humanos
+443|dh|Convenção contra o Desaparecimento Forçado
+444|dh|Regras de Mandela
+445|dh|Sistema Interamericano de Direitos Humanos
+446|dh|Convenção sobre a Eliminação da Discriminação Racial
+447|crim|Escola Clássica
+448|dp|Crimes contra o patrimônio
+449|crim|Vitimologia
+450|crim|Teoria da associação diferencial
+451|crim|Teoria das janelas quebradas
+452|crim|Escola Positivista
+453|medlegal|Identificação médico-legal
+454|dp|Estupro
+455|medlegal|Tanatologia forense
+456|medlegal|Balística forense
+457|dp|Furto
+458|dp|Violação de sigilo funcional
+459|dp|Crimes hediondos
+460|dp|Penas
+461|dp|Crimes contra a honra
+462|dp|Crimes contra a honra
+463|dp|Lei de Abuso de Autoridade
+464|dp|Lei de Abuso de Autoridade
+465|dp|Crimes contra a liberdade pessoal
+466|dpp|Lei Maria da Penha
+467|dp|Lei de Drogas
+468|dpp|Provas
+469|dpp|Prisão domiciliar
+470|dpp|Juizados Especiais Criminais (Lei 9.099/1995)
+471|dp|Lei de Execução Penal
+472|dpp|Cadeia de custódia e provas digitais
+473|dpp|Lei Maria da Penha
+474|dpp|Prisão temporária
+475|dpp|Prisão em flagrante
+476|dc|Controle de constitucionalidade
+477|dc|Meio ambiente e ordem social
+478|dc|Poder Legislativo
+479|dc|Competências legislativas
+480|dc|Nacionalidade
+481|dc|Segurança pública
+482|dadm|Licitação (Lei 14.133/2021)
+483|dpp|Lei Maria da Penha
+484|dpp|Ação penal
+485|dadm|Servidores públicos
+486|dadm|Organização da Administração Pública
+487|dc|Remédios constitucionais
+488|instit|Estatuto da Polícia Civil do Piauí
+489|instit|Lei Orgânica Nacional das Polícias Civis
+490|dh|Convenção Americana sobre Direitos Humanos
+491|dc|Hierarquia das normas
+492|leg|Estatuto da Pessoa com Deficiência (Lei 13.146/2015)
+493|dh|Convenção contra a Tortura
+494|dh|Declaração Universal dos Direitos Humanos
+495|crim|Conceito, objeto e métodos da Criminologia
+496|crim|Teorias da pena
+497|crim|Escola Positivista
+498|crim|Política criminal e prevenção
+499|medlegal|Identificação médico-legal
+500|medlegal|Tanatologia forense
+501|medlegal|Traumatologia forense
+502|dp|Infanticídio
+503|dp|Furto
+504|dp|Estelionato e fraudes
+505|dp|Peculato
+506|dp|Furto
+507|dp|Homicídio
+508|leg|Estatuto do Desarmamento (Lei 10.826/2003)
+509|dp|Lei penal no tempo
+510|dp|Lei de Drogas
+511|dp|Relação de causalidade
+512|dp|Crimes contra a administração pública
+513|dp|Crimes contra a administração da justiça
+514|dp|Lavagem de dinheiro (Lei 9.613/1998)
+515|dp|Organização criminosa (Lei 12.850/2013)
+516|dp|Lei de Drogas
+517|dp|Contravenções penais
+518|dp|Induzimento, instigação ou auxílio a suicídio
+519|dp|Falsidade documental
+520|dp|Crimes licitatórios (Lei 14.133/2021)
+521|dpp|Presunção de inocência
+522|dpp|Prisão temporária
+523|dpp|Prisão em flagrante
+524|dpp|Provas
+525|dpp|Inquérito policial
+526|dpp|Inquérito policial
+527|dpp|Tribunal do Júri
+528|dpp|Provas
+529|dpp|Competência (processo penal)
+530|dpp|Sistemas processuais
+531|dpp|Inquérito policial
+532|dpp|Prisão em flagrante
+533|dpp|Colaboração premiada
+534|dpp|Recursos
+535|dpp|Provas
+536|dpp|Depoimento especial (Lei 13.431/2017)
+537|dpp|Prescrição
+538|dpp|Ação penal
+539|dpp|Prisão preventiva

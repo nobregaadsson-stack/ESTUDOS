@@ -1,0 +1,94 @@
+300|instit|Estatuto dos servidores do Ceará
+301|instit|Constituição do Estado do Ceará
+305|dpp|Direito de não produzir prova contra si
+306|dpp|Audiência de custódia
+307|dpp|Prisão em flagrante
+308|dpp|Direito ao silêncio
+309|dc|Direitos do preso
+310|dh|Declaração Universal dos Direitos Humanos
+311|dh|Teoria geral dos direitos humanos
+312|dpp|Incidente de deslocamento de competência
+313|dc|Objetivos fundamentais da República
+314|gerais|Informática — Modelo OSI
+315|gerais|Informática — Modelo OSI
+316|gerais|Informática — XML
+317|gerais|Informática — Malware
+318|gerais|Raciocínio lógico — Problemas
+319|gerais|Raciocínio lógico — Proposições
+320|gerais|Raciocínio lógico — Tabela-verdade
+322|gerais|Raciocínio lógico — Análise combinatória
+324|gerais|Língua Portuguesa — Porquês
+325|gerais|Língua Portuguesa — Conjunções
+326|gerais|Língua Portuguesa — Crase
+327|gerais|Língua Portuguesa — Regência verbal
+328|gerais|Redação oficial
+330|gerais|Língua Portuguesa — Pontuação
+331|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+332|instit|Estatuto da Polícia Civil de Minas Gerais
+333|instit|Estatuto da Polícia Civil de Minas Gerais
+334|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+335|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+336|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+337|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+338|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+339|instit|Atribuições do Escrivão de Polícia
+340|instit|Estatuto da Polícia Civil de Minas Gerais
+341|instit|Constituição do Estado de Minas Gerais
+342|dp|Crimes hediondos
+343|dp|Lei de Drogas
+344|dpp|Lei Maria da Penha
+345|dc|Segurança pública
+346|dpp|Cadeia de custódia
+347|dpp|Inquérito policial e ação penal
+348|dh|Tribunal de Nuremberg
+349|dh|Afirmação histórica dos direitos humanos
+350|dh|Convenção sobre Eliminação da Discriminação Racial
+351|dh|Convenção Interamericana sobre pessoas com deficiência
+352|dh|Convenção sobre os Direitos da Criança
+353|dh|Tribunal Penal Internacional
+354|dh|Convenção contra o Genocídio
+355|dh|Corte Interamericana de Direitos Humanos
+356|dh|Convenção de Belém do Pará
+357|dh|Agenda 2030 e ODS
+358|gerais|Informática — Correio eletrônico
+359|gerais|Informática — Planilhas eletrônicas
+360|gerais|Informática — LibreOffice
+361|gerais|Informática — Apresentações
+362|gerais|Informática — Segurança da informação
+363|gerais|Informática — Google Chrome
+364|gerais|Informática — Ransomware
+365|crim|Categorias de delinquentes
+366|crim|Prevenção do delito
+367|crim|Criminologia
+368|crim|Criminologia crítica
+369|crim|Policiamento e sociedade
+370|medlegal|Asfixias mecânicas
+371|medlegal|Tanatologia forense
+372|medlegal|Fenômenos cadavéricos
+373|medlegal|Identificação humana
+374|medlegal|Queimaduras
+375|gerais|Matemática — Problemas
+376|gerais|Raciocínio lógico — Equivalência lógica
+377|gerais|Raciocínio lógico — Problemas
+378|gerais|Matemática — Análise combinatória
+379|gerais|Raciocínio lógico — Negação de proposições
+380|gerais|Informática — Segurança da informação
+381|gerais|Informática — Redes e acesso remoto
+382|gerais|História do Pará
+383|instit|Constituição do Estado do Pará
+384|gerais|Estatística — Amostra
+385|gerais|Estatística — Coeficiente de variação
+386|gerais|Estatística — Probabilidade
+387|gerais|Estatística — Probabilidade
+388|dadm|Direito Administrativo
+389|instit|Regime jurídico dos servidores do Pará
+390|instit|Regime jurídico dos servidores do Pará
+391|dadm|Administração Pública
+392|dc|Segurança pública
+393|dc|Administração Pública
+394|dc|Direitos e garantias fundamentais
+395|dc|Poder Executivo
+396|dc|Nacionalidade e estrangeiros
+397|dp|Parte geral do Direito Penal
+398|dp|Lei penal no espaço
+399|dp|Crimes contra a vida

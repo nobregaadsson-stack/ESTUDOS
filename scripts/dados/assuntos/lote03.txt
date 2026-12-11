@@ -1,0 +1,90 @@
+150|leg|Estatuto da Criança e do Adolescente (ECA)
+151|deleit|Crimes eleitorais
+152|dpp|Juizados Especiais Criminais (Lei 9.099/1995)
+153|dp|Lei de Drogas
+154|medlegal|Perícias médico-legais
+155|crim|Controle social formal
+156|crim|Escola Positivista
+157|dciv|Propriedade
+158|demp|Operações societárias
+159|dciv|Responsabilidade civil
+160|demp|Recuperação judicial
+161|demp|Falência
+162|dpc|Normas fundamentais do processo civil
+163|dpc|Competência (processo civil)
+164|dtrib|Fato gerador da obrigação tributária
+165|dtrib|Prescrição e decadência tributárias
+166|dtrib|Suspensão e extinção do crédito tributário
+167|damb|Princípios do direito ambiental
+168|damb|Código Florestal
+169|damb|Lei de Crimes Ambientais (Lei 9.605/1998)
+170|damb|Lei de Crimes Ambientais (Lei 9.605/1998)
+171|dc|Nacionalidade
+172|dc|Aplicabilidade das normas constitucionais
+173|dc|Remédios constitucionais
+174|dc|Poder Judiciário
+175|dc|Competências legislativas
+176|dc|Servidores públicos
+177|dc|Poder Legislativo
+178|dadm|Organização da Administração Pública
+179|dadm|Atos administrativos
+180|dadm|Poderes da Administração
+181|dadm|Controle da Administração Pública
+182|dadm|Responsabilidade civil do Estado
+183|instit|Lei Orgânica Nacional das Polícias Civis
+184|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+185|dp|Lei penal no espaço
+186|dp|Princípio da legalidade
+187|dpp|Ação penal
+188|dp|Crimes contra a incolumidade pública
+189|dp|Culpabilidade
+190|dp|Crimes contra a pessoa
+191|dp|Crimes contra a administração pública
+192|dp|Crimes contra a paz pública
+193|dpp|Lei Maria da Penha
+194|dp|Crimes contra a ordem tributária (Lei 8.137/1990)
+195|dpp|Inquérito policial
+196|dp|Contravenções penais
+197|dp|Crime de tortura
+198|dp|Crimes hediondos
+199|dp|Lei de Drogas
+200|dpp|Colaboração premiada
+201|instit|Constituição do Estado do Ceará
+202|instit|Estatuto dos Servidores Públicos Civis do Ceará
+203|instit|Estatuto dos Servidores Públicos Civis do Ceará
+204|instit|Estatuto dos Servidores Públicos Civis do Ceará
+205|instit|Estatuto dos Servidores Públicos Civis do Ceará
+206|instit|Estatuto dos Servidores Públicos Civis do Ceará
+207|instit|Estatuto da Polícia Civil do Ceará
+208|instit|Estatuto da Polícia Civil do Ceará
+209|instit|Estatuto da Polícia Civil do Ceará
+210|instit|Estatuto da Polícia Civil do Ceará
+211|crim|Conceito, objeto e métodos da Criminologia
+212|crim|Conceito, objeto e métodos da Criminologia
+213|crim|Conceito, objeto e métodos da Criminologia
+214|crim|Vitimologia
+215|crim|Teoria da escolha racional
+216|medlegal|Traumatologia forense
+217|medlegal|Traumatologia forense
+218|medlegal|Tanatologia forense
+219|medlegal|Antropologia forense
+220|medlegal|Balística forense
+221|dadm|Organização da Administração Pública
+222|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+223|dadm|Poderes da Administração
+224|dadm|Autocomposição na Administração Pública
+225|dp|Teoria do crime
+226|dp|Culpabilidade
+227|dp|Crimes contra a liberdade pessoal
+228|dp|Dolo e culpa
+229|leg|Estatuto da Pessoa com Deficiência (Lei 13.146/2015)
+230|dpp|Juizados Especiais Criminais (Lei 9.099/1995)
+231|dpp|Prisões cautelares
+232|dciv|Direito civil constitucional
+233|dciv|Posse
+234|instit|Estatuto dos Policiais Civis de Goiás (Lei 20.756/2020)
+235|dadm|Classificação dos atos administrativos
+236|instit|Processo administrativo de Goiás (Lei 13.800/2001)
+237|dadm|Poderes da Administração
+238|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+239|dadm|Licitação (Lei 14.133/2021)

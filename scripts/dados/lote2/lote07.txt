@@ -1,0 +1,85 @@
+510|dciv|LINDB
+511|dciv|Direito de superfície
+512|dciv|Domicílio
+513|dciv|Bens
+514|crim|Conceito e métodos da Criminologia
+515|crim|Escola Positiva
+516|crim|Conceito de delinquente
+517|crim|Criminologia ambiental
+518|crim|Teorias do conflito
+519|crim|Teorias psicológicas do crime
+520|dc|Controle de constitucionalidade
+521|dp|Teorias da pena
+522|dh|Declaração Universal dos Direitos Humanos
+523|gerais|Filosofia política
+524|crim|Objetos da Criminologia
+525|crim|Conceito de Criminologia
+526|crim|Teorias sociológicas da Criminologia
+527|crim|Criminologia moderna
+528|demp|Nome empresarial
+529|demp|Sociedade anônima
+530|dciv|Aquisição da propriedade
+531|dciv|Usufruto, uso e habitação
+532|instit|Legislação estadual de Roraima
+533|instit|Regime Próprio de Previdência de Roraima
+534|instit|Processo administrativo estadual (Roraima)
+535|leg|Fundo Nacional de Segurança Pública (Lei 13.756/2018)
+536|dc|Direito de greve dos servidores
+537|dc|Direitos fundamentais
+538|dc|Direitos fundamentais
+539|dc|Poder Legislativo
+540|dc|Poder Judiciário
+541|dc|Imunidades parlamentares
+542|dadm|Princípios da Administração Pública
+543|dadm|Administração indireta
+544|dadm|Processo administrativo
+545|dadm|Invalidação dos atos administrativos
+546|dadm|Concessões e permissões (Lei 8.987/1995)
+547|dadm|Desapropriação
+548|dadm|Alienação de bens públicos
+549|dadm|Improbidade administrativa
+550|dp|Princípios do Direito Penal
+551|dp|Escolas penais
+552|dp|Parte geral do Direito Penal
+553|dp|Relação de causalidade
+554|dp|Concurso de pessoas
+555|dp|Crimes contra a Administração Pública
+556|dp|Crimes contra o patrimônio
+557|dpp|Procedimentos
+558|dpp|Prisão e medidas cautelares
+559|dpp|Recursos e habeas corpus
+560|dpp|Provas
+561|dpp|Procedimentos especiais
+562|dpp|Acordo de não persecução penal
+563|dpp|Incidente de insanidade mental
+564|dpp|Súmulas em processo penal
+565|leg|Código de Defesa do Consumidor
+566|leg|Estatuto da OAB
+567|dp|Lei de Abuso de Autoridade
+568|dp|Crime de tortura
+569|leg|Código de Trânsito Brasileiro
+570|dp|Lei de Drogas
+571|dpp|Investigação criminal pelo Delegado (Lei 12.830/2013)
+572|dpp|Infiltração de agentes
+573|gerais|Língua Portuguesa — Substituição de vocábulos
+574|gerais|Língua Portuguesa — Interpretação de frases
+575|gerais|Língua Portuguesa — Sintaxe
+576|gerais|Língua Portuguesa — Sentido das palavras
+577|gerais|Língua Portuguesa — Comparação
+578|gerais|Língua Portuguesa — Argumentação
+579|gerais|Língua Portuguesa — Figuras de linguagem
+580|gerais|Língua Portuguesa — Relações lógicas
+581|gerais|Língua Portuguesa — Formas verbais e nominais
+582|gerais|Língua Portuguesa — Crase
+583|dc|Jurisprudência do STF
+584|dc|Municípios
+585|dc|Nacionalidade
+586|dc|Direitos fundamentais
+587|dc|Repartição de competências
+588|dc|Segurança pública
+589|instit|Legislação estadual de Santa Catarina
+590|dc|Intervenção
+591|instit|Constituição do Estado de Santa Catarina
+592|dc|Controle de constitucionalidade
+593|dc|Controle de constitucionalidade
+594|dc|Remédios constitucionais

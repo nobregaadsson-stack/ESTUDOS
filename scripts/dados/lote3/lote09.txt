@@ -1,0 +1,48 @@
+721|gerais|Contabilidade — Equação patrimonial
+722|gerais|Contabilidade — Livro Razão
+723|gerais|Contabilidade — Natureza das contas
+724|gerais|Contabilidade — Fórmulas de lançamento
+725|gerais|Contabilidade — Definição de ativo
+726|gerais|Contabilidade — Mensuração de ativos
+727|gerais|Contabilidade — Características qualitativas
+729|gerais|Contabilidade — Demonstração do resultado
+730|gerais|Contabilidade — Demonstração do resultado
+731|gerais|Contabilidade — Balanço patrimonial
+732|gerais|Redação oficial
+733|dadm|Atos administrativos
+734|dadm|Responsabilidade civil do Estado
+735|dadm|Administração indireta
+736|dadm|Processo administrativo disciplinar
+737|dadm|Licitação
+738|dadm|Princípios da Administração Pública
+739|dc|Direitos fundamentais
+740|dc|Segurança pública
+741|damb|Crimes ambientais
+742|dc|Terras indígenas
+743|dc|Segurança pública
+744|leg|Estatuto da Criança e do Adolescente (ECA)
+745|leg|Segurança privada
+746|damb|Crimes ambientais
+747|leg|Identificação civil
+748|leg|Identificação civil
+749|dp|Crimes de ódio
+750|leg|Segurança privada
+752|gerais|Informática — Firewall
+753|gerais|Informática — Redes de computadores
+754|gerais|Informática — Arquitetura de sistemas
+755|gerais|Informática — Computação em nuvem
+756|gerais|Informática — Engenharia de requisitos
+757|gerais|Informática — Banco de dados
+758|gerais|Informática — SQL
+759|gerais|Informática — Aprendizado de máquina
+760|gerais|Informática — Aprendizado de máquina
+761|gerais|Informática — API
+762|gerais|Contabilidade — Fatos administrativos
+763|gerais|Contabilidade — Apuração de resultado
+764|gerais|Contabilidade — Livro Diário
+765|gerais|Contabilidade — Regime de competência
+766|gerais|Contabilidade — Despesas antecipadas
+767|gerais|Contabilidade — Depreciação
+768|gerais|Contabilidade — Provisões
+769|gerais|Contabilidade — Provisões
+772|gerais|Contabilidade — Mensuração de ativos

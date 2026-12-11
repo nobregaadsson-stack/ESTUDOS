@@ -1,0 +1,100 @@
+240|dc|Classificação das constituições
+241|dc|Direitos sociais
+242|dc|Nacionalidade
+243|dc|Servidores públicos
+244|dc|Segurança pública
+245|dc|Direitos sociais
+246|dc|Poder Judiciário
+247|dp|Classificação dos crimes
+248|dp|Classificação dos crimes
+249|dpp|Prisão em flagrante
+250|dp|Culpabilidade
+251|dp|Crimes contra a administração pública
+252|dp|Crimes de periclitação da vida e da saúde
+253|dp|Crimes contra a honra
+254|dp|Crimes contra a pessoa
+255|dp|Crimes contra o patrimônio
+256|dp|Iter criminis
+257|dp|Pena de multa
+258|dpp|Interrogatório
+259|dpp|Fiança
+260|dpp|Recursos
+261|dpp|Revisão criminal
+262|dpp|Procedimentos
+263|dpp|Procedimentos
+264|dpp|Ação penal
+265|dpp|Competência (processo penal)
+266|dpp|Inquérito policial
+267|dpp|Acordo de não persecução penal
+268|dpp|Competência (processo penal)
+269|leg|Estatuto do Desarmamento (Lei 10.826/2003)
+270|leg|Crimes de trânsito
+271|dp|Lei de Execução Penal
+272|dp|Lei de Abuso de Autoridade
+273|dp|Crimes de racismo (Lei 7.716/1989)
+274|leg|Violência doméstica contra criança (Lei Henry Borel)
+275|leg|Violência doméstica contra criança (Lei Henry Borel)
+276|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+277|dp|Lei de Execução Penal
+278|dp|Lei de Execução Penal
+279|dp|Lei de Execução Penal
+280|dadm|Responsabilidade civil do Estado
+281|dadm|Processo administrativo
+282|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+283|dc|Remédios constitucionais
+284|dadm|Princípios da Administração
+285|dadm|Servidores públicos
+286|dadm|Servidores públicos
+287|dadm|Poderes da Administração
+288|dc|Servidores públicos
+289|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+290|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+291|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+292|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+293|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+294|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+295|dc|Organização político-administrativa do Estado
+296|dc|Nacionalidade e extradição
+297|dc|Direito constitucional intertemporal
+298|dc|Direitos políticos
+299|dc|Processo legislativo
+300|dc|Servidores públicos
+301|dc|Controle de constitucionalidade
+302|dc|Princípio da igualdade
+303|dciv|Personalidade jurídica
+304|dciv|Responsabilidade civil
+305|dciv|Condomínio
+306|dciv|Bens
+307|dciv|Pessoa jurídica
+308|dp|Aplicação da pena
+309|dp|Concurso de crimes
+310|dp|Crimes contra a administração da justiça
+311|dp|Lesão corporal
+312|dp|Concurso de crimes
+313|dp|Crimes contra a dignidade sexual
+314|dp|Penas
+315|dp|Medida de segurança
+316|dp|Falsidade documental
+317|dp|Código Penal (parte geral)
+318|dp|Crimes contra a administração pública
+319|dp|Lei de Drogas
+320|dp|Tráfico de pessoas
+321|leg|Crimes de trânsito
+322|dp|Responsabilidade penal da pessoa jurídica
+323|dpp|Inquérito policial
+324|dpp|Prisão temporária
+325|dpp|Fiança
+326|dpp|Busca e apreensão
+327|dpp|Prisão domiciliar
+328|dpp|Competência (processo penal)
+329|dpp|Prisões cautelares
+330|dpp|Juizados Especiais Criminais (Lei 9.099/1995)
+331|dpp|Acordo de não persecução penal
+332|dpp|Medidas assecuratórias
+333|dp|Lei de Execução Penal
+334|dpp|Lei Maria da Penha
+335|damb|Lei de Crimes Ambientais (Lei 9.605/1998)
+336|dp|Lei de Drogas
+337|dh|Sistema Interamericano de Direitos Humanos
+338|dh|Convenção sobre a Eliminação da Discriminação contra a Mulher
+339|dh|Sistema Interamericano de Direitos Humanos

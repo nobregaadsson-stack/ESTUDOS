@@ -1,0 +1,85 @@
+595|dp|Crimes contra a honra
+596|dp|Excludentes de ilicitude
+597|dp|Terrorismo
+598|dp|Excludentes de ilicitude
+599|dp|Crimes contra o patrimônio
+600|dp|Concurso de crimes
+601|dp|Crimes contra a paz pública
+602|dp|Crimes contra a vida
+603|dp|Crimes contra a Administração Pública
+604|dp|Princípios do Direito Penal
+605|dp|Crimes contra a dignidade sexual
+606|dp|Crimes de corrupção
+607|dpp|Lei Maria da Penha
+608|dp|Regimes de cumprimento de pena
+609|dpp|Inquérito policial
+610|dpp|Prisão temporária
+611|dpp|Ação penal
+612|dpp|Competência
+613|dpp|Princípios do processo penal
+614|dpp|Prisão em flagrante
+615|dpp|Lei Maria da Penha
+616|dpp|Habeas corpus
+617|dpp|Sistema de valoração das provas
+618|dpp|Inquérito policial
+619|dpp|Meios de obtenção de prova
+620|dpp|Princípios do processo penal
+621|dpp|Inquérito policial
+622|dpp|Prisão preventiva
+623|dadm|Licitação (Lei 14.133/2021)
+624|dadm|Improbidade administrativa
+625|dadm|Responsabilidade civil do Estado
+626|dadm|Direitos do usuário de serviços públicos (Lei 13.460/2017)
+627|dadm|Controle jurisdicional da Administração
+628|dadm|Controle administrativo
+629|dadm|Concessões e permissões
+630|dadm|Poder hierárquico
+631|dadm|Servidores públicos
+632|dadm|Servidores públicos
+633|dadm|Poder hierárquico
+634|dadm|Servidores públicos
+635|dadm|Agências reguladoras
+636|dadm|Responsabilidade do parecerista
+637|dadm|Consórcios públicos (Lei 11.107/2005)
+638|dh|Tráfico de pessoas
+639|dh|Estatuto da Igualdade Racial (Lei 12.288/2010)
+640|dh|Direitos das vítimas
+641|dh|Uso da força por agentes estatais
+642|dh|Direitos humanos das mulheres
+643|dciv|Filiação
+644|dciv|Locação e benfeitorias
+645|dciv|Mútuo
+646|dciv|Posse
+647|dciv|Propriedade
+648|instit|Estatuto dos servidores de Santa Catarina
+649|instit|Constituição do Estado de Santa Catarina
+650|instit|Estatuto dos servidores de Santa Catarina
+651|instit|Estatuto da Polícia Civil de Santa Catarina
+652|instit|Estatuto da Polícia Civil de Santa Catarina
+653|crim|Escolas criminológicas
+654|crim|Escolas criminológicas
+655|crim|Teoria do etiquetamento (labeling approach)
+656|crim|Vitimização secundária
+657|crim|Teoria das janelas quebradas
+658|medlegal|Documentos médico-legais
+659|medlegal|Documentos médico-legais
+660|medlegal|Cronotanatognose
+661|medlegal|Traumatologia forense
+662|dp|Crimes cibernéticos
+663|gerais|Informática — Segurança da informação
+664|gerais|Informática — Redes de computadores
+665|gerais|Informática — Internet
+666|dp|Lei penal no espaço
+667|dp|Estelionato
+668|dp|Regimes de cumprimento de pena
+669|dp|Prescrição
+670|dp|Perdão judicial
+671|dp|Omissão de socorro
+672|dp|Sequestro e cárcere privado
+673|dp|Parte geral do Direito Penal
+674|dpp|Ação penal
+675|dp|Exercício arbitrário das próprias razões
+676|dp|Crimes contra a Administração da Justiça
+677|dp|Classificação dos crimes
+678|dp|Crimes contra a Administração Pública
+679|dpp|Fontes do Direito Processual Penal

@@ -1,0 +1,12 @@
+node_modules
+.next
+.env
+prisma/*.db
+prisma/*.db-journal
+uploads
+next-env.d.ts
+*.tsbuildinfo
+prisma/*.db-wal
+prisma/*.db-shm
+q.tmp.ts
+.claude/settings.local.json

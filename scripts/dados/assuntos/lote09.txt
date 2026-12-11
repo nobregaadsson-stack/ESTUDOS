@@ -1,0 +1,110 @@
+740|dh|Federalização de crimes contra direitos humanos
+741|dh|Características dos direitos humanos
+742|dh|Convenção contra a Tortura
+743|dh|Genocídio e extradição
+744|dciv|Responsabilidade civil
+745|dciv|Propriedade imóvel
+746|dciv|Posse
+747|dc|Mandado de segurança
+748|dc|Ação popular
+749|demp|Sociedade simples
+750|demp|Sociedade de propósito específico
+751|demp|Recuperação judicial e falência
+752|damb|Crimes ambientais (Lei 9.605/1998)
+753|damb|Crimes ambientais (Lei 9.605/1998)
+754|damb|Crimes ambientais (Lei 9.605/1998)
+755|dp|Tráfico de pessoas
+756|dp|Homicídio
+757|dp|Perseguição
+758|dp|Redução a condição análoga à de escravo
+759|dp|Violação de domicílio
+760|dpp|Ônus da prova
+761|dpp|Busca e apreensão
+762|dpp|Confissão
+763|dpp|Provas ilícitas
+764|dpp|Colaboração premiada
+765|dp|Lavagem de dinheiro (Lei 9.613/1998)
+766|dp|Lavagem de dinheiro (Lei 9.613/1998)
+767|dpp|Provas
+768|crim|Teoria das janelas quebradas
+769|crim|Crimes do colarinho branco
+770|crim|Modelos de reação ao crime
+771|dp|Crimes contra a ordem tributária
+772|dp|Apropriação indébita previdenciária
+773|dtrib|Contribuições sociais
+774|dtrib|Competência tributária e capacidade tributária ativa
+775|dtrib|Obrigação tributária
+776|damb|Responsabilidade civil ambiental
+777|damb|Áreas de preservação permanente
+778|damb|Responsabilidade civil ambiental
+779|dpp|Inquérito policial
+780|dp|Lei penal no espaço
+781|dp|Lei penal no espaço
+782|dh|Convenção contra a Tortura
+783|dh|Refúgio
+784|dadm|Licitação (Lei 14.133/2021)
+785|instit|Regime disciplinar da Polícia Civil do DF
+786|instit|Regime disciplinar da Polícia Civil do DF
+787|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+788|dc|Nepotismo
+789|dadm|Organização da Administração Pública
+790|dadm|Empresas estatais
+791|dadm|Atos administrativos
+792|dadm|Atos administrativos
+793|dadm|Poderes da Administração
+794|dadm|Bens públicos
+795|dadm|Licitação (Lei 14.133/2021)
+796|dadm|Controle da Administração
+797|dadm|Servidores públicos
+798|dadm|Organização da Administração Pública
+799|dc|Classificação das constituições
+800|dc|Poder constituinte
+801|dc|Controle de constitucionalidade
+802|dc|Controle de constitucionalidade
+803|dc|Interpretação constitucional
+804|dc|Inviolabilidade do domicílio
+805|dc|Bloco de constitucionalidade
+806|dc|Competências legislativas
+807|dc|Distrito Federal
+808|dc|Competências legislativas
+809|dc|Comissões parlamentares de inquérito
+810|dc|Segurança pública
+811|instit|Conselho Superior de Polícia Civil
+812|dadm|LINDB e controle da Administração
+813|dadm|LINDB e controle da Administração
+814|dadm|LINDB e controle da Administração
+815|dciv|Pessoa natural
+816|dciv|Direitos da personalidade
+817|dciv|Domicílio
+818|dciv|Negócio jurídico
+819|dciv|Defeitos do negócio jurídico
+820|dciv|Direitos da personalidade
+821|dciv|Prescrição e decadência
+822|dciv|Prescrição e decadência
+823|dciv|Posse
+824|dciv|Propriedade móvel
+825|demp|Desconsideração da personalidade jurídica
+826|demp|Crimes falimentares
+827|demp|Sociedades
+828|demp|Sociedade em nome coletivo
+829|demp|Estabelecimento empresarial
+830|demp|Microempresa e empresa de pequeno porte
+831|demp|Recuperação judicial e falência
+832|demp|Recuperação judicial e falência
+833|dadm|Licitação (Lei 14.133/2021)
+834|dp|Coação irresistível
+835|dp|Erro na execução
+836|dp|Arrependimento posterior
+837|dp|Penas restritivas de direitos
+838|dpp|Lei Maria da Penha
+839|leg|Estatuto do Desarmamento (Lei 10.826/2003)
+840|dp|Lei de Drogas
+841|dp|Circunstâncias agravantes
+842|dp|Erro de proibição
+843|dp|Lei de Abuso de Autoridade
+844|dp|Arrependimento posterior
+845|dp|Concurso formal
+846|dp|Crime de tortura
+847|dp|Falsidade documental
+848|dtrib|Reforma tributária
+849|dp|Crimes contra a ordem tributária

@@ -1,0 +1,100 @@
+640|dp|Crimes contra a dignidade sexual
+641|dp|Crimes contra a fé pública
+642|dpp|Inquérito policial
+643|dpp|Provas
+644|dpp|Busca e apreensão
+645|dpp|Provas
+646|dpp|Prisão em flagrante
+647|dpp|Princípios do processo penal
+648|dpp|Audiência de custódia
+649|dpp|Prisão temporária
+650|gerais|Estatística
+651|gerais|Estatística
+652|gerais|Estatística
+653|gerais|Estatística
+654|gerais|Contabilidade
+655|gerais|Contabilidade
+656|gerais|Contabilidade
+657|gerais|Arquivologia
+658|gerais|Arquivologia
+659|gerais|Arquivologia
+660|gerais|Arquivologia
+661|dp|Feminicídio
+662|dp|Culpabilidade
+663|dp|Tentativa
+664|dp|Estelionato
+665|dp|Tempo do crime
+666|dp|Extorsão mediante sequestro
+667|dp|Concurso de pessoas
+668|dp|Concussão
+669|dp|Falsa identidade
+670|dp|Tentativa
+671|dpp|Inquérito policial
+672|dpp|Inquérito policial
+673|dpp|Prisão temporária
+674|dpp|Provas
+675|dpp|Princípio da identidade física do juiz
+676|dpp|Provas
+677|dpp|Interceptação telefônica
+678|dpp|Prisão em flagrante
+679|dc|Classificação das constituições
+680|dc|Fundamentos da República
+681|dc|Aplicabilidade das normas constitucionais
+682|dc|Remédios constitucionais
+683|dc|Processo legislativo
+684|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+685|dadm|Lei de Acesso à Informação (Lei 12.527/2011)
+686|dadm|Lei de Acesso à Informação (Lei 12.527/2011)
+687|leg|Lei Geral de Proteção de Dados (Lei 13.709/2018)
+688|leg|Lei Geral de Proteção de Dados (Lei 13.709/2018)
+689|dh|Declaração Universal dos Direitos Humanos
+690|dh|Declaração Universal dos Direitos Humanos
+691|dh|Uso da força por agentes estatais
+692|dh|Uso da força por agentes estatais
+693|instit|Lei Orgânica Nacional das Polícias Civis
+694|instit|Legislação do Estado de Santa Catarina
+695|instit|Legislação do Estado de Santa Catarina
+696|gerais|Redes de computadores
+697|gerais|Redes de computadores
+698|gerais|Computação em nuvem
+699|gerais|Segurança da informação
+700|gerais|Computação em nuvem
+701|gerais|Redes de computadores
+702|gerais|Segurança da informação
+703|gerais|Segurança da informação
+704|gerais|Segurança da informação
+705|gerais|Criptografia
+706|gerais|Criptografia
+707|gerais|Segurança da informação
+708|gerais|Perícia forense computacional
+709|gerais|Ciência de dados
+710|gerais|Inteligência artificial
+711|gerais|Blockchain e criptomoedas
+712|gerais|Blockchain e criptomoedas
+713|dp|Crimes cibernéticos
+714|leg|Marco Civil da Internet (Lei 12.965/2014)
+715|gerais|Geografia de Sergipe
+716|gerais|Geografia de Sergipe
+717|gerais|Geografia de Sergipe
+718|gerais|Geografia de Sergipe
+719|dc|Direitos e garantias fundamentais
+720|dc|Direitos políticos
+721|dc|Meio ambiente e ordem social
+722|dc|Direitos dos índios
+723|dpp|Inquérito policial
+724|dp|Tráfico de pessoas
+725|dpp|Inquérito policial
+726|dpp|Provas
+727|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+728|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+729|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+730|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+731|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+732|dc|Separação de poderes
+733|dc|Medidas provisórias
+734|dc|Imunidades parlamentares
+735|dc|Poder Legislativo
+736|dc|Ordem social
+737|dc|Direitos dos índios
+738|dc|Conceito e concepções de Constituição
+739|dc|Conceito e concepções de Constituição

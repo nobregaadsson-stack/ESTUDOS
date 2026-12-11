@@ -1,0 +1,100 @@
+100|dc|Responsabilidade civil do Estado
+101|dc|Princípios da Administração Pública
+102|instit|Lei Orgânica da Polícia Civil da Bahia
+103|dadm|Reversão de servidor público
+104|dc|Mandado de segurança coletivo
+105|dc|Organização político-administrativa
+106|dc|Concurso público e provimento de cargos
+107|dc|Competência da União e dos Municípios
+108|dc|Comissões Parlamentares de Inquérito
+109|dc|Vereadores
+110|dc|Competência do Supremo Tribunal Federal
+111|dc|Segurança pública
+112|dc|Competências do Presidente da República
+113|dp|Penas — execução
+114|dp|Conceito de crime
+115|dp|Imputabilidade penal
+116|dp|Parte especial do Direito Penal
+117|dp|Agravantes
+118|dp|Suspensão condicional da pena
+119|dp|Peculato
+120|dp|Concurso de pessoas
+121|dp|Corrupção passiva
+122|dpp|Controle externo da atividade policial
+123|dpp|Investigado e indiciamento
+124|dpp|Arquivamento do inquérito policial
+125|dpp|Procedimento ordinário
+126|dpp|Sistemas processuais
+127|dpp|Recurso em sentido estrito
+128|dp|Lei Maria da Penha
+129|dp|Lei de Drogas
+130|dp|Organização criminosa (Lei 12.850/2013)
+131|dp|Crimes ambientais
+132|dpp|Identificação criminal
+133|dpp|Prisão temporária
+134|dp|Lei Maria da Penha
+135|dpp|Legislação processual penal recente
+136|dpp|Juizados Especiais Criminais
+137|gerais|Estatística — Medidas descritivas
+138|gerais|Matemática — Média
+139|gerais|Estatística — Amostragem
+140|gerais|Estatística — Problemas
+141|gerais|Estatística — Probabilidade
+142|gerais|Estatística — Probabilidade
+143|gerais|Estatística — Probabilidade condicional
+144|gerais|Estatística — Medidas de posição
+145|gerais|Arquivologia — Gestão de documentos
+146|gerais|Arquivologia — Classificação de documentos
+147|gerais|Arquivologia — Avaliação e destinação
+148|gerais|Arquivologia — Preservação
+149|gerais|Arquivologia — Conservação
+150|gerais|Arquivologia — Tipologia documental
+151|gerais|Arquivologia — Série documental
+152|gerais|Atualidades
+153|gerais|Atualidades
+154|dp|Crime de tortura
+155|instit|Constituição do Estado da Bahia
+156|dh|Estatuto da Igualdade Racial (Lei 12.288/2010)
+157|instit|Lei Orgânica da Polícia Civil da Bahia
+158|instit|Lei Orgânica da Polícia Civil da Bahia
+159|instit|Processo administrativo estadual (Bahia)
+160|instit|Processo administrativo estadual (Bahia)
+161|dadm|Licitações e contratos (Lei estadual 9.433/2005)
+162|instit|Lei Orgânica da Polícia Civil da Bahia
+163|instit|Lei Orgânica da Polícia Civil da Bahia
+164|instit|Estatuto dos servidores da Bahia
+165|instit|Estatuto dos servidores da Bahia
+166|dadm|Empresas estatais
+167|dadm|Autarquias
+168|dadm|Licitação (Lei 14.133/2021)
+169|dadm|Contratação direta
+170|dadm|Poderes administrativos
+171|dc|Direitos e deveres individuais e coletivos
+172|dc|Direitos e garantias fundamentais
+173|dc|Direitos e garantias fundamentais
+174|dc|Organização político-administrativa
+175|dc|Forma de Estado e de Governo
+176|dc|Estados federados
+177|dc|Segurança pública
+178|dc|Ordem social
+179|dp|Lei das Contravenções Penais
+180|dp|Lei de Drogas
+181|leg|Código de Trânsito Brasileiro (CTB)
+182|dp|Crimes hediondos
+183|dp|Crimes contra a fé pública
+184|dp|Lei de Abuso de Autoridade
+185|damb|Crimes ambientais
+186|dp|Lei Maria da Penha
+187|dpp|Inquérito policial
+188|dpp|Prova no processo penal
+189|dpp|Prova no processo penal
+190|dpp|Princípios da atividade probatória
+191|dpp|Flagrante esperado
+192|dpp|Reconhecimento de pessoas e coisas
+193|dpp|Acareação
+194|dpp|Identificação criminal
+195|leg|Estatuto da Criança e do Adolescente (ECA)
+196|leg|Estatuto da Pessoa Idosa
+197|dh|Declaração Universal dos Direitos Humanos
+198|dp|Lei de Execução Penal
+199|deleit|Código Eleitoral

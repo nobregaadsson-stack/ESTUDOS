@@ -1,0 +1,100 @@
+540|dpp|Inquérito policial
+541|dpp|Cadeia de custódia e provas digitais
+542|dpp|Busca domiciliar e inviolabilidade do domicílio
+543|dpp|Provas
+544|dp|Efeitos da condenação
+545|dp|Lavagem de dinheiro (Lei 9.613/1998)
+546|dp|Crime de tortura
+547|dpp|Interceptação telefônica
+548|dp|Organização criminosa (Lei 12.850/2013)
+549|dpp|Lei Maria da Penha
+550|dp|Receptação
+551|dp|Lei de Execução Penal
+552|leg|Crimes de trânsito
+553|dp|Lei Antiterrorismo (Lei 13.260/2016)
+554|dp|Promoção de migração ilegal
+555|dp|Crimes hediondos
+556|dpp|Cadeia de custódia e provas digitais
+557|dpp|Inquérito policial
+558|dpp|Competência (processo penal)
+559|dpp|Inquérito policial
+560|dpp|Prisão em flagrante
+561|dc|Defesa do Estado e das instituições democráticas
+562|dc|Controle de constitucionalidade
+563|dc|Nacionalidade
+564|dc|Controle de constitucionalidade
+565|dc|Meio ambiente e ordem social
+566|dc|Educação
+567|dc|Controle de constitucionalidade
+568|dc|Remédios constitucionais
+569|dc|Intervenção
+570|instit|Constituição do Estado do Paraná
+571|dadm|Extinção dos atos administrativos
+572|dadm|LINDB e controle da Administração
+573|dadm|Licitação (Lei 14.133/2021)
+574|dadm|Poderes da Administração
+575|dadm|Desconcentração e descentralização
+576|dadm|Responsabilidade civil do Estado
+577|dp|Lei de Abuso de Autoridade
+578|dadm|LINDB e controle da Administração
+579|dadm|Licitação (Lei 14.133/2021)
+580|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+581|instit|Lei Orgânica da Polícia Civil do Paraná (LC 259/2023)
+582|instit|Estatuto dos Servidores Públicos do Paraná (Lei 6.174/1970)
+583|instit|Código Disciplinar da Polícia Civil do Paraná
+584|instit|Lei Orgânica da Polícia Civil do Paraná (LC 259/2023)
+585|instit|Estatuto dos Servidores Públicos do Paraná (Lei 6.174/1970)
+586|dc|Identificação criminal
+587|leg|Lei Geral de Proteção de Dados (Lei 13.709/2018)
+588|instit|Lei Orgânica da Polícia Civil do Paraná (LC 259/2023)
+589|instit|Lei Orgânica da Polícia Civil do Paraná (LC 259/2023)
+590|instit|Estatuto dos Servidores Públicos do Paraná (Lei 6.174/1970)
+591|dh|Convenção sobre os Direitos das Pessoas com Deficiência
+592|dh|Direitos humanos e população LGBTQIA+
+593|dh|Agenda 2030 e Objetivos de Desenvolvimento Sustentável
+594|dh|Sistema Interamericano de Direitos Humanos
+595|dh|Uso da força por agentes estatais
+596|medlegal|Perícias médico-legais
+597|medlegal|Perícias médico-legais
+598|crim|Vitimologia
+599|medlegal|Sexologia forense
+600|medlegal|Identificação médico-legal
+601|dpp|Prisão temporária
+602|dpp|Prisão em flagrante
+603|dpp|Provas
+604|dpp|Inquérito policial
+605|dpp|Inquérito policial
+606|dp|Crimes contra a liberdade individual
+607|dp|Excludentes de ilicitude
+608|dp|Corrupção de menores
+609|dh|Declaração Universal dos Direitos Humanos
+610|dh|Sistema Interamericano de Direitos Humanos
+611|damb|Princípios do direito ambiental
+612|dc|Ação popular
+613|dc|Direitos políticos
+614|dc|Penas
+615|dc|Remédios constitucionais
+616|dc|Inviolabilidade do domicílio
+617|instit|Lei Orgânica da Polícia Civil de Rondônia
+618|instit|Lei Orgânica da Polícia Civil de Rondônia
+619|instit|Lei Orgânica da Polícia Civil de Rondônia
+620|dadm|Desconcentração e descentralização
+621|dadm|Princípios da Administração
+622|dc|Direitos sociais
+623|dc|Nacionalidade
+624|dc|Servidores públicos
+625|dc|Segurança pública
+626|dadm|Atos administrativos
+627|dadm|Poderes da Administração
+628|instit|Estatuto dos Servidores Públicos de Roraima
+629|instit|Legislação do Estado de Roraima
+630|instit|Lei Orgânica da Polícia Civil de Roraima
+631|instit|Lei Orgânica da Polícia Civil de Roraima
+632|instit|Legislação do Estado de Roraima
+633|instit|Legislação do Estado de Roraima
+634|dp|Lei penal no espaço
+635|dp|Crimes contra a vida
+636|dp|Excludentes de ilicitude
+637|dp|Lesão corporal
+638|dp|Furto
+639|dp|Resistência

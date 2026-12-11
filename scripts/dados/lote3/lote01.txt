@@ -1,0 +1,90 @@
+0|gerais|Língua Portuguesa — Orações
+1|gerais|Língua Portuguesa — Crase
+2|gerais|Língua Portuguesa — Classes gramaticais
+3|gerais|Raciocínio lógico — Conectivos lógicos
+4|gerais|Raciocínio lógico — Argumentação lógica
+5|gerais|Raciocínio lógico — Conectivos lógicos
+6|gerais|Raciocínio lógico — Tabela-verdade
+7|gerais|Raciocínio lógico — Equivalência lógica
+8|gerais|Raciocínio lógico — Conjuntos
+9|gerais|Raciocínio lógico — Negação de proposições
+10|gerais|Atualidades
+11|gerais|Atualidades
+12|gerais|Informática — Internet
+13|gerais|Informática — Segurança da informação
+14|gerais|Informática — Planilhas eletrônicas
+15|dp|Crime de tortura
+16|instit|Constituição do Estado da Bahia
+17|dh|Estatuto da Igualdade Racial (Lei 12.288/2010)
+18|medlegal|Documentos médico-legais
+19|medlegal|Documentos médico-legais
+20|instit|Lei Orgânica da Polícia Civil da Bahia
+21|instit|Lei Orgânica da Polícia Civil da Bahia
+22|instit|Lei Orgânica da Polícia Civil da Bahia
+23|instit|Lei Orgânica da Polícia Civil da Bahia
+24|instit|Processo administrativo estadual (Bahia)
+25|instit|Processo administrativo estadual (Bahia)
+26|dadm|Licitações e contratos (Lei estadual 9.433/2005)
+27|dadm|Licitações e contratos (Lei estadual 9.433/2005)
+28|gerais|Matemática
+29|gerais|Contabilidade — Registros contábeis
+30|gerais|Contabilidade — Balanço patrimonial
+31|gerais|Contabilidade — Apuração de resultado
+32|gerais|Contabilidade — Fatos contábeis
+33|gerais|Contabilidade — Custo de capital
+34|dadm|Lei das Estatais (Lei 13.303/2016)
+35|dadm|Lei das Estatais (Lei 13.303/2016)
+36|dadm|Licitação (Lei 14.133/2021)
+37|dadm|Licitação (Lei 14.133/2021)
+38|dadm|Licitação (Lei 14.133/2021)
+39|dadm|Atos administrativos
+40|dadm|Atos administrativos
+41|instit|Estatuto dos servidores da Bahia
+42|dc|Agentes públicos
+43|instit|Lei Orgânica da Polícia Civil da Bahia
+44|dc|Nacionalidade
+45|dc|Direitos políticos
+46|dc|Partidos políticos
+47|dc|Organização do Estado
+48|dc|Estados federados
+49|dc|Territórios Federais
+50|dc|Nacionalidade
+51|dc|Ordem social
+52|dc|Seguridade social
+53|dc|Família
+54|dp|Princípio da ofensividade
+55|dp|Lei penal no espaço
+56|dp|Teoria do crime
+57|dp|Teoria do crime
+58|dp|Excludentes de ilicitude
+59|dp|Homicídio
+60|dp|Imputabilidade
+61|dp|Lesão corporal
+62|dpp|Inquérito policial
+63|dpp|Inquérito policial
+64|dpp|Atribuições da autoridade policial
+65|dpp|Atribuições da autoridade policial
+66|dpp|Local de crime
+67|dpp|Local de crime
+68|dpp|Reconhecimento de pessoas e coisas
+69|dpp|Prova documental
+70|dpp|Prova documental
+71|dpp|Busca e apreensão
+72|dp|Lei de Execução Penal
+73|leg|Estatuto da Criança e do Adolescente (ECA)
+74|leg|Código de Defesa do Consumidor
+75|dh|Declaração Universal dos Direitos Humanos
+76|dp|Lei de Execução Penal
+77|dpp|Juizados Especiais Criminais
+78|deleit|Crimes eleitorais
+79|dp|Crimes contra o sistema financeiro nacional
+80|gerais|Língua Portuguesa — Colocação pronominal
+81|gerais|Língua Portuguesa — Interpretação de texto
+82|gerais|Língua Portuguesa — Reescrita de frases
+83|gerais|Língua Portuguesa — Orações
+84|gerais|Língua Portuguesa — Concordância
+85|gerais|Língua Portuguesa — Pontuação
+86|gerais|Geografia de Goiás
+87|gerais|História de Goiás
+88|gerais|História de Goiás
+89|gerais|Economia de Goiás

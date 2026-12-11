@@ -1,0 +1,85 @@
+255|medlegal|Sexologia forense
+256|medlegal|Balística forense
+257|gerais|Informática — Hardware
+258|gerais|Informática — Segurança da informação
+259|gerais|Informática — Microsoft Word
+260|dciv|Direitos da personalidade
+261|dciv|Propriedade
+262|dadm|Responsabilidade do servidor público
+263|dadm|Processo administrativo disciplinar
+264|dadm|Licitação (Lei 14.133/2021)
+265|dadm|Processo administrativo (Lei 9.784/1999)
+266|dtrib|Orçamento público
+267|dtrib|Lei de Responsabilidade Fiscal
+268|dtrib|Orçamento público
+269|dtrib|Processo tributário
+270|dc|Direitos políticos
+271|dc|Inviolabilidade do domicílio
+272|dc|Nacionalidade
+273|dc|Processo legislativo
+274|dc|Funções essenciais à Justiça
+275|dc|Foro por prerrogativa de função
+276|dc|Forças Armadas
+277|dc|Controle de constitucionalidade
+278|dp|Extinção da punibilidade
+279|dp|Prescrição
+280|dp|Feminicídio
+281|dp|Estelionato
+282|dp|Crimes contra a dignidade sexual
+283|dp|Parte geral do Direito Penal
+284|dp|Teoria do tipo penal
+285|dp|Crimes contra o patrimônio
+286|dp|Crimes contra a Administração Pública
+287|dp|Concurso de crimes
+288|dp|Livramento condicional e suspensão condicional da pena
+289|dpp|Revisão criminal
+290|dpp|Investigação criminal
+291|dpp|Impedimentos e suspeição
+292|dpp|Arquivamento do inquérito policial
+293|dpp|Juizados Especiais Criminais
+294|dpp|Audiência de custódia
+295|dpp|Provas
+296|dpp|Prisão preventiva
+297|dpp|Inquérito policial
+298|dpp|Citação e intimação
+299|dpp|Provas ilícitas
+300|dp|Crime de tortura
+301|dp|Lei de Abuso de Autoridade
+302|dp|Lei de Drogas
+303|dp|Crimes de racismo (Lei 7.716/1989)
+304|damb|Crimes ambientais
+305|leg|Legislação penal especial
+306|dpp|Lei Maria da Penha
+307|leg|Estatuto do Desarmamento (Lei 10.826/2003)
+308|dp|Lei de Execução Penal
+309|dpp|Identificação criminal
+310|dpp|Juizados Especiais Criminais
+311|medlegal|Queimaduras
+312|medlegal|Energia elétrica
+313|medlegal|Asfixias mecânicas
+314|medlegal|Morte súbita
+315|medlegal|Tanatologia forense
+316|medlegal|Tanatologia forense
+317|medlegal|Tanatologia forense
+318|medlegal|Aborto
+319|medlegal|Infanticídio
+320|dpp|Cadeia de custódia
+321|dpp|Prova pericial
+322|crim|Ciência total do Direito Penal
+323|crim|Ciências criminais
+324|crim|Métodos da Criminologia
+325|crim|Modelos de reação ao crime
+326|crim|Prevenção do delito
+327|crim|Teorias sociológicas da Criminologia
+328|dp|Princípio da ofensividade
+329|dc|Administração Pública
+330|dc|Emendas à Constituição
+331|dc|Controle de constitucionalidade
+332|dc|Processo legislativo
+333|dc|Imunidades parlamentares
+334|dc|Controle de constitucionalidade
+335|dc|Controle de constitucionalidade
+336|dc|Direitos políticos
+337|dc|Direitos sociais
+338|dc|Mandado de injunção
+339|dc|Direito de greve dos servidores

@@ -1,0 +1,702 @@
+[
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A CF prevê expressamente que a administração pública direta e indireta de qualquer dos Poderes da União, dos estados, do DF e dos municípios obedecerá aos princípios da legalidade, da impessoalidade, da moralidade, da publicidade e da eficiência.",
+  "gabarito": "C",
+  "temas": [
+   "Princípios da Administração Pública"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 37, caput, da CF. (Fundamento: CF/88, art. 37, caput.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 37, caput.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Em razão do princípio da legalidade, a administração pública pode fazer tudo o que a lei não proíbe, assim como o particular, desde que haja interesse público.",
+  "gabarito": "E",
+  "temas": [
+   "Princípios da Administração Pública"
+  ],
+  "dificuldade": 2,
+  "comentario": "A regra \"pode fazer tudo que a lei não proíbe\" vale para o particular. A administração só pode fazer o que a lei autoriza ou determina (legalidade estrita). (Fundamento: CF/88, art. 37, caput.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 37, caput.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A publicidade de atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter exclusivamente informativo, sendo vedada a menção a nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores.",
+  "gabarito": "E",
+  "temas": [
+   "Princípios da Administração Pública"
+  ],
+  "dificuldade": 2,
+  "comentario": "O § 1º admite o caráter educativo, informativo ou de orientação social. A restrição \"exclusivamente informativo\" é falsa. (Fundamento: CF/88, art. 37, § 1º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 37, § 1º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Conforme a Súmula Vinculante 13 do STF, a vedação ao nepotismo alcança, sem distinção, a nomeação de parentes até o terceiro grau para qualquer cargo, inclusive os cargos políticos, como o de ministro de Estado e o de secretário estadual.",
+  "gabarito": "E",
+  "temas": [
+   "Princípios da Administração Pública"
+  ],
+  "dificuldade": 2,
+  "comentario": "A SV 13 trata de cargos em comissão, de confiança e funções gratificadas. Para cargos de natureza política, o STF entende que, em regra, a súmula não se aplica, salvo fraude ou falta de qualificação. (Fundamento: STF, Súmula Vinculante 13.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: STF, Súmula Vinculante 13.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Poder de polícia é a atividade da administração pública que, em razão do interesse público, limita ou disciplina direito, interesse ou liberdade, regulando a prática de ato ou a abstenção de fato.",
+  "gabarito": "C",
+  "temas": [
+   "Poderes administrativos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Paráfrase adequada do art. 78 do CTN. (Fundamento: CTN, art. 78.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CTN, art. 78.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Todas as medidas decorrentes do poder de polícia são autoexecutáveis, inclusive a cobrança coercitiva de multa aplicada, que independe de ação judicial.",
+  "gabarito": "E",
+  "temas": [
+   "Poderes administrativos"
+  ],
+  "dificuldade": 2,
+  "comentario": "A autoexecutoriedade exige previsão legal ou urgência. A cobrança da multa, em regra, depende de execução fiscal. (Fundamento: Doutrina; Lei 6.830/1980.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Doutrina; Lei 6.830/1980.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "O poder disciplinar permite à administração punir qualquer pessoa que cometa infração administrativa, independentemente de qualquer vínculo jurídico específico com o poder público.",
+  "gabarito": "E",
+  "temas": [
+   "Poderes administrativos"
+  ],
+  "dificuldade": 2,
+  "comentario": "O poder disciplinar pressupõe vínculo especial, como o de servidores e o de contratados. A restrição ao particular em geral é feita pelo poder de polícia. (Fundamento: Doutrina.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Doutrina.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Compete exclusivamente ao Congresso Nacional sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa.",
+  "gabarito": "C",
+  "temas": [
+   "Poderes administrativos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 49, V, da CF: competência exclusiva do Congresso Nacional. (Fundamento: CF/88, art. 49, V.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 49, V.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Segundo a doutrina majoritária, a discricionariedade administrativa pode recair sobre o motivo e o objeto do ato, mas não sobre a competência, a finalidade e, em regra, a forma, que são elementos vinculados.",
+  "gabarito": "C",
+  "temas": [
+   "Atos administrativos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Posição clássica sobre os elementos do ato administrativo. (Fundamento: Doutrina; Lei 4.717/1965, art. 2º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Doutrina; Lei 4.717/1965, art. 2º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A licença é ato discricionário e precário, ao passo que a autorização é ato vinculado e definitivo, motivo pelo qual a primeira pode ser revogada a qualquer tempo sem indenização.",
+  "gabarito": "E",
+  "temas": [
+   "Atos administrativos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Conceitos invertidos. A licença é vinculada e definitiva. A autorização é discricionária e precária. (Fundamento: Doutrina.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Doutrina.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A presunção de legitimidade dos atos administrativos é absoluta, de modo que o administrado não pode produzir prova em contrário.",
+  "gabarito": "E",
+  "temas": [
+   "Atos administrativos"
+  ],
+  "dificuldade": 2,
+  "comentario": "A presunção é relativa (juris tantum) e admite prova em contrário. (Fundamento: Doutrina.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Doutrina.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A anulação do ato administrativo produz, em regra, efeitos retroativos (ex tunc), ao passo que a revogação produz efeitos apenas para o futuro (ex nunc).",
+  "gabarito": "C",
+  "temas": [
+   "Atos administrativos"
+  ],
+  "dificuldade": 2,
+  "comentario": "A anulação decorre de ilegalidade e a revogação, de conveniência e oportunidade. (Fundamento: Lei 9.784/1999, art. 53; STF, Súmula 473.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 9.784/1999, art. 53; STF, Súmula 473.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Os atos administrativos discricionários são passíveis de controle judicial quanto à legalidade, à razoabilidade e à proporcionalidade, sendo vedado ao Judiciário substituir o juízo de conveniência e oportunidade do administrador.",
+  "gabarito": "C",
+  "temas": [
+   "Atos administrativos"
+  ],
+  "dificuldade": 2,
+  "comentario": "O que o juiz não controla é o mérito administrativo em si. Ele controla o limite legal e os princípios. (Fundamento: Doutrina.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Doutrina.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Autarquia é o serviço autônomo, criado por lei, com personalidade jurídica, patrimônio e receita próprios, para executar atividades típicas da administração pública que requeiram, para seu melhor funcionamento, gestão administrativa e financeira descentralizada.",
+  "gabarito": "C",
+  "temas": [
+   "Organização administrativa"
+  ],
+  "dificuldade": 2,
+  "comentario": "Conceito do art. 5º, I, do DL 200/1967. (Fundamento: DL 200/1967, art. 5º, I.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: DL 200/1967, art. 5º, I.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Segundo a CF, somente por lei específica poderão ser criadas autarquia, empresa pública, sociedade de economia mista e fundação, cabendo à lei complementar definir as áreas de atuação destas últimas.",
+  "gabarito": "E",
+  "temas": [
+   "Organização administrativa"
+  ],
+  "dificuldade": 2,
+  "comentario": "Só a autarquia é criada por lei específica. Para empresa pública, sociedade de economia mista e fundação, a lei apenas autoriza a instituição. A lei complementar define as áreas de atuação das fundações. (Fundamento: CF/88, art. 37, XIX.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 37, XIX.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Entre a administração direta e as entidades da administração indireta há relação de hierarquia, de modo que o ministro supervisor pode rever, de ofício, qualquer ato de autarquia vinculada ao seu ministério.",
+  "gabarito": "E",
+  "temas": [
+   "Organização administrativa"
+  ],
+  "dificuldade": 2,
+  "comentario": "Há vinculação e controle finalístico (tutela), e não hierarquia. Rever o ato exigiria previsão legal, como em recurso hierárquico impróprio. (Fundamento: DL 200/1967, arts. 19 a 26.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: DL 200/1967, arts. 19 a 26.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A decisão de recursos administrativos pode ser objeto de delegação, desde que o ato de delegação seja publicado no meio oficial, por não se tratar de matéria de competência exclusiva do órgão.",
+  "gabarito": "E",
+  "temas": [
+   "Processo administrativo federal"
+  ],
+  "dificuldade": 2,
+  "comentario": "A decisão de recursos administrativos é indelegável. A falsa exceção \"desde que publicado\" não existe. (Fundamento: Lei 9.784/1999, art. 13, II.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 9.784/1999, art. 13, II.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "É permitida, em caráter excepcional e por motivos relevantes devidamente justificados, a avocação temporária de competência atribuída a órgão hierarquicamente inferior.",
+  "gabarito": "C",
+  "temas": [
+   "Processo administrativo federal"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 15. (Fundamento: Lei 9.784/1999, art. 15.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 9.784/1999, art. 15.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "No processo administrativo, a assistência por advogado é sempre obrigatória, sob pena de nulidade dos atos praticados pelo administrado.",
+  "gabarito": "E",
+  "temas": [
+   "Processo administrativo federal"
+  ],
+  "dificuldade": 2,
+  "comentario": "O art. 3º, IV, garante ao administrado fazer-se assistir, facultativamente, por advogado, salvo quando a lei exigir a representação. (Fundamento: Lei 9.784/1999, art. 3º, IV.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 9.784/1999, art. 3º, IV.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Inexistindo disposição específica, os atos do órgão ou da autoridade responsável pelo processo e dos administrados que dele participem devem ser praticados no prazo de dez dias, salvo motivo de força maior, podendo esse prazo ser dilatado até o triplo, mediante comprovada justificação.",
+  "gabarito": "E",
+  "temas": [
+   "Processo administrativo federal"
+  ],
+  "dificuldade": 2,
+  "comentario": "O prazo é de cinco dias, dilatável até o dobro. (Fundamento: Lei 9.784/1999, art. 24.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 9.784/1999, art. 24.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Concluída a instrução do processo administrativo, a administração tem o prazo de até trinta dias para decidir, salvo prorrogação por igual período expressamente motivada.",
+  "gabarito": "C",
+  "temas": [
+   "Processo administrativo federal"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 49. (Fundamento: Lei 9.784/1999, art. 49.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 9.784/1999, art. 49.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Salvo disposição legal em contrário, o recurso administrativo tem, em regra, efeito suspensivo, podendo a autoridade recorrida afastá-lo quando houver justo receio de prejuízo de difícil reparação.",
+  "gabarito": "E",
+  "temas": [
+   "Processo administrativo federal"
+  ],
+  "dificuldade": 2,
+  "comentario": "Em regra o recurso não tem efeito suspensivo. O efeito suspensivo é a exceção, aplicada diante de justo receio de prejuízo de difícil ou incerta reparação. (Fundamento: Lei 9.784/1999, art. 61.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 9.784/1999, art. 61.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "No processo administrativo federal, é vedada a reformatio in pejus em qualquer recurso, de modo que o órgão que o julga não pode agravar a situação do recorrente.",
+  "gabarito": "E",
+  "temas": [
+   "Processo administrativo federal"
+  ],
+  "dificuldade": 2,
+  "comentario": "O art. 64, parágrafo único, permite o agravamento, desde que o recorrente seja cientificado para formular alegações antes da decisão. A vedação existe na revisão do processo (art. 65, parágrafo único). (Fundamento: Lei 9.784/1999, arts. 64 e 65.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 9.784/1999, arts. 64 e 65.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Os processos administrativos de que resultem sanções poderão ser revistos, a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos ou circunstâncias relevantes suscetíveis de justificar a inadequação da sanção aplicada, não podendo da revisão resultar agravamento da sanção.",
+  "gabarito": "C",
+  "temas": [
+   "Processo administrativo federal"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 65 e seu parágrafo único. (Fundamento: Lei 9.784/1999, art. 65.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 9.784/1999, art. 65.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A nacionalidade brasileira é requisito básico para a investidura em cargo público federal, sendo vedado, sem exceção, o provimento de cargos por estrangeiros.",
+  "gabarito": "E",
+  "temas": [
+   "Servidores públicos (Lei 8.112/1990)"
+  ],
+  "dificuldade": 2,
+  "comentario": "O art. 5º, § 3º, permite que universidades e instituições de pesquisa federais provejam cargos de professores, técnicos e cientistas estrangeiros. (Fundamento: Lei 8.112/1990, art. 5º, § 3º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 8.112/1990, art. 5º, § 3º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A promoção e a readaptação são formas de provimento de cargo público e, ao mesmo tempo, hipóteses de vacância.",
+  "gabarito": "C",
+  "temas": [
+   "Servidores públicos (Lei 8.112/1990)"
+  ],
+  "dificuldade": 2,
+  "comentario": "Ambas constam do art. 8º (provimento) e do art. 33 (vacância). (Fundamento: Lei 8.112/1990, arts. 8º e 33.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 8.112/1990, arts. 8º e 33.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A posse ocorrerá no prazo de trinta dias contados da publicação do ato de provimento, e o servidor empossado terá quinze dias, a partir da posse, para entrar em exercício.",
+  "gabarito": "C",
+  "temas": [
+   "Servidores públicos (Lei 8.112/1990)"
+  ],
+  "dificuldade": 2,
+  "comentario": "Prazos dos arts. 13, § 1º, e 15. (Fundamento: Lei 8.112/1990, arts. 13, § 1º, e 15.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 8.112/1990, arts. 13, § 1º, e 15.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "O servidor estável só perderá o cargo em virtude de sentença judicial transitada em julgado ou de processo administrativo em que lhe seja assegurada ampla defesa.",
+  "gabarito": "E",
+  "temas": [
+   "Servidores públicos (Lei 8.112/1990)"
+  ],
+  "dificuldade": 2,
+  "comentario": "Há ainda a perda por avaliação periódica de desempenho (art. 41, § 1º, III) e por excesso de despesa com pessoal (art. 169, § 4º). A palavra \"só\" torna o item errado. (Fundamento: CF/88, arts. 41, § 1º, e 169, § 4º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, arts. 41, § 1º, e 169, § 4º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "É proibido ao servidor manter sob sua chefia imediata, em cargo ou função de confiança, cônjuge, companheiro ou parente até o segundo grau civil.",
+  "gabarito": "C",
+  "temas": [
+   "Servidores públicos (Lei 8.112/1990)"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 117, VIII. A SV 13 usa o terceiro grau, mas a Lei 8.112 usa o segundo. (Fundamento: Lei 8.112/1990, art. 117, VIII.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 8.112/1990, art. 117, VIII.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Ressalvados os casos previstos na CF, é vedada a acumulação remunerada de cargos públicos, sendo permitida, independentemente de compatibilidade de horários, a de dois cargos de professor, a de um cargo de professor com outro técnico ou científico e a de dois cargos privativos de profissionais de saúde.",
+  "gabarito": "E",
+  "temas": [
+   "Servidores públicos (Lei 8.112/1990)"
+  ],
+  "dificuldade": 2,
+  "comentario": "A CF exige compatibilidade de horários. O item suprimiu um requisito essencial. (Fundamento: CF/88, art. 37, XVI.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 37, XVI.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A ação disciplinar prescreverá em dois anos quanto à advertência e em cento e oitenta dias quanto à suspensão.",
+  "gabarito": "E",
+  "temas": [
+   "Servidores públicos (Lei 8.112/1990)"
+  ],
+  "dificuldade": 2,
+  "comentario": "Prazos invertidos: 180 dias para a advertência e dois anos para a suspensão. (Fundamento: Lei 8.112/1990, art. 142.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 8.112/1990, art. 142.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "O prazo para conclusão do processo administrativo disciplinar não excederá sessenta dias, contados da publicação do ato que constituir a comissão, admitida a prorrogação por igual prazo quando as circunstâncias o exigirem.",
+  "gabarito": "C",
+  "temas": [
+   "Servidores públicos (Lei 8.112/1990)"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 152. (Fundamento: Lei 8.112/1990, art. 152.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 8.112/1990, art. 152.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A Lei 14.133/2021 prevê como modalidades de licitação a concorrência, o concurso, o leilão, a tomada de preços e o convite, além do pregão.",
+  "gabarito": "E",
+  "temas": [
+   "Licitações e contratos (Lei 14.133/2021)"
+  ],
+  "dificuldade": 2,
+  "comentario": "As modalidades são pregão, concorrência, concurso, leilão e diálogo competitivo. Tomada de preços e convite não existem mais. (Fundamento: Lei 14.133/2021, art. 28.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 14.133/2021, art. 28.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "O pregão é a modalidade obrigatória para a aquisição de bens e serviços comuns, sendo vedada, sem exceção, sua utilização em obras e serviços de engenharia.",
+  "gabarito": "E",
+  "temas": [
+   "Licitações e contratos (Lei 14.133/2021)"
+  ],
+  "dificuldade": 2,
+  "comentario": "O art. 29, parágrafo único, admite o pregão para serviços comuns de engenharia, na hipótese do art. 6º, XXI, \"a\". (Fundamento: Lei 14.133/2021, arts. 6º, XLI, e 29, parágrafo único.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 14.133/2021, arts. 6º, XLI, e 29, parágrafo único.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Na Lei 14.133/2021, a fase de habilitação deve, como regra, anteceder as fases de apresentação de propostas e lances e de julgamento.",
+  "gabarito": "E",
+  "temas": [
+   "Licitações e contratos (Lei 14.133/2021)"
+  ],
+  "dificuldade": 2,
+  "comentario": "A regra é julgar antes de habilitar. A inversão só ocorre por ato motivado. (Fundamento: Lei 14.133/2021, art. 17, § 1º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 14.133/2021, art. 17, § 1º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "O rol de hipóteses de inexigibilidade de licitação é exemplificativo, ao passo que o de dispensa é taxativo.",
+  "gabarito": "C",
+  "temas": [
+   "Licitações e contratos (Lei 14.133/2021)"
+  ],
+  "dificuldade": 2,
+  "comentario": "O art. 74 usa a expressão \"em especial nos casos de\", e o art. 75 enumera as hipóteses de dispensa. (Fundamento: Lei 14.133/2021, arts. 74 e 75.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 14.133/2021, arts. 74 e 75.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Os contratos de serviços e fornecimentos contínuos poderão ser prorrogados sucessivamente, respeitada a vigência máxima decenal.",
+  "gabarito": "C",
+  "temas": [
+   "Licitações e contratos (Lei 14.133/2021)"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 107. (Fundamento: Lei 14.133/2021, art. 107.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 14.133/2021, art. 107.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "O contratado é obrigado a aceitar acréscimos ou supressões de até 50% do valor inicial atualizado nas obras, nos serviços e nas compras e, no caso de reforma de edifício ou de equipamento, de até 25%.",
+  "gabarito": "E",
+  "temas": [
+   "Licitações e contratos (Lei 14.133/2021)"
+  ],
+  "dificuldade": 2,
+  "comentario": "Limites invertidos: 25% como regra e 50% para reformas de edifício ou de equipamento. (Fundamento: Lei 14.133/2021, art. 125.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 14.133/2021, art. 125.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A declaração de inidoneidade para licitar ou contratar impedirá o responsável de licitar ou contratar no âmbito da administração direta e indireta de todos os entes federativos, pelo prazo mínimo de três anos e máximo de seis anos.",
+  "gabarito": "C",
+  "temas": [
+   "Licitações e contratos (Lei 14.133/2021)"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 156, § 5º. (Fundamento: Lei 14.133/2021, art. 156, § 5º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 14.133/2021, art. 156, § 5º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Em razão das cláusulas exorbitantes, a alteração unilateral do contrato pela administração dispensa a preservação do equilíbrio econômico-financeiro inicial do ajuste.",
+  "gabarito": "E",
+  "temas": [
+   "Licitações e contratos (Lei 14.133/2021)"
+  ],
+  "dificuldade": 2,
+  "comentario": "Em caso de alteração unilateral, a administração deve restabelecer o equilíbrio econômico-financeiro no mesmo termo aditivo. (Fundamento: Lei 14.133/2021, arts. 124, I, e 130.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 14.133/2021, arts. 124, I, e 130.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Com a Lei 14.230/2021, os atos de improbidade que causam lesão ao erário podem ser praticados tanto na modalidade dolosa quanto na culposa.",
+  "gabarito": "E",
+  "temas": [
+   "Improbidade administrativa"
+  ],
+  "dificuldade": 2,
+  "comentario": "A lei passou a exigir dolo para todos os tipos. A modalidade culposa foi excluída. (Fundamento: Lei 8.429/1992, arts. 1º, § 1º, e 10.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 8.429/1992, arts. 1º, § 1º, e 10.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Após a Lei 14.230/2021, o rol de condutas que configuram ato de improbidade por violação dos princípios da administração pública é taxativo.",
+  "gabarito": "C",
+  "temas": [
+   "Improbidade administrativa"
+  ],
+  "dificuldade": 2,
+  "comentario": "O art. 11 foi reescrito e enumera as condutas, sem a expressão \"notadamente\". (Fundamento: Lei 8.429/1992, art. 11.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 8.429/1992, art. 11.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A ação para aplicação das sanções por ato de improbidade prescreve em oito anos, contados da ocorrência do fato ou, na infração permanente, do dia em que cessou a permanência.",
+  "gabarito": "C",
+  "temas": [
+   "Improbidade administrativa"
+  ],
+  "dificuldade": 2,
+  "comentario": "Art. 23, que unificou o prazo. (Fundamento: Lei 8.429/1992, art. 23.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 8.429/1992, art. 23.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e na gradação previstas em lei, sem prejuízo da ação penal cabível.",
+  "gabarito": "C",
+  "temas": [
+   "Improbidade administrativa"
+  ],
+  "dificuldade": 2,
+  "comentario": "Cópia do art. 37, § 4º, da CF. (Fundamento: CF/88, art. 37, § 4º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 37, § 4º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros, sendo assegurado o direito de regresso contra o responsável em qualquer hipótese, independentemente de dolo ou culpa.",
+  "gabarito": "E",
+  "temas": [
+   "Responsabilidade civil do Estado"
+  ],
+  "dificuldade": 2,
+  "comentario": "O art. 37, § 6º, só admite o regresso nos casos de dolo ou culpa. (Fundamento: CF/88, art. 37, § 6º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 37, § 6º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Segundo a doutrina majoritária, a responsabilidade do Estado por omissão genérica é subjetiva, exigindo a demonstração de culpa ou de falta do serviço.",
+  "gabarito": "C",
+  "temas": [
+   "Responsabilidade civil do Estado"
+  ],
+  "dificuldade": 2,
+  "comentario": "Na omissão específica, quando o Estado tinha o dever concreto de agir, o STF admite a responsabilidade objetiva. (Fundamento: CF/88, art. 37, § 6º; doutrina.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 37, § 6º; doutrina.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Os bens públicos dominicais podem ser alienados, observadas as exigências da lei, ao passo que os de uso comum do povo e os de uso especial são inalienáveis enquanto conservarem sua qualificação.",
+  "gabarito": "C",
+  "temas": [
+   "Bens públicos"
+  ],
+  "dificuldade": 2,
+  "comentario": "Arts. 100 e 101 do Código Civil. (Fundamento: Código Civil, arts. 100 e 101.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Código Civil, arts. 100 e 101.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "Em razão do princípio da continuidade, a interrupção do serviço público concedido por inadimplemento do usuário é vedada em qualquer hipótese, por caracterizar descontinuidade.",
+  "gabarito": "E",
+  "temas": [
+   "Serviços públicos e concessões"
+  ],
+  "dificuldade": 2,
+  "comentario": "O art. 6º, § 3º, admite a interrupção, após prévio aviso, por inadimplemento do usuário, considerado o interesse da coletividade. (Fundamento: Lei 8.987/1995, art. 6º, § 3º.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 8.987/1995, art. 6º, § 3º.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A concessão de serviço público é a delegação, feita pelo poder concedente mediante licitação na modalidade concorrência ou diálogo competitivo, a pessoa jurídica ou a consórcio de empresas que demonstre capacidade para seu desempenho, por sua conta e risco e por prazo determinado.",
+  "gabarito": "C",
+  "temas": [
+   "Serviços públicos e concessões"
+  ],
+  "dificuldade": 2,
+  "comentario": "Definição do art. 2º, II. (Fundamento: Lei 8.987/1995, art. 2º, II.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: Lei 8.987/1995, art. 2º, II.",
+  "licenca": "Conteúdo original da plataforma"
+ },
+ {
+  "tipo": "CE",
+  "origem": "INEDITA",
+  "disciplina": "dadm",
+  "assertiva": "A CF admite a desapropriação por utilidade pública mediante prévia e justa indenização, que poderá ser paga em títulos da dívida pública, a critério do poder expropriante, em qualquer caso.",
+  "gabarito": "E",
+  "temas": [
+   "Intervenção do Estado na propriedade"
+  ],
+  "dificuldade": 2,
+  "comentario": "A regra é a indenização prévia, justa e em dinheiro. O pagamento em títulos só ocorre nas exceções constitucionais, como a política urbana e a reforma agrária. (Fundamento: CF/88, art. 5º, XXIV.)",
+  "fonte": "Questão inédita elaborada para a plataforma, no estilo Certo/Errado. Base: CF/88, art. 5º, XXIV.",
+  "licenca": "Conteúdo original da plataforma"
+ }
+]

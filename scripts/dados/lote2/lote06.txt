@@ -1,0 +1,85 @@
+425|gerais|História da Amazônia
+426|gerais|História da Amazônia
+427|gerais|Economia de Rondônia
+428|gerais|Geografia de Rondônia
+429|gerais|Geografia de Rondônia
+430|gerais|Geografia de Rondônia
+431|gerais|História de Rondônia
+432|gerais|História de Rondônia
+433|dc|Habeas corpus
+434|dc|Segurança pública
+435|dc|Inviolabilidade do domicílio
+436|dc|Repartição de competências
+437|dc|Estado de defesa
+438|dc|Ciência, tecnologia e inovação
+439|dh|Convenção Americana sobre Direitos Humanos
+440|instit|Constituição do Estado de Rondônia
+441|instit|Constituição do Estado de Rondônia
+442|dp|Crimes contra a propriedade intelectual
+443|dp|Conflito aparente de normas
+444|dp|Crimes contra o patrimônio
+445|dp|Crimes contra a família
+446|dp|Crimes contra a honra
+447|dp|Crimes contra a saúde pública
+448|dp|Prescrição
+449|dp|Crimes contra as finanças públicas
+450|dp|Lei de Execução Penal
+451|dp|Imunidades penais
+452|dp|Erro de proibição
+453|dp|Embriaguez
+454|dp|Reincidência
+455|dpp|Busca domiciliar
+456|dpp|Competência
+457|dpp|Provas
+458|dpp|Impedimentos e suspeição
+459|dpp|Prisão preventiva
+460|dpp|Controle externo da atividade policial
+461|dpp|Termo circunstanciado
+462|dpp|Busca pessoal
+463|dpp|Inquérito policial
+464|dpp|Notitia criminis
+465|dpp|Ação penal
+466|dpp|Processo penal (jurisprudência do STJ)
+467|dpp|Atribuições do Delegado de Polícia
+468|dpp|Requisição de dados cadastrais
+469|dpp|Arquivamento do inquérito policial
+470|dpp|Depoimento especial (Lei 13.431/2017)
+471|dpp|Investigação criminal pelo Delegado (Lei 12.830/2013)
+472|dpp|Juizados Especiais Criminais
+473|dpp|Colaboração premiada
+474|leg|Estatuto da Pessoa Idosa
+475|leg|Estatuto da Criança e do Adolescente (ECA)
+476|leg|Código de Defesa do Consumidor
+477|damb|Crimes ambientais
+478|dp|Contravenções penais
+479|dadm|Autotutela administrativa
+480|dadm|Convênios e consórcios
+481|dadm|Atributos do ato administrativo
+482|dadm|Serviços públicos
+483|dadm|Processo administrativo (Lei 9.784/1999)
+484|dadm|Concessões e permissões
+485|dadm|Requisição administrativa
+486|dadm|Concursos públicos
+487|dadm|Atos administrativos
+488|instit|Regime jurídico dos servidores de Rondônia
+489|dadm|Parcerias público-privadas
+490|instit|Estatuto da Polícia Civil de Rondônia
+491|dadm|Improbidade administrativa
+492|dadm|Lei Anticorrupção (Lei 12.846/2013)
+493|dadm|Licitação (Lei 14.133/2021)
+494|dtrib|Direito financeiro (Lei 4.320/1964)
+495|dtrib|Limitações ao poder de tributar
+496|dtrib|Capacidade tributária passiva
+497|dtrib|Princípios tributários
+498|dtrib|Código Tributário Nacional
+499|damb|Crimes ambientais
+500|damb|Gestão de florestas públicas (Lei 11.284/2006)
+501|damb|Política Nacional de Resíduos Sólidos
+502|damb|Licenciamento ambiental (CONAMA)
+503|damb|Estatuto da Cidade
+504|dp|Crimes contra a vida
+505|medlegal|Toxicologia forense
+506|dp|Crimes contra a dignidade sexual
+507|medlegal|Aborto
+508|dpp|Perícias e peritos
+509|dciv|Defeitos do negócio jurídico

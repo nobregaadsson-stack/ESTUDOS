@@ -1,0 +1,246 @@
+2|gerais|Informática — Windows 10
+3|gerais|Informática — Windows 10
+4|gerais|Informática — Windows 11
+5|gerais|Informática — Windows 11
+6|dp|Feminicídio
+7|dp|Injúria racial
+8|dp|Crimes contra a honra
+9|dp|Induzimento, instigação ou auxílio a suicídio
+10|dp|Falsa identidade
+14|dp|Desistência voluntária e arrependimento eficaz
+15|dp|Concurso de crimes
+16|dp|Erro de proibição
+17|dp|Medidas de segurança
+18|dpp|Ação penal
+19|dpp|Requisição de dados cadastrais
+20|dpp|Cadeia de custódia
+21|dpp|Reconhecimento de pessoas
+22|dpp|Suspeição
+23|dpp|Interrogatório
+24|dpp|Provas ilícitas
+25|dpp|Termo circunstanciado
+26|dpp|Condução coercitiva
+27|dpp|Prisão temporária
+28|dpp|Inquérito policial
+29|dpp|Intimações
+30|dc|Teoria da Constituição
+31|dc|Ação declaratória de constitucionalidade
+32|dc|Teoria da Constituição
+33|dc|Poder constituinte
+34|dc|Federação
+35|dc|Direitos fundamentais
+36|dc|Direitos políticos
+37|dc|Habeas corpus
+38|dc|Fidelidade partidária
+39|dc|Foro por prerrogativa de função
+40|dc|Servidores públicos
+41|dc|Responsabilidade do Presidente da República
+42|dc|Ação civil pública
+43|dc|Separação de poderes
+44|dadm|Licitação (Lei 14.133/2021)
+45|dadm|Licitação (Lei 14.133/2021)
+46|dadm|Licitação (Lei 14.133/2021)
+47|dadm|Licitação (Lei 14.133/2021)
+48|dadm|Licitação (Lei 14.133/2021)
+49|dadm|Parcerias público-privadas
+50|dadm|Licitação (Lei 14.133/2021)
+51|dadm|Parcerias público-privadas
+52|dadm|Concessões e permissões (Lei 8.987/1995)
+53|dadm|Concessões e permissões (Lei 8.987/1995)
+54|dadm|Concessões e permissões (Lei 8.987/1995)
+55|dadm|Processo administrativo (Lei 9.784/1999)
+56|dadm|Processo administrativo (Lei 9.784/1999)
+57|dciv|Negócio jurídico
+58|dciv|Negócio jurídico
+59|dciv|Negócio jurídico
+60|dciv|Defeitos do negócio jurídico
+61|dciv|Simulação
+62|dciv|Ato ilícito
+63|dciv|Responsabilidade civil
+64|dciv|Ato ilícito
+65|dciv|Prescrição e decadência
+66|dciv|Prescrição e decadência
+67|dciv|Prescrição e decadência
+68|dciv|Prescrição e decadência
+69|dciv|Responsabilidade civil
+70|dciv|Responsabilidade civil
+71|instit|Lei Orgânica da Polícia Civil de Alagoas
+72|instit|Estatuto dos Servidores de Alagoas
+73|leg|Estatuto da Criança e do Adolescente (ECA)
+74|dp|Lei penal no tempo
+75|dp|Lei de Drogas
+76|dp|Lei de Drogas
+77|dpp|Infiltração de agentes
+78|dp|Crime de tortura
+79|dp|Crimes contra a propriedade intelectual
+80|dpp|Lei Maria da Penha
+81|leg|Estatuto da Pessoa Idosa
+82|leg|Estatuto da Pessoa Idosa
+83|medlegal|Medicina legal
+84|medlegal|Perícias médico-legais
+85|medlegal|Documentos médico-legais
+86|medlegal|Papiloscopia
+87|medlegal|Documentos médico-legais
+88|medlegal|Balística forense
+89|medlegal|Tanatologia forense
+90|medlegal|Energia elétrica
+91|medlegal|Queimaduras
+92|gerais|Língua Portuguesa — Fonética
+93|gerais|Língua Portuguesa — Verbos
+94|gerais|Língua Portuguesa — Pontuação
+95|gerais|Língua Portuguesa — Orações
+96|gerais|Língua Portuguesa — Voz verbal
+97|gerais|Língua Portuguesa — Classes gramaticais
+98|gerais|Língua Portuguesa — Reescrita de frases
+99|gerais|Língua Portuguesa — Verbos
+100|gerais|Língua Portuguesa — Crase
+101|gerais|Língua Portuguesa — Regência
+102|gerais|Língua Portuguesa — Concordância
+103|gerais|Língua Portuguesa — Reescrita de frases
+104|dpp|Cadeia de custódia
+105|leg|Marco Civil da Internet (Lei 12.965/2014)
+106|gerais|Segurança da informação
+107|gerais|Inteligência artificial
+108|dp|Crimes cibernéticos
+109|dp|Funções do Direito Penal
+110|dp|Teoria do crime
+111|dp|Relação de causalidade
+112|dp|Teorias da pena
+113|dp|Concurso de pessoas
+114|dp|Crimes contra a dignidade sexual
+115|dp|Crimes contra a administração pública
+116|dp|Crimes cibernéticos
+117|dp|Crimes de racismo (Lei 7.716/1989)
+118|dp|Lavagem de dinheiro (Lei 9.613/1998)
+119|dp|Perseguição
+120|dp|Organização criminosa (Lei 12.850/2013)
+121|leg|Estatuto do Desarmamento (Lei 10.826/2003)
+122|dp|Lei de Drogas
+123|dp|Lei de Abuso de Autoridade
+124|leg|Lei Henry Borel (Lei 14.344/2022)
+125|dp|Princípios do Direito Penal
+126|dp|Estelionato
+127|dp|Perda alargada de bens
+128|dpp|Investigação criminal
+129|dpp|Prisão em flagrante e preventiva
+130|dpp|Inquérito policial
+131|leg|Violência contra crianças e adolescentes
+132|dpp|Cadeia de custódia
+133|dpp|Reconhecimento de pessoas
+134|dpp|Prisão em flagrante
+135|dpp|Acesso a dados de celular
+136|dpp|Juiz das garantias
+137|dpp|Competência (processo penal)
+138|dpp|Indiciamento
+139|dpp|Acesso a dados de celular
+140|dpp|Prisão em flagrante
+141|dpp|Ação penal
+142|dpp|Busca domiciliar
+143|dp|Organização criminosa (Lei 12.850/2013)
+144|dpp|Busca e apreensão
+145|dp|Lavagem de dinheiro (Lei 9.613/1998)
+146|dpp|Arquivamento do inquérito policial
+147|dpp|Cadeia de custódia
+148|instit|Estatuto da Polícia Civil do Rio Grande do Sul (Lei 7.366/1980)
+149|dadm|Lei Anticorrupção (Lei 12.846/2013)
+150|dadm|Licitação (Lei 14.133/2021)
+151|dc|Administração Pública e servidores
+152|dadm|Lei de Acesso à Informação (Lei 12.527/2011)
+153|dadm|Atos administrativos
+154|dadm|Contratos administrativos (Lei 14.133/2021)
+155|dadm|Atos de improbidade administrativa (Lei 8.429/1992)
+156|instit|Estatuto da Polícia Civil do Rio Grande do Sul (Lei 7.366/1980)
+157|dc|Segurança pública
+158|dc|Investigação criminal
+159|dc|Segurança pública
+160|dc|Controle de constitucionalidade
+161|instit|Constituição do Estado do Rio Grande do Sul
+162|dc|Segurança pública
+163|dciv|Obrigações
+164|dciv|Ausência
+165|dciv|Fraude contra credores
+166|dciv|Prescrição e decadência
+167|dciv|Responsabilidade civil
+168|crim|Criminologia feminista
+169|crim|Criminologia crítica
+170|dh|Identidade de gênero
+171|dh|Uso da força por agentes estatais
+172|dh|Convenção Interamericana contra o Racismo
+173|medlegal|Traumatologia forense
+174|medlegal|Tanatologia forense
+175|medlegal|Energia elétrica
+176|medlegal|Asfixias mecânicas
+177|medlegal|Asfixias mecânicas
+178|dp|Funções do Direito Penal
+179|dp|História do Direito Penal
+180|dp|Lei penal no tempo
+181|dp|Princípio da especialidade
+182|dp|Elemento subjetivo do tipo
+183|dp|Crime impossível
+184|dp|Imputabilidade
+185|dp|Concurso de pessoas
+186|dp|Penas restritivas de direitos
+187|dp|Prescrição
+188|dp|Induzimento, instigação ou auxílio a suicídio
+189|dp|Furto
+190|dpp|Sistemas processuais
+191|dpp|Lei processual penal no tempo
+192|dpp|Inquérito policial
+193|dpp|Requisição de dados cadastrais
+194|dpp|Inquérito policial
+195|dpp|Inquérito policial
+196|dpp|Cadeia de custódia
+197|dpp|Fiança
+198|dpp|Súmulas em processo penal
+199|dpp|Recursos
+200|dp|Crimes contra o sistema financeiro nacional
+201|dp|Contravenções penais
+202|dp|Genocídio (Lei 2.889/1956)
+203|dp|Lei de Execução Penal
+204|dp|Práticas discriminatórias (Lei 9.029/1995)
+205|dp|Discriminação de portadores de HIV (Lei 12.984/2014)
+206|leg|Estatuto da Pessoa com Deficiência (Lei 13.146/2015)
+207|dpp|Depoimento especial (Lei 13.431/2017)
+208|dpp|Investigação criminal pelo Delegado (Lei 12.830/2013)
+209|dpp|Juizados Especiais Criminais (Lei 9.099/1995)
+210|dc|Controle de constitucionalidade
+211|dc|Ministros de Estado
+212|dc|Estado Federal
+213|dc|Controle de constitucionalidade
+214|dc|Emendas à Constituição
+215|dc|Direitos fundamentais
+216|dc|Controle de constitucionalidade
+217|dc|Defesa do Estado e das instituições democráticas
+218|dc|Defesa do Estado e das instituições democráticas
+219|dc|Intervenção
+220|dh|Características dos direitos humanos
+221|dh|Dimensões dos direitos humanos
+222|dh|Tratados de direitos humanos
+223|dh|Sistemas de proteção dos direitos humanos
+224|dh|Declaração Americana dos Direitos e Deveres do Homem
+225|dh|Código de Conduta para Funcionários Responsáveis pela Aplicação da Lei
+226|dh|Regras de Bangkok
+227|dh|Convenção Interamericana para Prevenir e Punir a Tortura
+228|dh|Princípios Básicos de Justiça para as Vítimas
+229|dh|Convenção Interamericana contra o Racismo
+230|leg|Penalidades por discriminação racial (Lei 14.187/2010)
+231|dh|Protocolo de Palermo (tráfico de pessoas)
+232|dadm|Proteção do patrimônio público
+233|dadm|Supremacia do interesse público
+234|instit|Estatuto dos Policiais Civis de São Paulo (LC 207/1979)
+235|dadm|Licitação (Lei 14.133/2021)
+236|dadm|Responsabilidade civil do Estado
+237|dadm|LINDB e controle da Administração
+238|dadm|Contratos administrativos
+239|dadm|Governo Digital (Lei 14.129/2021)
+240|dadm|Lei de Acesso à Informação (Lei 12.527/2011)
+241|medlegal|Balística forense
+242|medlegal|Tanatologia forense
+243|medlegal|Asfixias mecânicas
+244|dciv|Mora
+245|dciv|Sucessões
+246|leg|Lei de Alienação Parental (Lei 12.318/2010)
+247|crim|Conceito, objeto e métodos da Criminologia
+248|crim|Vitimologia
+249|crim|Prevenção do delito
+250|gerais|Informática — Microsoft Word

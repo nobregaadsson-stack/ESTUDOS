@@ -1,0 +1,148 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-serif-law), Georgia, serif;
+}
+
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #f1f3f6;
+  --border: #e3e6eb;
+  --text: #17202b;
+  --text-2: #5b6573;
+  --text-3: #8a93a0;
+  --accent: #0f6e66;
+  --accent-2: #0b5751;
+  --accent-soft: #e3f3f1;
+  --side-bg: #0f1a24;
+  --side-text: #c4ccd6;
+  --side-active: #1d2c3a;
+  /* destaques (personalizáveis pelo usuário) */
+  --hl-red: #fde2e2;
+  --hl-red-b: #d93a3a;
+  --hl-blue: #dcebff;
+  --hl-blue-b: #2f6fd6;
+  --hl-gold: #fbeec7;
+  --hl-gold-b: #b98100;
+  --hl-green: #d9f2df;
+  --hl-green-b: #2e9b52;
+  --hl-user: #fff3a3;
+  /* séries de gráficos (paleta validada) */
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --good: #1a7f37;
+  --warn: #b7791f;
+  --bad: #c53030;
+  color-scheme: light;
+}
+.dark {
+  --bg: #0d1117;
+  --surface: #151b23;
+  --surface-2: #1b2330;
+  --border: #2a3442;
+  --text: #e6ebf1;
+  --text-2: #a3aebb;
+  --text-3: #75818f;
+  --accent: #34b3a7;
+  --accent-2: #4cc7bb;
+  --accent-soft: #12302d;
+  --side-bg: #0a0f15;
+  --side-text: #b4bfcb;
+  --side-active: #18222e;
+  --hl-red: #4a1f22;
+  --hl-red-b: #ff7b7b;
+  --hl-blue: #1b2f4d;
+  --hl-blue-b: #7fb0ff;
+  --hl-gold: #3f3313;
+  --hl-gold-b: #f2c14e;
+  --hl-green: #17382a;
+  --hl-green-b: #5fd48a;
+  --hl-user: #4d4614;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+  --good: #3fb950;
+  --warn: #d29922;
+  --bad: #f85149;
+  color-scheme: dark;
+}
+
+html, body { background: var(--bg); color: var(--text); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+::selection { background: var(--hl-user); }
+
+@layer components {
+  .card { @apply rounded-xl border p-4 sm:p-5; background: var(--surface); border-color: var(--border); }
+  .card-flat { @apply rounded-xl border; background: var(--surface); border-color: var(--border); }
+  .muted { color: var(--text-2); }
+  .faint { color: var(--text-3); }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:opacity-50 disabled:cursor-not-allowed whitespace-nowrap; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+  .btn:hover { background: var(--surface-2); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-primary:hover { background: var(--accent-2); }
+  .dark .btn-primary { color: #04201d; }
+  .btn-ghost { border-color: transparent; background: transparent; }
+  .btn-danger { color: var(--bad); }
+  .btn-sm { @apply px-2.5 py-1 text-xs; }
+  .btn-lg { @apply px-6 py-3 text-base; }
+  .input, .select, .textarea { @apply w-full rounded-lg px-3 py-2 text-sm outline-none; background: var(--surface); border: 1px solid var(--border); color: var(--text); }
+  .input:focus, .select:focus, .textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .label { @apply mb-1 block text-xs font-semibold uppercase tracking-wide; color: var(--text-2); }
+  .chip { @apply inline-flex cursor-pointer items-center gap-1.5 rounded-lg border px-2.5 py-1 text-sm; border-color: var(--border); background: var(--surface); }
+  .chip:has(input:checked) { border-color: var(--accent); background: var(--accent-soft, var(--surface-2)); }
+  .badge { @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold whitespace-nowrap; background: var(--surface-2); color: var(--text-2); }
+  .badge-green { background: color-mix(in srgb, var(--good) 15%, transparent); color: var(--good); }
+  .badge-red { background: color-mix(in srgb, var(--bad) 14%, transparent); color: var(--bad); }
+  .badge-amber { background: color-mix(in srgb, var(--warn) 16%, transparent); color: var(--warn); }
+  .badge-blue { background: color-mix(in srgb, var(--series-1) 14%, transparent); color: var(--series-1); }
+  .badge-purple { background: color-mix(in srgb, #7c5cff 16%, transparent); color: #7c5cff; }
+  .badge-gray { background: var(--surface-2); color: var(--text-2); }
+  .badge-outline { background: transparent; border: 1px dashed var(--border); color: var(--text-3); }
+  .perf-green { color: var(--good); }
+  .perf-yellow { color: var(--warn); }
+  .perf-red { color: var(--bad); }
+  .perf-none { color: var(--text-3); }
+  .dot { @apply inline-block h-2.5 w-2.5 rounded-full; }
+  .table { @apply w-full text-sm; }
+  .table th { @apply px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide; color: var(--text-2); border-bottom: 1px solid var(--border); }
+  .table td { @apply px-3 py-2 align-top; border-bottom: 1px solid var(--border); }
+  .table tr:last-child td { border-bottom: 0; }
+  .tab { @apply rounded-lg px-3 py-1.5 text-sm font-medium; color: var(--text-2); }
+  .tab-active { background: var(--accent-soft); color: var(--accent); }
+  .link { color: var(--accent); }
+  .link:hover { text-decoration: underline; }
+
+  /* Leitura da lei */
+  .law { font-family: var(--font-serif); font-size: 1.05rem; line-height: 1.75; }
+  .law-art { scroll-margin-top: 5rem; }
+  .law-rotulo { font-weight: 700; }
+  .law-rubrica { @apply mt-6 mb-1 text-xs font-sans font-semibold uppercase tracking-wider; color: var(--text-3); }
+  .law-revogado { color: var(--text-3); text-decoration: line-through; }
+  .law-inciso { padding-left: 1.5rem; }
+  .law-alinea { padding-left: 3rem; }
+  .law-pena { display: block; font-style: italic; color: var(--text-2); }
+  .hl-red { background: var(--hl-red); box-shadow: inset 0 -2px 0 var(--hl-red-b); border-radius: 2px; }
+  .hl-blue { background: var(--hl-blue); box-shadow: inset 0 -2px 0 var(--hl-blue-b); border-radius: 2px; }
+  .hl-gold { background: var(--hl-gold); box-shadow: inset 0 -2px 0 var(--hl-gold-b); border-radius: 2px; }
+  .hl-green { background: var(--hl-green); box-shadow: inset 0 -2px 0 var(--hl-green-b); border-radius: 2px; }
+  .hl-user { background: var(--hl-user); border-radius: 2px; }
+  mark[data-hist] { cursor: pointer; color: inherit; }
+  mark[data-hist]:hover, mark[data-hist]:focus-visible { filter: brightness(0.95); outline: 1px solid currentColor; outline-offset: 1px; }
+  .leitura-original mark:not(.hl-user) { background: none !important; box-shadow: none !important; }
+  .hide-red .hl-red, .hide-blue .hl-blue, .hide-gold .hl-gold, .hide-green .hl-green, .hide-auto .hl-auto { background: none !important; box-shadow: none !important; font-weight: inherit !important; text-decoration: none !important; }
+  .mode-bold .hl-red, .mode-bold .hl-blue, .mode-bold .hl-gold, .mode-bold .hl-green { background: none; box-shadow: none; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .diff-del { background: var(--hl-red); color: var(--hl-red-b); text-decoration: line-through; border-radius: 2px; padding: 0 2px; }
+  .diff-ins { background: color-mix(in srgb, var(--good) 18%, transparent); color: var(--good); border-radius: 2px; padding: 0 2px; font-weight: 600; }
+}
+
+@media print {
+  aside, header, .no-print { display: none !important; }
+  main { padding: 0 !important; margin: 0 !important; }
+  .card, .card-flat { border: 0 !important; }
+  body { background: #fff; color: #000; }
+}

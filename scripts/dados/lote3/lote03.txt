@@ -1,0 +1,90 @@
+180|dadm|Servidores públicos
+181|dadm|Processo administrativo disciplinar
+182|dadm|Processo administrativo disciplinar
+183|dadm|Processo administrativo disciplinar
+184|dc|Processo legislativo
+185|dc|Direitos políticos
+186|dc|Teoria do Estado
+187|dc|Intervenção
+188|dc|Segurança pública
+189|dc|Controle de constitucionalidade
+190|dp|Parte especial do Direito Penal
+191|dp|Parte especial do Direito Penal
+192|dp|Parte especial do Direito Penal
+193|dp|Lesão corporal
+194|dp|Crimes contra a Administração Pública
+195|dpp|Inquérito policial
+196|dpp|Ação penal
+197|dpp|Inquérito policial
+198|dpp|Ação penal
+199|dpp|Teoria geral da prova
+200|dpp|Lei Maria da Penha
+201|dp|Lei de Execução Penal
+202|dp|Lei de Drogas
+203|dpp|Infiltração de agentes
+204|dh|Características dos direitos humanos
+205|dh|Sistema Interamericano de direitos humanos
+206|dh|Tratados de direitos humanos
+207|medlegal|Perícia
+208|dpp|Cadeia de custódia
+209|medlegal|Balística forense
+210|medlegal|Tanatologia forense
+211|crim|Cifra negra
+212|crim|Escolas criminológicas
+213|crim|Teorias criminológicas
+214|crim|Prevenção do delito
+215|crim|Conceito de Criminologia
+216|gerais|Língua Portuguesa — Interpretação de texto
+217|gerais|Língua Portuguesa — Pontuação
+218|gerais|Língua Portuguesa — Interpretação de texto
+219|gerais|Língua Portuguesa — Pontuação
+220|gerais|Língua Portuguesa — Orações
+221|gerais|Língua Portuguesa — Orações
+222|gerais|Língua Portuguesa — Coesão e coerência
+223|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+224|instit|Estatuto da Polícia Civil de Minas Gerais
+225|instit|Estatuto da Polícia Civil de Minas Gerais
+226|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+227|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+228|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+229|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+230|instit|Atribuições do Investigador de Polícia
+231|instit|Regime de trabalho do policial civil
+232|instit|Estatuto da Polícia Civil de Minas Gerais
+233|instit|Constituição do Estado de Minas Gerais
+234|dp|Crimes hediondos
+235|dpp|Lei Maria da Penha
+236|dciv|Fatos jurídicos
+237|dpp|Cadeia de custódia
+238|dp|Homicídio
+239|dp|Crimes contra a saúde pública
+240|dadm|Princípios da Administração Pública
+241|dh|Afirmação histórica dos direitos humanos
+242|dh|Afirmação histórica dos direitos humanos
+243|dh|Afirmação histórica dos direitos humanos
+244|dc|Princípios fundamentais
+245|dh|Proteção internacional da pessoa idosa
+246|dc|Direitos sociais
+247|dh|Convenção Interamericana contra o Racismo
+248|dh|Corte Interamericana de Direitos Humanos
+249|gerais|Informática — Windows
+250|gerais|Informática — Planilhas eletrônicas
+251|gerais|Informática — Criptografia
+252|gerais|Informática — Segurança da informação
+253|leg|Marco Civil da Internet (Lei 12.965/2014)
+254|gerais|Informática — Redes de computadores
+255|gerais|Informática — Internet
+256|gerais|Informática — Criptografia
+257|gerais|Informática — Apresentações
+258|crim|Teoria da anomia
+259|crim|Teorias criminológicas
+260|crim|Teorias criminológicas
+261|medlegal|Balística forense
+262|medlegal|Tanatologia forense
+263|medlegal|Asfixias mecânicas
+264|medlegal|Documentos médico-legais
+265|instit|Constituição do Estado de Pernambuco
+266|instit|Estatuto dos Policiais Civis de Pernambuco
+267|dadm|Servidores públicos
+268|instit|Plano de cargos e carreiras da Polícia Civil de Pernambuco
+269|dc|Separação de poderes

@@ -1,0 +1,123 @@
+960|dpp|Prisão temporária
+961|dp|Crimes de racismo (Lei 7.716/1989)
+962|leg|Estatuto do Desarmamento (Lei 10.826/2003)
+963|dp|Lei de Drogas
+964|dp|Lei de Abuso de Autoridade
+965|leg|Estatuto da Criança e do Adolescente (ECA)
+966|dpp|Lei Maria da Penha
+967|dp|Lavagem de dinheiro (Lei 9.613/1998)
+968|dp|Crime de tortura
+969|dpp|Entrega vigiada
+970|dp|Lei de Execução Penal
+971|dp|Lavagem de dinheiro (Lei 9.613/1998)
+972|crim|Controle social
+973|crim|Modelos de reação ao crime
+974|crim|Método da criminologia
+975|dp|Crimes contra a honra
+976|crim|Criminologia
+977|crim|Escola de Chicago
+978|crim|Criminologia
+979|crim|Prevenção do delito
+980|crim|Ciências criminais
+981|crim|Prevenção do delito
+982|crim|Objeto da criminologia
+983|crim|Teoria do etiquetamento
+984|dp|Tempo do crime
+985|dp|Lei penal no tempo
+986|dp|Lugar do crime
+987|dp|Lei penal no espaço
+988|dp|Lei penal no espaço
+989|dp|Extraterritorialidade
+990|dp|Extraterritorialidade
+991|dp|Contagem de prazos penais
+992|dp|Lei penal no tempo
+993|dp|Lei penal no tempo
+994|dp|Relação de causalidade
+995|dp|Relação de causalidade
+996|dp|Crime omissivo
+997|dp|Tentativa
+998|dp|Tentativa
+999|dp|Desistência voluntária
+1000|dp|Arrependimento posterior
+1001|dp|Arrependimento posterior
+1002|dp|Crime impossível
+1003|dp|Crime impossível
+1004|dp|Dolo
+1005|dp|Erro de tipo
+1006|dp|Erro sobre a pessoa
+1007|dp|Erro de proibição
+1008|dp|Estado de necessidade
+1009|dp|Legítima defesa
+1010|dp|Legítima defesa
+1011|dp|Excesso nas excludentes
+1012|dp|Imputabilidade
+1013|dp|Imputabilidade
+1014|dp|Menoridade penal
+1015|dp|Menoridade penal
+1016|dp|Semi-imputabilidade
+1017|dp|Concurso de pessoas
+1018|dp|Concurso de pessoas
+1019|dp|Concurso de pessoas
+1020|dp|Concurso de pessoas
+1021|dp|Concurso de pessoas
+1022|dp|Regimes de cumprimento de pena
+1023|dp|Regimes de cumprimento de pena
+1024|dp|Regimes de cumprimento de pena
+1025|dp|Regimes de cumprimento de pena
+1026|dp|Penas restritivas de direitos
+1027|dp|Penas restritivas de direitos
+1028|dp|Pena de multa
+1029|dp|Aplicação da pena
+1030|dp|Aplicação da pena
+1031|dp|Aplicação da pena
+1032|dp|Aplicação da pena
+1033|dp|Aplicação da pena
+1034|dp|Aplicação da pena
+1035|dp|Aplicação da pena
+1036|dp|Concurso formal
+1037|dp|Crime continuado
+1038|dp|Crime continuado
+1039|dp|Limite de cumprimento das penas
+1040|dp|Limite de cumprimento das penas
+1041|dp|Suspensão condicional da pena
+1042|dp|Livramento condicional
+1043|dp|Livramento condicional
+1044|dp|Extinção da punibilidade
+1045|dp|Prescrição
+1046|dp|Prescrição
+1047|dp|Prescrição
+1048|dp|Prescrição
+1049|dp|Prescrição
+1050|dp|Prescrição
+1051|dp|Prescrição
+1052|dp|Prescrição
+1053|dp|Perdão judicial
+1054|dp|Homicídio
+1055|dp|Homicídio
+1056|dp|Homicídio
+1057|dp|Feminicídio
+1058|dp|Induzimento, instigação ou auxílio a suicídio
+1059|dp|Lesão corporal
+1060|dp|Lesão corporal
+1061|dp|Crimes contra a honra
+1062|dp|Crimes contra a honra
+1063|dp|Crimes contra a honra
+1064|dp|Crimes contra a honra
+1065|dp|Sequestro e cárcere privado
+1066|dp|Roubo
+1067|dp|Furto
+1068|dp|Furto
+1069|dp|Roubo
+1070|dp|Latrocínio
+1071|dp|Roubo
+1072|dp|Extorsão
+1073|dp|Apropriação indébita
+1074|dp|Estelionato
+1075|dp|Estelionato
+1076|dp|Estupro
+1077|dp|Estupro de vulnerável
+1078|dp|Peculato
+1079|dp|Corrupção passiva
+1080|dp|Corrupção ativa
+1081|dp|Princípio da insignificância
+1082|dp|Falso testemunho

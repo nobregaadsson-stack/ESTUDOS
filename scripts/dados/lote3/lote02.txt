@@ -1,0 +1,90 @@
+90|gerais|Raciocínio lógico — Proposições
+91|gerais|Raciocínio lógico — Proposições
+92|gerais|Matemática — Análise combinatória
+93|gerais|Matemática
+94|gerais|Raciocínio lógico — Proposições
+95|dadm|Administração indireta
+96|dadm|Processo administrativo disciplinar
+97|dadm|Processo administrativo estadual (Goiás)
+98|dadm|Licitação (Lei 14.133/2021)
+99|dadm|Responsabilidade civil do Estado
+100|dadm|Agentes públicos
+101|dc|Competência legislativa
+102|dc|Direitos fundamentais
+103|dc|Poder constituinte
+104|dc|Classificação das constituições
+105|dc|Processo legislativo
+106|dc|Crimes de responsabilidade
+107|dc|Organização do Estado
+108|dp|Crimes contra a liberdade individual
+109|dp|Crimes cibernéticos
+110|dp|Aplicação da lei penal
+111|dp|Súmulas em matéria penal
+112|dp|Crimes contra o patrimônio
+113|dp|Homicídio
+114|dp|Parte especial do Direito Penal
+115|dp|Furto
+116|dp|Efeitos da condenação
+117|dpp|Lei Maria da Penha
+118|dp|Crimes contra a Administração Pública
+119|dpp|Princípios do processo penal
+120|dpp|Princípios do processo penal
+121|dpp|Súmulas vinculantes
+122|dpp|Resposta à acusação
+123|dpp|Competência
+124|dpp|Incidentes processuais
+125|dpp|Habeas corpus
+126|dpp|Inquérito policial
+127|dpp|Inquérito policial
+128|dpp|Ação penal
+129|dp|Crime de tortura
+130|dp|Lei de Drogas
+131|dp|Legislação penal especial
+132|dp|Crimes hediondos
+133|dp|Lei de Execução Penal
+134|dpp|Inquérito policial
+135|dp|Crimes contra a ordem tributária (Lei 8.137/1990)
+136|leg|Lei Henry Borel (Lei 14.344/2022)
+137|dp|Organização criminosa (Lei 12.850/2013)
+138|dp|Lei de Abuso de Autoridade
+139|leg|Código de Defesa do Consumidor
+140|dpp|Cadeia de custódia
+141|dp|Estelionato
+142|dpp|Provas
+143|dpp|Local de crime
+144|dpp|Cadeia de custódia
+145|medlegal|Tanatologia forense
+146|medlegal|Traumatologia forense
+147|medlegal|Sexologia forense
+148|medlegal|Energia elétrica
+149|dp|Lesão corporal
+150|instit|Lei Orgânica da Polícia Civil de Goiás
+151|instit|Regime jurídico dos servidores de Goiás
+152|instit|Lei Orgânica da Polícia Civil de Goiás
+153|instit|Legislação estadual de Goiás
+154|instit|Código de Ética da Polícia Civil de Goiás
+155|gerais|Língua Portuguesa — Discurso indireto
+156|gerais|Língua Portuguesa — Adjetivos
+157|gerais|Língua Portuguesa — Inferência
+158|gerais|Língua Portuguesa — Intensificadores
+159|gerais|Língua Portuguesa — Precisão de informações
+160|gerais|Língua Portuguesa — Reescrita de frases
+161|gerais|Matemática
+162|gerais|Matemática — Porcentagem
+163|gerais|Matemática — Regra de três
+164|gerais|Raciocínio lógico — Sequências
+165|gerais|Matemática — Estatística
+166|gerais|Informática — Internet
+167|gerais|Informática — Redes de computadores
+168|gerais|Informática — Processadores de texto
+169|gerais|Informática — Segurança da informação
+170|gerais|Informática — Segurança da informação
+171|gerais|Informática — Criptografia
+172|gerais|Informática — Software livre e licenças
+173|instit|Estatuto da Polícia Civil de Minas Gerais
+174|instit|Estatuto da Polícia Civil de Minas Gerais
+175|dp|Excludentes de ilicitude
+176|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+177|instit|Lei Orgânica da Polícia Civil de Minas Gerais
+178|dadm|Servidores públicos
+179|dadm|Servidores públicos

@@ -1,0 +1,85 @@
+340|dc|Competência do STF e do STJ
+341|dp|Antecedentes e reincidência
+342|dp|Crimes contra a vida
+343|dp|Crimes contra o patrimônio
+344|dp|Crimes contra a vida
+345|dp|Concurso de pessoas
+346|dp|Concurso de pessoas
+347|dp|Crimes contra a honra
+348|dp|Crimes contra o patrimônio
+349|dp|Estelionato
+350|dp|Crimes contra o patrimônio
+351|dp|Prescrição
+352|dp|Crimes contra a dignidade sexual
+353|dp|Crimes contra a Administração Pública
+354|dp|Homicídio
+355|dpp|Princípios do processo penal
+356|dpp|Arquivamento do inquérito policial
+357|dpp|Inquérito policial
+358|dpp|Acordo de não persecução penal
+359|dpp|Prova testemunhal
+360|dpp|Provas
+361|dpp|Fiança
+362|dpp|Incidente de insanidade mental
+363|dpp|Competência
+364|dpp|Prisão em flagrante
+365|dpp|Busca e apreensão
+366|dpp|Inquérito policial
+367|dpp|Audiência de custódia
+368|dpp|Ação penal
+369|dpp|Sequestro de bens
+370|dpp|Lei Maria da Penha
+371|dp|Crime de tortura
+372|leg|Legislação penal especial
+373|dpp|Lei Maria da Penha
+374|leg|Estatuto do Desarmamento (Lei 10.826/2003)
+375|leg|Código de Trânsito Brasileiro
+376|dp|Lei de Execução Penal
+377|dp|Crimes contra a ordem tributária
+378|dp|Crimes em licitações e contratos
+379|dp|Organização criminosa (Lei 12.850/2013)
+380|dpp|Juizados Especiais Criminais
+381|dp|Lei de Execução Penal
+382|dpp|Prisão temporária
+383|dpp|Infiltração de agentes
+384|dp|Lei de Drogas
+385|dadm|Delegação de competência
+386|dc|Processo legislativo
+387|dadm|Concursos públicos
+388|dadm|Improbidade administrativa
+389|dadm|Responsabilidade do servidor público
+390|dadm|Lei Anticorrupção (Lei 12.846/2013)
+391|dadm|Responsabilidade civil do Estado
+392|dadm|Tribunal de Contas
+393|dadm|Controle jurisdicional da Administração
+394|dadm|Processo administrativo disciplinar
+395|dadm|Regime disciplinar
+396|instit|Lei Orgânica da Polícia Civil do Rio Grande do Norte
+397|instit|Lei Orgânica da Polícia Civil do Rio Grande do Norte
+398|instit|Lei Orgânica da Polícia Civil do Rio Grande do Norte
+399|dadm|Lei de Acesso à Informação (Lei 12.527/2011)
+400|dc|Comissões parlamentares
+401|dadm|Poder de polícia
+402|dtrib|Impostos municipais
+403|dtrib|Fiscalização e lançamento
+404|damb|Competência ambiental
+405|damb|Crimes ambientais
+406|damb|Princípios do Direito Ambiental
+407|damb|Crimes ambientais
+408|damb|Estatuto da Cidade
+409|medlegal|Asfixias mecânicas
+410|medlegal|Balística forense
+411|medlegal|Toxicologia forense
+412|medlegal|Asfixias mecânicas
+413|leg|Estatuto da Criança e do Adolescente (ECA)
+414|dpp|Prova pericial
+415|dpp|Corpo de delito
+416|dpp|Prova confessional
+417|dpp|Prova testemunhal
+418|dpp|Provas ilícitas
+419|crim|História do pensamento criminológico
+420|crim|Vitimologia
+421|crim|Seletividade penal
+422|crim|Criminologia crítica
+423|crim|Instâncias de controle social
+424|gerais|História de Rondônia

@@ -1,0 +1,70 @@
+630|gerais|Informática — Segurança da informação
+631|gerais|Informática — Deep web
+632|gerais|Raciocínio lógico — Problemas
+633|gerais|Raciocínio lógico — Negação de proposições
+634|gerais|Raciocínio lógico — Argumentação
+635|gerais|Raciocínio lógico — Proposições
+636|gerais|Raciocínio lógico — Sequências
+641|gerais|Língua Portuguesa — Pontuação
+645|gerais|Língua Portuguesa — Relações de sentido
+646|gerais|Língua Portuguesa — Regência
+649|gerais|Língua Portuguesa — Concordância e colocação pronominal
+650|gerais|Língua Portuguesa — Ortografia e acentuação
+651|dc|Segurança pública
+652|dadm|Agentes públicos
+653|dc|Segurança pública
+654|instit|Constituição do Estado de São Paulo
+655|dh|Declaração Universal dos Direitos Humanos
+656|dh|Direitos humanos
+657|dh|Estatuto de Roma
+658|dh|Pacto Internacional sobre Direitos Civis e Políticos
+659|dp|Desistência voluntária e arrependimento eficaz
+660|dp|Dolo eventual
+661|dp|Concurso de pessoas
+662|dp|Aborto
+663|dp|Violência psicológica contra a mulher
+664|dpp|Inquérito policial
+665|dpp|Inquérito policial
+666|dpp|Acordo de não persecução penal
+667|dpp|Perempção
+668|dpp|Restituição de coisas apreendidas
+669|dpp|Cadeia de custódia
+670|dpp|Prisão e perseguição
+671|leg|Estatuto da Criança e do Adolescente (ECA)
+672|leg|Código de Trânsito Brasileiro (CTB)
+673|dp|Lei de Drogas
+674|leg|Lei Henry Borel (Lei 14.344/2022)
+675|leg|Legislação extravagante
+676|instit|Estatuto dos Policiais Civis de São Paulo
+677|dadm|Organização administrativa
+678|dadm|Atos administrativos
+679|dadm|Princípio da continuidade do serviço público
+680|dadm|Responsabilidade civil do Estado
+681|crim|Método da Criminologia
+682|crim|Modernidade líquida
+683|crim|Teorias do consenso
+684|crim|Teorias do conflito
+685|crim|Vitimologia
+686|crim|Associação diferencial
+687|crim|Conceito de Criminologia
+688|crim|Criminologia ambiental
+689|crim|Vitimologia
+690|crim|Criminologia
+691|crim|Conceito de Criminologia
+692|crim|Prevenção do delito
+693|crim|Justiça restaurativa
+694|gerais|Língua Portuguesa — Interpretação de texto
+695|gerais|Língua Portuguesa — Função sintática
+700|gerais|Informática — Pesquisa na internet
+701|gerais|Informática — Google Chrome
+702|gerais|Informática — Internet e intranet
+703|gerais|Informática — Linux
+705|gerais|Informática — Protocolos
+706|gerais|Informática — Redes de computadores
+707|gerais|Informática — Malware
+708|gerais|Informática — Computação em nuvem
+709|gerais|Informática — Computação em nuvem
+710|gerais|Informática — Banco de dados
+711|gerais|Informática — Banco de dados
+712|gerais|Informática — Banco de dados
+713|gerais|Informática — API
