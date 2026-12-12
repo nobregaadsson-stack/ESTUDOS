@@ -1,16 +1,17 @@
 // Lex Estudo — esquema relacional completo (todos os módulos previstos).
-// Desenvolvimento: SQLite. Produção: troque o provider para "postgresql"
-// (Supabase/PostgreSQL) e rode `prisma migrate deploy`. Campos "enum" são
-// String para manter compatibilidade entre os dois bancos; os valores válidos
-// estão documentados em src/lib/constants.ts. Campos *Json guardam JSON serializado.
+// Banco: PostgreSQL (produção na Vercel com Neon/Supabase; ver docs/DEPLOY.md).
+// DATABASE_URL = conexão com pooler (usada pelo app); DIRECT_URL = conexão direta (usada pelo prisma db push).
+// Campos "enum" são String; os valores válidos estão documentados em src/lib/constants.ts.
+// Campos *Json guardam JSON serializado.
 
 generator client {
   provider = "prisma-client-js"
 }
 
 datasource db {
-  provider = "sqlite"
-  url      = env("DATABASE_URL")
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
 }
 
 // ───────────────────────── 1-2. Usuários e perfis ─────────────────────────
@@ -925,4 +926,14 @@ model AuditLog {
   createdAt  DateTime @default(now())
 
   @@index([entidade, entidadeId])
+}
+
+// PDFs enviados (editais, biblioteca). Ficam no próprio banco porque a Vercel não tem disco persistente.
+// arquivoUrl dos modelos aponta para cá no formato "db:<id>".
+model Arquivo {
+  id        String   @id @default(cuid())
+  pasta     String
+  tamanho   Int
+  dados     Bytes
+  createdAt DateTime @default(now())
 }

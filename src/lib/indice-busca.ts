@@ -1,56 +1,52 @@
-// Índice de texto completo (SQLite FTS5) sobre Dispositivo.busca, para a pesquisa global continuar
-// rápida com centenas de milhares de dispositivos. É uma tabela virtual "external content": não duplica
-// o texto, e gatilhos a mantêm sincronizada com inserções, alterações e exclusões.
-// Em PostgreSQL, substitua por índice GIN/pg_trgm ou tsvector (ver README).
+// Índice de texto completo (PostgreSQL, GIN sobre to_tsvector) para Dispositivo.busca, para a pesquisa
+// global continuar rápida com centenas de milhares de dispositivos. O campo "busca" já vem normalizado
+// (minúsculas, sem acentos), por isso a configuração 'simple' (sem stemming nem stopwords).
+// O índice se mantém sozinho em inserções e alterações; não há gatilhos.
 import type { PrismaClient } from "@prisma/client";
 
-export const TABELA_FTS = "DispositivoBusca";
+export const INDICE_FTS = "DispositivoBusca_fts_idx";
+const VETOR = `to_tsvector('simple', "busca")`;
 
 export async function criarIndiceBusca(db: PrismaClient, opts: { reconstruir?: boolean } = {}) {
-  await db.$executeRawUnsafe(
-    `CREATE VIRTUAL TABLE IF NOT EXISTS ${TABELA_FTS} USING fts5(busca, content='Dispositivo', content_rowid='rowid', tokenize='unicode61 remove_diacritics 2')`,
-  );
-  await db.$executeRawUnsafe(`CREATE TRIGGER IF NOT EXISTS ${TABELA_FTS}_ai AFTER INSERT ON Dispositivo BEGIN
-    INSERT INTO ${TABELA_FTS}(rowid, busca) VALUES (new.rowid, new.busca); END`);
-  await db.$executeRawUnsafe(`CREATE TRIGGER IF NOT EXISTS ${TABELA_FTS}_ad AFTER DELETE ON Dispositivo BEGIN
-    INSERT INTO ${TABELA_FTS}(${TABELA_FTS}, rowid, busca) VALUES ('delete', old.rowid, old.busca); END`);
-  await db.$executeRawUnsafe(`CREATE TRIGGER IF NOT EXISTS ${TABELA_FTS}_au AFTER UPDATE OF busca ON Dispositivo BEGIN
-    INSERT INTO ${TABELA_FTS}(${TABELA_FTS}, rowid, busca) VALUES ('delete', old.rowid, old.busca);
-    INSERT INTO ${TABELA_FTS}(rowid, busca) VALUES (new.rowid, new.busca); END`);
-  if (opts.reconstruir) await db.$executeRawUnsafe(`INSERT INTO ${TABELA_FTS}(${TABELA_FTS}) VALUES ('rebuild')`);
+  await db.$executeRawUnsafe(`CREATE INDEX IF NOT EXISTS "${INDICE_FTS}" ON "Dispositivo" USING GIN (${VETOR})`);
+  if (opts.reconstruir) await db.$executeRawUnsafe(`REINDEX INDEX "${INDICE_FTS}"`);
+  disponivel = true;
 }
 
-// O Prisma não conhece tabelas virtuais: "prisma db push" tentaria apagá-las. Por isso o script
+// O Prisma não conhece índices de expressão: "prisma db push" tentaria apagá-lo. Por isso o script
 // db:push remove o índice antes e o recria depois (ver package.json).
 export async function removerIndiceBusca(db: PrismaClient) {
-  for (const s of ["ai", "ad", "au"]) await db.$executeRawUnsafe(`DROP TRIGGER IF EXISTS ${TABELA_FTS}_${s}`);
-  await db.$executeRawUnsafe(`DROP TABLE IF EXISTS ${TABELA_FTS}`);
+  await db.$executeRawUnsafe(`DROP INDEX IF EXISTS "${INDICE_FTS}"`);
+  disponivel = false;
 }
 
 let disponivel: boolean | null = null;
 
-// Ids dos dispositivos que contêm algum dos termos (prefixo), mais relevantes primeiro (bm25).
+async function indiceExiste(db: PrismaClient) {
+  if (disponivel === null) {
+    const r = await db.$queryRawUnsafe<{ n: bigint }[]>(`SELECT count(*) AS n FROM pg_indexes WHERE indexname = $1`, INDICE_FTS);
+    disponivel = Number(r[0]?.n ?? 0) > 0;
+  }
+  return disponivel;
+}
+
+// Ids dos dispositivos que contêm algum dos termos (prefixo), mais relevantes primeiro.
 // Retorna null se o índice não existir (o chamador usa a busca simples).
 export async function idsPorTexto(db: PrismaClient, termos: string[], limite = 200): Promise<string[] | null> {
-  if (disponivel === false) return null;
-  const tokens = termos
-    .flatMap((t) => t.split(/\s+/))
-    .map((t) => t.replace(/[^\p{L}\p{N}]/gu, ""))
-    .filter((t) => t.length >= 2)
-    .slice(0, 12);
+  if (!(await indiceExiste(db))) return null;
+  const limpa = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+  const tokens = [...new Set(termos.flatMap((t) => t.split(/\s+/)).map(limpa).filter((t) => t.length >= 2))].slice(0, 12);
   if (!tokens.length) return [];
-  const frases = termos.filter((t) => /\s/.test(t)).map((t) => `"${t.replace(/[^\p{L}\p{N} ]/gu, "").trim()}"`);
-  const match = [...frases, ...tokens.map((t) => `${t}*`)].join(" OR ");
-  try {
-    const rows = await db.$queryRawUnsafe<{ id: string }[]>(
-      `SELECT d.id AS id FROM ${TABELA_FTS} f JOIN Dispositivo d ON d.rowid = f.rowid
-       WHERE ${TABELA_FTS} MATCH ? AND d.revogado = 0 ORDER BY bm25(${TABELA_FTS}) LIMIT ?`,
-      match, limite,
-    );
-    disponivel = true;
-    return rows.map((r) => r.id);
-  } catch (e) {
-    if (/no such table/i.test((e as Error).message)) { disponivel = false; return null; }
-    throw e;
-  }
+  const frases = termos.filter((t) => /\s/.test(t))
+    .map((t) => t.split(/\s+/).map(limpa).filter(Boolean))
+    .filter((ws) => ws.length > 1)
+    .map((ws) => `(${ws.join(" <-> ")})`);
+  const consulta = [...frases, ...tokens.map((t) => `${t}:*`)].join(" | ");
+  const rows = await db.$queryRawUnsafe<{ id: string }[]>(
+    `SELECT id FROM "Dispositivo", to_tsquery('simple', $1) q
+     WHERE ${VETOR} @@ q AND "revogado" = false
+     ORDER BY ts_rank(${VETOR}, q) DESC LIMIT $2`,
+    consulta, limite,
+  );
+  return rows.map((r) => r.id);
 }

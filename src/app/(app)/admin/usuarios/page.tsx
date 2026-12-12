@@ -8,7 +8,7 @@ import { alterarPapel, alternarAtivo } from "@/app/actions/admin";
 export default async function Page({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   const me = await requireRole("ADMIN");
   const sp = await searchParams;
-  const us = await prisma.user.findMany({ where: sp.q ? { OR: [{ email: { contains: sp.q } }, { name: { contains: sp.q } }, { nickname: { contains: sp.q } }] } : {}, orderBy: { createdAt: "desc" }, take: 200, include: { _count: { select: { respostas: true } } } });
+  const us = await prisma.user.findMany({ where: sp.q ? { OR: [{ email: { contains: sp.q, mode: "insensitive" } }, { name: { contains: sp.q, mode: "insensitive" } }, { nickname: { contains: sp.q, mode: "insensitive" } }] } : {}, orderBy: { createdAt: "desc" }, take: 200, include: { _count: { select: { respostas: true } } } });
   return (
     <div className="space-y-4">
       <PageHeader title="Usuários e permissões" />

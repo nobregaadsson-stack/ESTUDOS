@@ -4,7 +4,7 @@
   "description": "",
   "scripts": {
     "dev": "next dev -p 3000",
-    "build": "next build",
+    "build": "prisma generate && next build",
     "start": "next start -p 3000",
     "db:push": "tsx scripts/indexar-busca.ts --remover && prisma db push && tsx scripts/indexar-busca.ts",
     "db:seed": "tsx prisma/seed.ts",
@@ -12,7 +12,9 @@
     "typecheck": "tsc --noEmit",
     "leis:importar": "tsx scripts/importar-leis.ts",
     "leis:testar": "tsx scripts/testar-conversao.ts",
-    "busca:indexar": "tsx scripts/indexar-busca.ts"
+    "busca:indexar": "tsx scripts/indexar-busca.ts",
+    "postinstall": "prisma generate",
+    "db:migrar-sqlite": "tsx scripts/migrar-sqlite-postgres.ts"
   },
   "keywords": [],
   "author": "",

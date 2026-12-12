@@ -46,7 +46,7 @@ export async function buscarGlobal(q: string, opts: { categoria?: string; userId
 
   if (!cat || cat === "lei") {
     const incluir = { diploma: { select: { slug: true, apelido: true, nome: true, destaque: true, revogada: true } } } as const;
-    // Com o índice FTS5 (acervo grande), busca por relevância; sem ele, varredura simples.
+    // Com o índice de texto completo (acervo grande), busca por relevância; sem ele, varredura simples.
     const ids = await idsPorTexto(prisma, chaves, lim * 3);
     const ds = ids === null
       ? await prisma.dispositivo.findMany({ where: { revogado: false, OR: [...OR, ...(numArt ? [{ tipo: "ARTIGO", numeroArtigo: Number(numArt) }] : [])] }, take: lim * 2, include: incluir })

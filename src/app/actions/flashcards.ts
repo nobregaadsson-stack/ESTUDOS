@@ -52,7 +52,7 @@ export async function criarCartao(fd: FormData) {
 export async function cartaoDaTabela(itemId: string) {
   const user = await requireUser();
   const t = await prisma.tabelaItem.findUniqueOrThrow({ where: { id: itemId } });
-  const ex = await prisma.flashcard.findFirst({ where: { ownerId: user.id, frente: { contains: t.assunto } } });
+  const ex = await prisma.flashcard.findFirst({ where: { ownerId: user.id, frente: { contains: t.assunto, mode: "insensitive" } } });
   if (ex) return { ok: true, existente: true };
   let deck = await prisma.deck.findFirst({ where: { ownerId: user.id, nome: "Minhas tabelas" } });
   deck ??= await prisma.deck.create({ data: { nome: "Minhas tabelas", ownerId: user.id, descricao: "Cartões gerados a partir das aba Prazos e Números" } });

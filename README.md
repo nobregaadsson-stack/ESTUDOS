@@ -12,7 +12,8 @@ Plataforma de estudo para concursos públicos (carreiras jurídicas, policiais, 
 ```bash
 npm install
 cp .env.example .env        # ajuste os valores
-npm run db:push             # cria o banco SQLite (prisma/dev.db)
+npx prisma dev --name lex-teste --detach   # PostgreSQL local de teste (ou use a URL de um Neon/Supabase)
+npm run db:push             # cria as tabelas no PostgreSQL
 npm run db:seed             # carrega leis, questões inéditas, súmulas, flashcards e contas de teste
 npm run dev                 # http://localhost:3000
 ```
@@ -42,8 +43,10 @@ Troque essas senhas (ou defina as variáveis antes do seed) em qualquer ambiente
 
 | Variável | Uso |
 |---|---|
-| `DATABASE_URL` | Banco de dados (SQLite por padrão: `file:./dev.db`) |
-| `UPLOAD_DIR` | Pasta dos PDFs enviados (biblioteca e editais). Padrão `./uploads` |
+| `DATABASE_URL` | PostgreSQL usado pelo app (na Vercel, a URL com pooler) |
+| `DIRECT_URL` | PostgreSQL sem pooler, usado por `db:push` e pelos scripts |
+| `APP_URL` | Endereço público do site, usado nos links de recuperação de senha |
+| `UPLOAD_DIR` | Pasta de PDFs antigos gravados em disco. Uploads novos ficam no banco (tabela `Arquivo`) |
 
 A recuperação de senha registra o link no console do servidor (não há envio de e-mail configurado). Para produção, integre um provedor de e-mail em `src/app/actions/auth.ts` (`solicitarRecuperacao`).
 
@@ -116,13 +119,11 @@ Admin → Questões → Importar em lote aceita JSON ou CSV (`;`). Questões com
    "assertiva": "…", "gabarito": "E", "trecho": "…", "comentario": "…", "dificuldade": 2, "temas": ["Furto"] }]
 ```
 
-## Migração para PostgreSQL / Supabase
+## Publicação (Vercel + PostgreSQL)
 
-1. Em `prisma/schema.prisma`, troque `provider = "sqlite"` por `provider = "postgresql"`.
-2. Defina `DATABASE_URL` com a string de conexão (no Supabase, use a conexão direta ou o pooler em modo sessão para migrações).
-3. Rode `npx prisma migrate dev --name inicial` (ou `npx prisma db push`) e `npm run db:seed`.
+Passo a passo em [docs/DEPLOY.md](docs/DEPLOY.md), incluindo a cópia dos dados do antigo banco SQLite (`npm run db:migrar-sqlite`).
 
-Enums são armazenados como texto e estruturas como JSON em colunas `String`, por isso o esquema é portável sem alterações. As buscas usam colunas `busca` já normalizadas (minúsculas e sem acento); no PostgreSQL é possível trocar por índices `pg_trgm` ou busca textual completa.
+Enums são armazenados como texto e estruturas como JSON em colunas `String`. As buscas usam colunas `busca` já normalizadas (minúsculas e sem acento); a pesquisa global usa um índice GIN de texto completo (`src/lib/indice-busca.ts`), que o `npm run db:push` remove e recria (o Prisma não o conhece). **Não rode `npx prisma db push` direto**: use `npm run db:push`.
 
 ## Conteúdo, licenças e limites
 

@@ -99,10 +99,6 @@ async function versaoPendente(d: Dip, raw: string, nodes: ParsedNode[], m: MetaN
 
 async function main() {
   const t0 = Date.now();
-  if (!SIMULAR) {
-    await prisma.$queryRawUnsafe("PRAGMA journal_mode=WAL");
-    await prisma.$executeRawUnsafe("PRAGMA synchronous=NORMAL");
-  }
   const disciplinas = new Map((await prisma.disciplina.findMany()).map((x) => [x.slug, x.id]));
   if (!disciplinas.has("leg")) throw new Error('Disciplina "leg" (Legislação Especial) ausente: rode o seed antes.');
   const existentes = await prisma.diploma.findMany({ select: { id: true, slug: true, numero: true, tipo: true, urn: true, origem: true, _count: { select: { dispositivos: true } } } });

@@ -11,7 +11,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ q
   const { q } = await searchParams;
   const ref = q ? interpretarReferencia(q) : null;
   const filtro: Prisma.DiplomaWhereInput = q
-    ? (ref ? { OR: [{ numero: { startsWith: `${ref.numero}/` } }, { numero: { contains: Number(ref.numero).toLocaleString("pt-BR") + "/" } }] } : { OR: [{ nome: { contains: q } }, { apelido: { contains: q } }, { ementa: { contains: q } }, { slug: q }] })
+    ? (ref ? { OR: [{ numero: { startsWith: `${ref.numero}/` } }, { numero: { contains: Number(ref.numero).toLocaleString("pt-BR") + "/" } }] } : { OR: [{ nome: { contains: q, mode: "insensitive" as const } }, { apelido: { contains: q, mode: "insensitive" as const } }, { ementa: { contains: q, mode: "insensitive" as const } }, { slug: q }] })
     : { OR: [{ destaque: true }, { versoes: { some: { status: "PENDENTE" } } }] };
   const [dips, disciplinas, totalAcervo] = await Promise.all([
     prisma.diploma.findMany({ where: filtro, take: 100, include: { disciplina: true, versoes: { select: { status: true, numero: true } }, _count: { select: { dispositivos: true } } }, orderBy: [{ disciplinaId: "asc" }, { ordem: "asc" }, { ano: "desc" }] }),

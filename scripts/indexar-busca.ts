@@ -1,4 +1,4 @@
-// Cria (ou reconstrói) o índice FTS5 da pesquisa global. Uso: npm run busca:indexar [-- --remover]
+// Cria (ou reconstrói) o índice de texto completo da pesquisa global. Uso: npm run busca:indexar [-- --remover]
 import { PrismaClient } from "@prisma/client";
 import { criarIndiceBusca, removerIndiceBusca } from "../src/lib/indice-busca";
 const p = new PrismaClient();

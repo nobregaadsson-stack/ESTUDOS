@@ -71,7 +71,7 @@ export async function buscarAcervo(f: FiltroAcervo, porPagina = 30) {
   if (q) {
     const ref = interpretarReferencia(q);
     if (ref) and.push(whereReferencia(ref));
-    else for (const palavra of q.split(/\s+/).filter((p) => p.length > 2).slice(0, 6)) and.push({ OR: [{ ementa: { contains: palavra } }, { nome: { contains: palavra } }, { apelido: { contains: palavra } }] });
+    else for (const palavra of q.split(/\s+/).filter((p) => p.length > 2).slice(0, 6)) and.push({ OR: [{ ementa: { contains: palavra, mode: "insensitive" } }, { nome: { contains: palavra, mode: "insensitive" } }, { apelido: { contains: palavra, mode: "insensitive" } }] });
   }
   const where: Prisma.DiplomaWhereInput = { AND: and };
   const pagina = Math.max(1, f.pagina ?? 1);
