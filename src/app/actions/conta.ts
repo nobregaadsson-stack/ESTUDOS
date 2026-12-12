@@ -22,7 +22,7 @@ export async function salvarPerfil(_: FormState, fd: FormData): Promise<FormStat
     data: {
       name, nickname: nickRaw || null, theme, showInRanking: fd.get("showInRanking") === "on",
       highlightJson: fd.get("resetCores") === "on" ? "{}" : JSON.stringify(hl),
-      metaQuestoesDia: int("metaQuestoesDia", 1, 1000, 30), metaMinutosDia: int("metaMinutosDia", 10, 1440, 120), metaArtigosDia: int("metaArtigosDia", 1, 500, 20),
+      metaQuestoesDia: int("metaQuestoesDia", 1, 1000, 30), metaMinutosDia: int("metaMinutosDia", 0, 1440, 120), metaArtigosDia: int("metaArtigosDia", 1, 500, 20),
     },
   });
   revalidatePath("/", "layout");

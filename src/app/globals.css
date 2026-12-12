@@ -222,6 +222,10 @@ html[data-side="mini"] { --side-w: 76px; }
 @keyframes ganso-balanca { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
 @keyframes ganso-gira { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .ganso-obj, .ganso-corpo { animation: none !important; } }
+/* Indicador de sessão ativa do cronômetro */
+.cron-ativo { animation: cron-pulso 1.6s ease-out infinite; }
+@keyframes cron-pulso { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--good) 55%, transparent); } 100% { box-shadow: 0 0 0 8px transparent; } }
+@media (prefers-reduced-motion: reduce) { .cron-ativo { animation: none; } }
 .page-enter { animation: page-in var(--d-base) var(--ease-out) both; }
 .stagger > * { animation: rise-in 500ms var(--ease-out) both; }
 .stagger > *:nth-child(2) { animation-delay: 40ms; } .stagger > *:nth-child(3) { animation-delay: 80ms; }

@@ -9,7 +9,7 @@ para o Postgres uma única vez, do seu computador.
 Escolha a região **São Paulo** (AWS `sa-east-1`), a mesma das funções da Vercel (`gru1`, definida em
 `vercel.json`). Banco e app longe um do outro deixam cada página bem mais lenta.
 
-O banco completo ocupa cerca de **TAMANHO_PG** no Postgres, acima do limite gratuito de Neon e Supabase
+O banco completo ocupa cerca de **640 MB** no Postgres, acima do limite gratuito de Neon e Supabase
 (0,5 GB). É preciso um plano pago (Neon Launch ou Supabase Pro).
 
 Anote duas URLs de conexão:
@@ -17,7 +17,7 @@ Anote duas URLs de conexão:
 | Variável | Neon | Supabase |
 |---|---|---|
 | `DATABASE_URL` (app, com pooler) | URL com `-pooler` no host, acrescida de `&pgbouncer=true` | "Transaction pooler" (porta 6543), acrescida de `?pgbouncer=true` |
-| `DIRECT_URL` (scripts) | URL sem `-pooler` | "Direct connection" (porta 5432) |
+| `DIRECT_URL` (scripts) | URL sem `-pooler` | "Session pooler" (porta 5432; a "Direct connection" só funciona em redes IPv6) |
 
 ## 2. Copiar os dados do SQLite para o Postgres (no seu computador)
 
@@ -44,6 +44,12 @@ leis, histórico…) e cria o índice de busca. Ele recusa rodar se o banco de d
 3. Clique em **Deploy**. O build roda `prisma generate && next build`; não mexe no banco.
 
 Cada `git push` na `main` publica uma nova versão; outras branches geram versões de prévia.
+
+## Atualizações que mudam o banco
+
+Quando uma versão nova traz tabelas ou colunas (como o cronômetro de estudos), aplique o esquema no
+banco de produção **antes** de enviar a `main`, com `DATABASE_URL` e `DIRECT_URL` apontando para ele:
+`npm run db:push`.
 
 ## Cuidados
 

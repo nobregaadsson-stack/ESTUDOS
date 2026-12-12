@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { Check, ChevronsRight, Ellipsis, Undo2 } from "lucide-react";
 import { MenuDetalhes } from "@/components/menu-detalhes";
+import { BotaoCronometrar } from "@/components/cronometro/botao-cronometrar";
+import { ATIVIDADE_DO_CRONOGRAMA } from "@/lib/cronometro";
 import { fmtData } from "@/lib/dates";
 import { TIPOS_ATIVIDADE, STATUS_ATIVIDADE, linkAtividade } from "@/lib/constants";
 import { AtividadeTile } from "@/components/icons";
@@ -39,6 +41,7 @@ export function AtividadeLinha({ a, hoje, movidaPara, mostrarDisciplina = false 
       <span className={`badge ${s.cls}`}>{s.label}</span>
       {!repro && (
         <div className="flex items-center gap-1">
+          {!feita && <BotaoCronometrar dados={{ atividadeId: a.id, disciplinaId: a.disciplinaId, atividade: ATIVIDADE_DO_CRONOGRAMA[a.tipo] ?? null, assunto: a.titulo }} />}
           {!feita && <form action={definirStatusAtividade}>{oculto("id", a.id)}{oculto("status", "CONCLUIDA")}<button className="btn btn-sm" title="Marcar como concluída" aria-label="Marcar como concluída"><Check size={14} strokeWidth={2.5} /></button></form>}
           {feita && <form action={definirStatusAtividade}>{oculto("id", a.id)}{oculto("status", "PENDENTE")}<button className="btn btn-sm btn-ghost" title="Desfazer conclusão" aria-label="Desfazer conclusão"><Undo2 size={14} /></button></form>}
           {!feita && <form action={adiarAtividade}>{oculto("id", a.id)}{oculto("dias", 1)}<button className="btn btn-sm btn-ghost" title="Adiar para amanhã" aria-label="Adiar para amanhã"><ChevronsRight size={14} />1d</button></form>}

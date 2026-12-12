@@ -185,19 +185,3 @@ export async function excluirAtividade(fd: FormData) {
   await audit(user.id, "EXCLUIR", "Atividade", a.id, { titulo: a.titulo });
   atualizar(a.cronogramaId);
 }
-
-/** Tempo medido pelo cronômetro: soma nos minutos estudados do dia e marca a atividade como em andamento. */
-export async function registrarTempoEstudo(minutos: number, atividadeId?: string | null) {
-  const user = await requireUser();
-  const min = Math.min(600, Math.max(0, Math.round(minutos)));
-  if (min < 1) return;
-  const dia = diaKey();
-  await prisma.estatisticaDiaria.upsert({ where: { userId_dia: { userId: user.id, dia } }, create: { userId: user.id, dia, minutos: min }, update: { minutos: { increment: min } } });
-  if (atividadeId) {
-    const a = await prisma.atividade.findFirst({ where: { id: atividadeId, cronograma: { userId: user.id } } });
-    if (a && a.status === "PENDENTE") await prisma.atividade.update({ where: { id: a.id }, data: { status: "EM_ANDAMENTO" } });
-    if (a) atualizar(a.cronogramaId);
-  }
-  revalidatePath("/cronogramas");
-  revalidatePath("/estatisticas");
-}

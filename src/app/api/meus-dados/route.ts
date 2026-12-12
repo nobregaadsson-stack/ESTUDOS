@@ -29,8 +29,12 @@ export async function GET() {
     prisma.comentario.findMany({ where: { userId: id } }),
     prisma.iaInteracao.findMany({ where: { userId: id } }),
   ]);
+  const [sessoesEstudo, metaEstudo] = await Promise.all([
+    prisma.sessaoEstudo.findMany({ where: { userId: id } }).catch(() => []),
+    prisma.metaEstudo.findUnique({ where: { userId: id } }).catch(() => null),
+  ]);
   const { passwordHash: _omit, ...conta } = u;
   void _omit;
-  const dados = { exportadoEm: new Date().toISOString(), conta, perfil, respostas, leituras, revisoes, cadernos, favoritos, anotacoes, destaques, cardStates, reviewLogs, flashcards, cronogramas, simulados, participacoes, conquistas, estatisticas, notificacoes, materiais, pastas, comentarios, interacoesIA: ia };
+  const dados = { exportadoEm: new Date().toISOString(), conta, perfil, respostas, leituras, revisoes, cadernos, favoritos, anotacoes, destaques, cardStates, reviewLogs, flashcards, cronogramas, simulados, participacoes, conquistas, estatisticas, notificacoes, materiais, pastas, comentarios, interacoesIA: ia, sessoesEstudo, metaEstudo };
   return new Response(JSON.stringify(dados, null, 2), { headers: { "Content-Type": "application/json; charset=utf-8", "Content-Disposition": `attachment; filename="meus-dados-concursos.json"`, "Cache-Control": "no-store" } });
 }

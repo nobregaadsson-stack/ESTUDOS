@@ -30,7 +30,7 @@ export function PerfilForm({ p }: { p: P }) {
       <div />
       <label className="space-y-1"><span className="label">Meta de questões por dia</span><input type="number" name="metaQuestoesDia" className="input" defaultValue={p.metaQuestoesDia} min={1} /></label>
       <label className="space-y-1"><span className="label">Meta de artigos por dia</span><input type="number" name="metaArtigosDia" className="input" defaultValue={p.metaArtigosDia} min={1} /></label>
-      <label className="space-y-1"><span className="label">Meta de minutos por dia</span><input type="number" name="metaMinutosDia" className="input" defaultValue={p.metaMinutosDia} min={10} /></label>
+      <label className="space-y-1"><span className="label">Meta de minutos por dia (0 = sem meta)</span><input type="number" name="metaMinutosDia" className="input" defaultValue={p.metaMinutosDia} min={0} /></label>
       <fieldset className="space-y-2 md:col-span-2"><legend className="label">Cores dos destaques na lei</legend>
         <div className="grid gap-2 sm:grid-cols-2">{CORES.map(([k, l, def]) => (
           <label key={k} className="flex items-center gap-2 text-sm"><input type="color" name={k} defaultValue={p.hl[k] ?? def} className="h-8 w-12 rounded border" /> {l}</label>

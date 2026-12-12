@@ -64,6 +64,8 @@ model User {
   auditLogs       AuditLog[]
   editais         Edital[]
   iaInteracoes    IaInteracao[]
+  sessoesEstudo   SessaoEstudo[]
+  metaEstudo      MetaEstudo?
 }
 
 model Session {
@@ -202,6 +204,7 @@ model Disciplina {
   editais        EditalDisciplina[]
   materiais      Material[]
   desafios       Desafio[]
+  sessoesEstudo  SessaoEstudo[]
 }
 
 model Diploma {
@@ -936,4 +939,40 @@ model Arquivo {
   tamanho   Int
   dados     Bytes
   createdAt DateTime @default(now())
+}
+
+// ───────────────────────── Cronômetro de estudos ─────────────────────────
+
+model SessaoEstudo {
+  id            String      @id @default(cuid())
+  userId        String
+  user          User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  // Igual a userId enquanto a sessão está aberta; nulo depois de salva. O índice único impede
+  // dois cronômetros simultâneos do mesmo usuário, mesmo em abas ou aparelhos diferentes.
+  ativaKey      String?     @unique
+  status        String      @default("EM_ANDAMENTO") // EM_ANDAMENTO | PAUSADO | FINALIZADO | SALVA
+  disciplinaId  String?
+  disciplina    Disciplina? @relation(fields: [disciplinaId], references: [id], onDelete: SetNull)
+  assunto       String?
+  atividade     String? // categoria (ver src/lib/cronometro.ts)
+  observacao    String?
+  atividadeId   String? // atividade do cronograma que originou a sessão
+  iniciadaEm    DateTime    @default(now())
+  finalizadaEm  DateTime?
+  pausasJson    String      @default("[]") // [{ "de": ms, "ate": ms | null }]
+  totalSeg      Int         @default(0)
+  pausadoSeg    Int         @default(0)
+  liquidoSeg    Int         @default(0)
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+
+  @@index([userId, status, iniciadaEm])
+}
+
+// Metas semanal e mensal em minutos (0 = sem meta). A meta diária é User.metaMinutosDia.
+model MetaEstudo {
+  userId        String @id
+  user          User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  semanaMin     Int    @default(0)
+  mesMin        Int    @default(0)
 }

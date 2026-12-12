@@ -4,6 +4,7 @@ import { prisma } from "@/lib/db";
 import { addDias, diaKey, fmtMin, inicioDoDia, inicioSemana, fmtData } from "@/lib/dates";
 import { evolucao, recomendacoes } from "@/lib/stats";
 import { sequenciaDias } from "@/lib/estudo";
+import { tempoLiquido } from "@/lib/cronometro-server";
 import { Progress, Section, Stat, pct } from "@/components/ui";
 import { Flame, Play, ListChecks, BookOpenText, Clock3, Target, Layers, RotateCcw, AlertTriangle, Lightbulb, ArrowRight, NotebookPen, CalendarDays, ChartLine, Timer, ScrollText, type LucideIcon } from "lucide-react";
 import { QuestoesPorDia } from "@/components/charts";
@@ -33,11 +34,14 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   const concluidasCron = cron ? await prisma.atividade.count({ where: { cronogramaId: cron.id, status: "CONCLUIDA" } }) : 0;
   const semana = await prisma.estatisticaDiaria.aggregate({ where: { userId: user.id, dia: { gte: diaKey(inicioSemana()) } }, _sum: { questoes: true, acertos: true, minutos: true } });
 
-  const qHoje = stHoje?.questoes ?? 0, minHoje = stHoje?.minutos ?? 0, artHoje = stHoje?.artigos ?? 0;
+  // Tempo de estudo = tempo líquido do cronômetro (mesma conta das metas e do histórico).
+  const tempo = await tempoLiquido(user.id).catch(() => ({ hoje: 0 }));
+  const metaMin = user.metaMinutosDia; // 0 = sem meta de tempo
+  const qHoje = stHoje?.questoes ?? 0, minHoje = tempo.hoje / 60, artHoje = stHoje?.artigos ?? 0;
   const metaQ = atividades.filter((a) => a.tipo === "QUESTOES").reduce((s, a) => s + a.meta, 0) || user.metaQuestoesDia;
   const metaA = atividades.filter((a) => a.tipo === "LEITURA").reduce((s, a) => s + a.meta, 0) || user.metaArtigosDia;
   const cumprimento = atividades.length ? atividades.filter((a) => a.status === "CONCLUIDA").length / atividades.length
-    : (Math.min(1, qHoje / metaQ) + Math.min(1, minHoje / user.metaMinutosDia) + Math.min(1, artHoje / metaA)) / 3;
+    : (Math.min(1, qHoje / metaQ) + Math.min(1, artHoje / metaA) + (metaMin ? Math.min(1, minHoje / metaMin) : 0)) / (metaMin ? 3 : 2);
   const tq = totais._sum.questoes ?? 0, ta = totais._sum.acertos ?? 0;
 
   const nome = user.nickname ?? user.name.split(" ")[0];
@@ -45,7 +49,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   const atalhos: [string, string, LucideIcon][] = [
     ["/questoes?modo=nao-respondidas", "Questões inéditas", ListChecks], ["/flashcards/revisar", "Revisar flashcards", Layers],
     ["/simulados/novo", "Novo simulado", Timer], [cron ? `/cronogramas/${cron.id}` : "/cronogramas", "Meu cronograma", CalendarDays],
-    ["/cadernos", "Meus cadernos", NotebookPen], ["/estatisticas", "Estatísticas", ChartLine],
+    ["/cronometro", "Cronômetro", Clock3], ["/cadernos", "Meus cadernos", NotebookPen], ["/estatisticas", "Estatísticas", ChartLine],
   ];
 
   return (
@@ -87,7 +91,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
         <div className="stagger grid grid-cols-2 gap-3 md:grid-cols-4">
           <Stat icon={<ListChecks size={15} />} label="Meta de questões" value={`${qHoje}/${metaQ}`} hint={<Progress value={qHoje} max={metaQ} />} />
           <Stat icon={<ScrollText size={15} />} label="Artigos previstos" value={`${artHoje}/${metaA}`} hint={<Progress value={artHoje} max={metaA} tone="var(--series-1)" />} />
-          <Stat icon={<Clock3 size={15} />} label="Tempo de estudo hoje" value={fmtMin(minHoje)} hint={<Progress value={minHoje} max={user.metaMinutosDia} tone="var(--series-3)" />} />
+          <Stat icon={<Clock3 size={15} />} label="Tempo de estudo hoje" value={fmtMin(minHoje)} hint={metaMin ? <Progress value={minHoje} max={metaMin} tone="var(--series-3)" /> : <Link href="/cronometro" className="link">Definir meta</Link>} />
           <Stat icon={<Target size={15} />} label="Cumprimento das metas" value={pct(cumprimento)} hint={<Progress value={cumprimento * 100} tone="var(--good)" />} />
         </div>
         <div className="stagger grid gap-3 sm:grid-cols-3">

@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import {
   House, BookOpenText, ScrollText, ScanSearch, Hash, ListChecks, Timer, Layers, Trophy, Gavel, GraduationCap,
   CalendarDays, ChartLine, Medal, Landmark, Settings, ShieldCheck, ChevronDown, PanelLeftClose, PanelLeftOpen,
-  Menu, X, Search, Sun, Moon, Bell, LogOut, UserRound, type LucideIcon,
+  Menu, X, Search, Sun, Moon, Bell, LogOut, UserRound, Clock, type LucideIcon,
 } from "lucide-react";
 
 type Item = { href: string; label: string; icon: LucideIcon; staff?: boolean; admin?: boolean };
@@ -30,6 +30,7 @@ const GRUPOS: Grupo[] = [
     { href: "/doutrina", label: "Doutrina", icon: GraduationCap },
   ] },
   { id: "plano", titulo: "Planejamento", icon: CalendarDays, itens: [
+    { href: "/cronometro", label: "Cronômetro", icon: Clock },
     { href: "/cronogramas", label: "Cronogramas", icon: CalendarDays },
     { href: "/estatisticas", label: "Estatísticas", icon: ChartLine },
     { href: "/ranking", label: "Ranking", icon: Medal },
