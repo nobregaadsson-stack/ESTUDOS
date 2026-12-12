@@ -41,12 +41,23 @@ export async function idsPorTexto(db: PrismaClient, termos: string[], limite = 2
     .map((t) => t.split(/\s+/).map(limpa).filter(Boolean))
     .filter((ws) => ws.length > 1)
     .map((ws) => `(${ws.join(" <-> ")})`);
-  const consulta = [...frases, ...tokens.map((t) => `${t}:*`)].join(" | ");
-  const rows = await db.$queryRawUnsafe<{ id: string }[]>(
-    `SELECT id FROM "Dispositivo", to_tsquery('simple', $1) q
-     WHERE ${VETOR} @@ q AND "revogado" = false
-     ORDER BY ts_rank(${VETOR}, q) DESC LIMIT $2`,
-    consulta, limite,
+  const tokensQ = tokens.map((t) => `${t}:*`);
+  const e = frases.length ? frases : [];
+  // 1) Linhas com TODAS as palavras: poucas e relevantes, então vale ranquear (ts_rank recalcula o texto de cada
+  //    linha, caro em conjuntos grandes; por isso o conjunto ranqueado é limitado).
+  const todas = [...e, ...tokensQ].join(" & ");
+  const primeiras = await db.$queryRawUnsafe<{ id: string }[]>(
+    `WITH c AS (SELECT d.id, d."busca" FROM "Dispositivo" d WHERE to_tsvector('simple', d."busca") @@ to_tsquery('simple', $1) AND d."revogado" = false LIMIT 3000)
+     SELECT c.id FROM c ORDER BY ts_rank(to_tsvector('simple', c."busca"), to_tsquery('simple', $1)) DESC LIMIT $2`,
+    todas, limite,
   );
-  return rows.map((r) => r.id);
+  const ids = primeiras.map((r) => r.id);
+  if (ids.length >= limite || tokens.length < 2) return ids;
+  // 2) Completa com linhas que têm QUALQUER palavra, sem ranquear (rápido; o chamador pontua depois).
+  const qualquer = [...e, ...tokensQ].join(" | ");
+  const resto = await db.$queryRawUnsafe<{ id: string }[]>(
+    `SELECT id FROM "Dispositivo" WHERE ${VETOR} @@ to_tsquery('simple', $1) AND "revogado" = false LIMIT $2`,
+    qualquer, limite,
+  );
+  return [...new Set([...ids, ...resto.map((r) => r.id)])].slice(0, limite);
 }
