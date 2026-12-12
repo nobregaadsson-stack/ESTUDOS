@@ -5,8 +5,12 @@ import { fmtData } from "@/lib/dates";
 import { TIPOS_DESAFIO, atualizarParticipacao } from "@/lib/desafios";
 import { PageHeader, Section, Progress } from "@/components/ui";
 import { participar, abandonar, criarDesafio } from "@/app/actions/desafios";
+import { GansoArte, type TemaGanso } from "@/components/ganso-arte";
 
 export const metadata = { title: "Desafios" };
+
+const GANSO_DESAFIO: Record<string, TemaGanso> = { DIAS_CONSECUTIVOS: "fogo", QUESTOES_DIARIAS: "alvo", ARTIGOS_DIARIOS: "leitura", QUESTOES_TOTAL: "trofeu", REVISAO: "revisao" };
+const GANSO_CONQUISTA: Record<string, TemaGanso> = { Q100: "alvo", Q1000: "trofeu", D7: "fogo", D30: "foguete", ACC90: "medalha", EXT: "formatura", LEI50: "leitura", DESAFIO: "festa" };
 
 export default async function Page() {
   const u = await requireUser();
@@ -33,12 +37,15 @@ export default async function Page() {
             const t = TIPOS_DESAFIO[p.desafio.tipo];
             const prog = progs.get(p.id) ?? 0;
             return (
-              <div key={p.id} className="card space-y-2">
+              <div key={p.id} className="card flex items-center gap-4">
+                <GansoArte tema={GANSO_DESAFIO[p.desafio.tipo] ?? "alvo"} size={88} />
+                <div className="min-w-0 flex-1 space-y-2">
                 <div className="flex justify-between gap-2"><span className="font-semibold">{p.desafio.titulo}</span><span className="text-xs muted">até {fmtData(p.fim)}</span></div>
                 <Progress value={prog} max={p.desafio.meta} />
                 <div className="flex items-center justify-between text-xs muted">
                   <span>{prog}/{p.desafio.meta} {t?.unidade}{p.desafio.metaDiaria ? ` (meta: ${p.desafio.metaDiaria}/dia)` : ""}</span>
                   <form action={abandonar}><input type="hidden" name="id" value={p.id} /><button className="btn btn-sm btn-ghost">Abandonar</button></form>
+                </div>
                 </div>
               </div>
             );
@@ -51,7 +58,10 @@ export default async function Page() {
           const participando = ativos.some((p) => p.desafioId === d.id);
           return (
             <div key={d.id} className="card flex flex-col gap-2">
-              <div className="font-semibold">{d.titulo}</div>
+              <div className="flex items-center gap-3">
+                <GansoArte tema={GANSO_DESAFIO[d.tipo] ?? "alvo"} size={88} />
+                <div className="font-semibold">{d.titulo}</div>
+              </div>
               <p className="flex-1 text-sm muted">{d.descricao ?? TIPOS_DESAFIO[d.tipo]?.label}</p>
               <div className="flex flex-wrap gap-1 text-xs"><span className="badge">{d.dias} dias</span>{d.disciplina && <span className="badge">{d.disciplina.nome}</span>}{!d.publico && <span className="badge badge-amber">Privado</span>}<span className="badge">{d._count.participacoes} participação(ões)</span></div>
               {participando ? <span className="badge badge-green self-start">Participando</span> : <form action={participar}><input type="hidden" name="id" value={d.id} /><button className="btn btn-sm btn-primary">Participar</button></form>}
@@ -78,8 +88,8 @@ export default async function Page() {
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">{conquistas.map((c) => {
           const em = ganhas.get(c.id);
           return (
-            <div key={c.id} className="card text-center" style={em ? undefined : { opacity: 0.45 }}>
-              <div className="text-3xl" aria-hidden>{c.icone}</div>
+            <div key={c.id} className="card flex flex-col items-center text-center">
+              <GansoArte tema={GANSO_CONQUISTA[c.codigo] ?? "medalha"} size={112} apagado={!em} />
               <div className="mt-1 text-sm font-semibold">{c.nome}</div>
               <div className="text-xs muted">{c.descricao}</div>
               <div className="mt-1 text-[11px] faint">{em ? `Obtida em ${fmtData(em)}` : "Bloqueada"}</div>

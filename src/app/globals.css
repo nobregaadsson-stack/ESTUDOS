@@ -205,6 +205,23 @@ html[data-side="mini"] { --side-w: 76px; }
 @keyframes shake { 0%, 100% { transform: none; } 20% { transform: translateX(-6px); } 40% { transform: translateX(5px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(2px); } }
 .fade-rise { animation: rise-in 350ms var(--ease-out) both; }
 .shake { animation: rise-in 350ms var(--ease-out) both, shake 420ms var(--ease-out) 200ms; }
+/* Gansos dos desafios */
+.ganso-obj, .ganso-corpo { transform-box: fill-box; transform-origin: center; }
+.ganso-corpo { animation: ganso-respira 3s ease-in-out infinite; }
+.ganso-pulsa { animation: ganso-pulsa 1.8s ease-in-out infinite; }
+.ganso-flutua { animation: ganso-flutua 2.4s ease-in-out infinite; }
+.ganso-chama { transform-origin: bottom center; animation: ganso-chama 0.9s ease-in-out infinite; }
+.ganso-sobe { animation: ganso-sobe 2s ease-in-out infinite; }
+.ganso-balanca { transform-origin: top center; animation: ganso-balanca 2.2s ease-in-out infinite; }
+.ganso-gira { animation: ganso-gira 3.5s linear infinite; }
+@keyframes ganso-respira { 50% { transform: translateY(-1.5px); } }
+@keyframes ganso-pulsa { 50% { transform: scale(1.08); } }
+@keyframes ganso-flutua { 50% { transform: translateY(-4px); } }
+@keyframes ganso-chama { 50% { transform: scale(0.92, 1.08); } }
+@keyframes ganso-sobe { 50% { transform: translateY(-9px); } }
+@keyframes ganso-balanca { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+@keyframes ganso-gira { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .ganso-obj, .ganso-corpo { animation: none !important; } }
 .page-enter { animation: page-in var(--d-base) var(--ease-out) both; }
 .stagger > * { animation: rise-in 500ms var(--ease-out) both; }
 .stagger > *:nth-child(2) { animation-delay: 40ms; } .stagger > *:nth-child(3) { animation-delay: 80ms; }
