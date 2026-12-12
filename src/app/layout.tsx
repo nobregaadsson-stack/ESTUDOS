@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   title: { default: "🪿Concursos", template: "%s · 🪿Concursos" },
   description: "Plataforma integrada de estudos jurídicos para concursos: lei seca, questões, revisão e planejamento.",
   manifest: "/manifest.webmanifest",
+  icons: { icon: "/icon-192.png", apple: "/icon-192.png" },
 };
 export const viewport: Viewport = { themeColor: "#101828", width: "device-width", initialScale: 1 };
 

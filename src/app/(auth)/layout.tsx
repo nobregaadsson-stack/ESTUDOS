@@ -17,7 +17,7 @@ export default async function AuthLayout({ children }: { children: React.ReactNo
       <div className="relative hidden flex-col justify-between overflow-hidden p-12 lg:flex" style={{ background: "linear-gradient(160deg, var(--side-bg-2), var(--side-bg) 55%)", color: "var(--side-text)" }}>
         <div className="pointer-events-none absolute -bottom-32 -right-24 h-96 w-96 rounded-full opacity-30 blur-3xl" style={{ background: "var(--accent)" }} aria-hidden />
         <div className="relative flex items-center gap-2.5 text-lg font-extrabold tracking-tight text-white">
-          <span className="grid h-10 w-10 place-items-center rounded-xl" style={{ background: "var(--accent)" }}><GansoMark size={24} /></span>Concursos
+          <GansoMark size={44} />Concursos
         </div>
         <div className="stagger relative max-w-md space-y-6">
           <h2 className="text-4xl font-extrabold leading-[1.1] tracking-tight text-white">Leia a lei. Resolva questões. Revise o que a banca cobra.</h2>

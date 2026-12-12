@@ -1,7 +1,7 @@
 // Service worker do 🪿Concursos: cache de arquivos estáticos e página offline.
 // Dados de estudo nunca são servidos do cache (sempre exigem rede), para não exibir informação desatualizada.
-const CACHE = "concursos-v1";
-const ESTATICOS = ["/manifest.webmanifest", "/icon.svg", "/offline.html"];
+const CACHE = "concursos-v2";
+const ESTATICOS = ["/manifest.webmanifest", "/icon-ganso.png", "/icon-192.png", "/offline.html"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ESTATICOS)).then(() => self.skipWaiting()));

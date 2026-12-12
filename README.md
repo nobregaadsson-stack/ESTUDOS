@@ -127,6 +127,8 @@ Enums são armazenados como texto e estruturas como JSON em colunas `String`. As
 
 ## Conteúdo, licenças e limites
 
+- **Ícone**: ganso do [Noto Emoji](https://github.com/googlefonts/noto-emoji) (Google), licença Apache 2.0.
+
 - **Textos legais**: o conteúdo inicial (seed) traz trechos selecionados de CF, CP, CPP e Leis 7.960/89 e 8.072/90, do Planalto. O acervo federal completo vem do repositório ctresb/leis (ver seção própria), com a indicação de redação compilada ou original em cada norma.
 - **Questões**: as 46 questões do seed são **inéditas**, elaboradas para a plataforma, sem atribuição a banca ou concurso. Questões reais de concurso devem ser importadas com fonte e licença.
 - **Raio-X e destaques** contam, por padrão, apenas questões de concurso cadastradas. Ausência de questões na base **não** significa ausência de cobrança em provas reais — a interface informa isso.

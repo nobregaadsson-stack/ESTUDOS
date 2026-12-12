@@ -46,7 +46,10 @@ export function Progress({ value, max = 100, tone }: { value: number; max?: numb
 export function Empty({ title, children, action }: { title: string; children?: ReactNode; action?: ReactNode }) {
   return (
     <div className="card flex flex-col items-center gap-2 py-12 text-center" style={{ borderStyle: "dashed", boxShadow: "none" }}>
-      <div className="mb-1 grid h-11 w-11 place-items-center rounded-full text-lg" style={{ background: "var(--surface-2)" }} aria-hidden>🪿</div>
+      <div className="mb-1 grid h-11 w-11 place-items-center rounded-full text-lg" style={{ background: "var(--surface-2)" }} aria-hidden>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/icon-ganso.png" width={30} height={30} alt="" />
+      </div>
       <div className="text-base font-semibold">{title}</div>
       {children && <div className="max-w-lg text-sm muted">{children}</div>}
       {action}

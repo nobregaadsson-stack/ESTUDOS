@@ -103,22 +103,16 @@ function Nav({ staff, admin, mini }: { staff: boolean; admin: boolean; mini: boo
   );
 }
 
-// Marca própria: cabeça de ganso em traço simples (o emoji 🪿 não é desenhado em várias versões do Windows).
-export function GansoMark({ size = 22 }: { size?: number }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 32 32" fill="none" aria-hidden>
-      <path d="M11 29c0-5 1.5-8.5 4.5-11.5C18 15 19.5 13.5 19.5 11" stroke="#fff" strokeWidth="5.5" strokeLinecap="round" />
-      <circle cx="19.5" cy="9.5" r="5.2" fill="#fff" />
-      <path d="M23.8 7.6 30 9.8l-6.1 2.4z" fill="#101828" />
-      <circle cx="20.6" cy="8.4" r="1.25" fill="#101828" />
-    </svg>
-  );
+// Marca: ganso do Noto Emoji (Google, licença Apache 2.0). Imagem própria porque o emoji 🪿 não é desenhado em várias versões do Windows.
+export function GansoMark({ size = 36 }: { size?: number }) {
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img src="/icon-ganso.png" width={size} height={size} alt="" aria-hidden className="shrink-0" />;
 }
 
 function Logo({ mini }: { mini: boolean }) {
   return (
     <Link href="/" className={`flex items-center gap-2.5 text-[17px] font-extrabold tracking-tight ${mini ? "justify-center" : ""}`} style={{ color: "#fff" }} aria-label="🪿Concursos, início">
-      <span className="grid h-9 w-9 shrink-0 place-items-center rounded-[11px]" style={{ background: "var(--accent)", boxShadow: "0 4px 14px -4px var(--accent)" }} aria-hidden><GansoMark /></span>
+      <GansoMark />
       {!mini && <span>Concursos</span>}
     </Link>
   );
